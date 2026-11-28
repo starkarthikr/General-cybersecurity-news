@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-11-28 08:17:15 UTC
+**Last Updated:** 2026-11-28 17:05:34 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
+### 1. [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 28 Nov 2026 13:38:11 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 22:06:11 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
+### 3. [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 17:19:34 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [How to Keep Your Security Picture Current When Attackers Move at AI Speed](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
+### 4. [How to Keep Your Security Picture Current When Attackers Move at AI Speed](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 16:02:18 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
+### 5. [Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 14:59:30 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
+### 6. [Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 11:34:20 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)
+### 7. [Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 11:18:20 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories](https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html)
+### 8. [ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories](https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 01:09:57 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html)
+### 9. [North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 26 Nov 2026 20:43:41 +0530  
@@ -76,7 +85,7 @@
 
 ---
 
-### 9. [Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls](https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html)
+### 10. [Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls](https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 26 Nov 2026 16:27:55 +0530  
@@ -85,16 +94,16 @@
 
 ---
 
-### 10. [1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach](https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html)
+### 11. [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
 
-**Source:** The Hacker News  
-**Published:** Thu, 26 Nov 2026 16:27:25 +0530  
+**Source:** Bleeping Computer  
+**Published:** Sat, 28 Nov 2026 10:32:49 -0500  
 **Severity:** Low  
-**Categories:** General Security  
+**Categories:** Malware  
 
 ---
 
-### 11. [pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
+### 12. [pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 14:26:04 -0500  
@@ -103,7 +112,7 @@
 
 ---
 
-### 12. [New Boston Scientific data breach exposes personal, medical info](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
+### 13. [New Boston Scientific data breach exposes personal, medical info](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 13:57:42 -0500  
@@ -112,7 +121,7 @@
 
 ---
 
-### 13. [Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
+### 14. [Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 12:06:13 -0500  
@@ -121,7 +130,7 @@
 
 ---
 
-### 14. [US Air Force cloud platform reportedly hacked in latest federal breach](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
+### 15. [US Air Force cloud platform reportedly hacked in latest federal breach](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 10:09:40 -0500  
@@ -130,7 +139,7 @@
 
 ---
 
-### 15. [Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)
+### 16. [Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 10:00:10 -0500  
@@ -139,7 +148,7 @@
 
 ---
 
-### 16. [Malwarebytes Antivirus: Get 50% off during Black Friday 2026](https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/)
+### 17. [Malwarebytes Antivirus: Get 50% off during Black Friday 2026](https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 09:22:06 -0500  
@@ -148,7 +157,7 @@
 
 ---
 
-### 17. [Microsoft removes WSUS server role in Windows Server 2028](https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/)
+### 18. [Microsoft removes WSUS server role in Windows Server 2028](https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 06:18:36 -0500  
@@ -157,7 +166,7 @@
 
 ---
 
-### 18. [Drupal warns of new site takeover flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/)
+### 19. [Drupal warns of new site takeover flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 05:10:15 -0500  
@@ -167,21 +176,12 @@
 
 ---
 
-### 19. [SAP confirms security incident after suspicious GitHub activity](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/)
+### 20. [SAP confirms security incident after suspicious GitHub activity](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 04:56:36 -0500  
 **Severity:** High  
 **Categories:** General Security  
-
----
-
-### 20. [Microsoft pushes emergency hotpatch to fix Windows Server crashes](https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 27 Nov 2026 04:08:16 -0500  
-**Severity:** Low  
-**Categories:** Supply Chain  
 
 ---
 
@@ -272,7 +272,7 @@
 **Source:** Krebs On Security  
 **Published:** Tue, 13 Oct 2026 23:24:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-108398, CVE-2026-96951  
+**CVEs:** CVE-2026-96951, CVE-2026-108398  
 **Categories:** Vulnerability  
 
 ---
@@ -300,7 +300,7 @@
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 07:44:49 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133555, CVE-2026-130411, CVE-2026-129514, CVE-2026-124283  
+**CVEs:** CVE-2026-129514, CVE-2026-133555, CVE-2026-130411, CVE-2026-124283  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -338,7 +338,7 @@
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 11:35:25 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133324, CVE-2026-133323  
+**CVEs:** CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324, CVE-2026-133275  
 **Categories:** Vulnerability  
 
 ---
@@ -348,7 +348,7 @@
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 09:12:26 +0000  
 **Severity:** Low  
-**CVEs:** CVE-2026-132165, CVE-2026-136716  
+**CVEs:** CVE-2026-136716, CVE-2026-132165  
 **Categories:** Vulnerability  
 
 ---
@@ -367,7 +367,7 @@
 **Source:** Security Week  
 **Published:** Wed, 25 Nov 2026 15:27:36 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-129242, CVE-2026-129243, CVE-2026-120705, CVE-2026-120704, CVE-2026-129244, CVE-2026-129245  
+**CVEs:** CVE-2026-129242, CVE-2026-129243, CVE-2026-129244, CVE-2026-120704, CVE-2026-120705, CVE-2026-129245  
 **Categories:** Vulnerability  
 
 ---
@@ -459,7 +459,7 @@
 **Source:** Talos Blog  
 **Published:** Wed, 11 Nov 2026 01:41:17 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-118146, CVE-2026-113862, CVE-2026-124194, CVE-2026-118148  
+**CVEs:** CVE-2026-113862, CVE-2026-118148, CVE-2026-118146, CVE-2026-124194  
 **Categories:** Vulnerability  
 
 ---
