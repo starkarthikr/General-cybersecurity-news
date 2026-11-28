@@ -182,6 +182,25 @@
   },
   {
     "source": "Bleeping Computer",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "published": "Sat, 28 Nov 2026 12:45:59 -0500",
+    "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "analysis": {
+      "issue": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
     "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
     "published": "Sat, 28 Nov 2026 10:32:49 -0500",
@@ -242,7 +261,7 @@
     "published": "Fri, 27 Nov 2026 12:06:13 -0500",
     "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
     "analysis": {
-      "issue": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers",
+      "issue": "Update about released security fix added to the end of the article",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -345,24 +364,6 @@
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "SAP confirms security incident after suspicious GitHub activity",
-    "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-    "published": "Fri, 27 Nov 2026 04:56:36 -0500",
-    "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-    "analysis": {
-      "issue": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -548,8 +549,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-96951",
-        "CVE-2026-108398"
+        "CVE-2026-108398",
+        "CVE-2026-96951"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -608,10 +609,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-129514",
         "CVE-2026-133555",
-        "CVE-2026-130411",
-        "CVE-2026-124283"
+        "CVE-2026-129514",
+        "CVE-2026-124283",
+        "CVE-2026-130411"
       ],
       "threat_categories": [
         "Data Breach",
@@ -690,11 +691,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-133275",
         "CVE-2026-133303",
-        "CVE-2026-133311",
-        "CVE-2026-133323",
         "CVE-2026-133324",
-        "CVE-2026-133275"
+        "CVE-2026-133323",
+        "CVE-2026-133311"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -755,12 +756,12 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-129245",
+        "CVE-2026-120704",
+        "CVE-2026-129244",
         "CVE-2026-129242",
         "CVE-2026-129243",
-        "CVE-2026-129244",
-        "CVE-2026-120704",
-        "CVE-2026-120705",
-        "CVE-2026-129245"
+        "CVE-2026-120705"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -949,9 +950,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-113862",
-        "CVE-2026-118148",
         "CVE-2026-118146",
+        "CVE-2026-118148",
+        "CVE-2026-113862",
         "CVE-2026-124194"
       ],
       "threat_categories": [
@@ -1306,8 +1307,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
