@@ -182,6 +182,44 @@
   },
   {
     "source": "Bleeping Computer",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "published": "Sun, 29 Nov 2026 10:16:42 -0500",
+    "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+    "analysis": {
+      "issue": "New Balance Japan suffered a third-party data breach that exposed 3",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "published": "Sun, 29 Nov 2026 09:20:29 -0500",
+    "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+    "analysis": {
+      "issue": "An employee can have a strong password and multifactor authentication enabled and still lose control of an account",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "College Board confirms data breach after unauthorized password changes",
     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "published": "Sat, 28 Nov 2026 12:45:59 -0500",
@@ -325,45 +363,6 @@
       "cves": [],
       "threat_categories": [
         "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft removes WSUS server role in Windows Server 2028",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "published": "Fri, 27 Nov 2026 06:18:36 -0500",
-    "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-    "analysis": {
-      "issue": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Drupal warns of new site takeover flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-    "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-    "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-    "analysis": {
-      "issue": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-136716"
-      ],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -549,11 +548,30 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-96951",
-        "CVE-2026-108398"
+        "CVE-2026-108398",
+        "CVE-2026-96951"
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "published": "Sun, 29 Nov 2026 08:30:58 +0000",
+    "summary": "<p>The incident is under investigation with the White House’s National Security Council and Homeland Security Council.</p>\n<p>The post <a href=\"https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/\">Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Supply Chain"
       ]
     }
   },
@@ -609,10 +627,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-124283",
-        "CVE-2026-133555",
+        "CVE-2026-129514",
         "CVE-2026-130411",
-        "CVE-2026-129514"
+        "CVE-2026-124283",
+        "CVE-2026-133555"
       ],
       "threat_categories": [
         "Data Breach",
@@ -691,11 +709,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-133311",
         "CVE-2026-133303",
         "CVE-2026-133275",
         "CVE-2026-133323",
-        "CVE-2026-133324",
-        "CVE-2026-133311"
+        "CVE-2026-133324"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -715,8 +733,8 @@
       "timeline": null,
       "severity": "Low",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-136716"
+        "CVE-2026-136716",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -740,31 +758,6 @@
         "Data Breach",
         "Vulnerability",
         "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-    "link": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-    "published": "Wed, 25 Nov 2026 15:27:36 +0000",
-    "summary": "<p>Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE.</p>\n<p>The post <a href=\"https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/\">Two Newly Disclosed GeoServer Vulnerabilities Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-120704",
-        "CVE-2026-129243",
-        "CVE-2026-129245",
-        "CVE-2026-120705",
-        "CVE-2026-129242",
-        "CVE-2026-129244"
-      ],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -950,10 +943,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-118148",
         "CVE-2026-113862",
         "CVE-2026-118146",
-        "CVE-2026-124194"
+        "CVE-2026-124194",
+        "CVE-2026-118148"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1307,8 +1300,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1349,8 +1342,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-136716"
+        "CVE-2026-136716",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability",

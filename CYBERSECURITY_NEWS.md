@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-11-29 07:50:34 UTC
+**Last Updated:** 2026-11-29 17:05:19 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,7 +94,25 @@
 
 ---
 
-### 11. [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+### 11. [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 29 Nov 2026 10:16:42 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 12. [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 29 Nov 2026 09:20:29 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Malware  
+
+---
+
+### 13. [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 28 Nov 2026 12:45:59 -0500  
@@ -103,7 +121,7 @@
 
 ---
 
-### 12. [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
+### 14. [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 28 Nov 2026 10:32:49 -0500  
@@ -112,7 +130,7 @@
 
 ---
 
-### 13. [pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
+### 15. [pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 14:26:04 -0500  
@@ -121,7 +139,7 @@
 
 ---
 
-### 14. [New Boston Scientific data breach exposes personal, medical info](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
+### 16. [New Boston Scientific data breach exposes personal, medical info](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 13:57:42 -0500  
@@ -130,7 +148,7 @@
 
 ---
 
-### 15. [Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
+### 17. [Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 12:06:13 -0500  
@@ -139,7 +157,7 @@
 
 ---
 
-### 16. [US Air Force cloud platform reportedly hacked in latest federal breach](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
+### 18. [US Air Force cloud platform reportedly hacked in latest federal breach](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 10:09:40 -0500  
@@ -148,7 +166,7 @@
 
 ---
 
-### 17. [Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)
+### 19. [Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 10:00:10 -0500  
@@ -157,31 +175,12 @@
 
 ---
 
-### 18. [Malwarebytes Antivirus: Get 50% off during Black Friday 2026](https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/)
+### 20. [Malwarebytes Antivirus: Get 50% off during Black Friday 2026](https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 27 Nov 2026 09:22:06 -0500  
 **Severity:** Low  
 **Categories:** Malware  
-
----
-
-### 19. [Microsoft removes WSUS server role in Windows Server 2028](https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 27 Nov 2026 06:18:36 -0500  
-**Severity:** High  
-**Categories:** General Security  
-
----
-
-### 20. [Drupal warns of new site takeover flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 27 Nov 2026 05:10:15 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-136716  
-**Categories:** Vulnerability  
 
 ---
 
@@ -272,12 +271,21 @@
 **Source:** Krebs On Security  
 **Published:** Tue, 13 Oct 2026 23:24:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-96951, CVE-2026-108398  
+**CVEs:** CVE-2026-108398, CVE-2026-96951  
 **Categories:** Vulnerability  
 
 ---
 
-### 31. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
+### 31. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
+
+**Source:** Security Week  
+**Published:** Sun, 29 Nov 2026 08:30:58 +0000  
+**Severity:** Critical  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 32. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 11:00:00 +0000  
@@ -286,7 +294,7 @@
 
 ---
 
-### 32. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
+### 33. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 09:30:54 +0000  
@@ -295,17 +303,17 @@
 
 ---
 
-### 33. [Hex Package Manager Warns of Potential Data Breach](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
+### 34. [Hex Package Manager Warns of Potential Data Breach](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 07:44:49 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-124283, CVE-2026-133555, CVE-2026-130411, CVE-2026-129514  
+**CVEs:** CVE-2026-129514, CVE-2026-130411, CVE-2026-124283, CVE-2026-133555  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
 
-### 34. [SAP Confirms Cyberattack, Source Code Reportedly Compromised](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/)
+### 35. [SAP Confirms Cyberattack, Source Code Reportedly Compromised](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 07:36:14 +0000  
@@ -314,7 +322,7 @@
 
 ---
 
-### 35. [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/)
+### 36. [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 17:06:55 +0000  
@@ -323,7 +331,7 @@
 
 ---
 
-### 36. [Critical Juniper Session Smart Conductor Flaw Exploited in Attacks](https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/)
+### 37. [Critical Juniper Session Smart Conductor Flaw Exploited in Attacks](https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 13:04:06 +0000  
@@ -333,42 +341,32 @@
 
 ---
 
-### 37. [Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
+### 38. [Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 11:35:25 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133303, CVE-2026-133275, CVE-2026-133323, CVE-2026-133324, CVE-2026-133311  
+**CVEs:** CVE-2026-133311, CVE-2026-133303, CVE-2026-133275, CVE-2026-133323, CVE-2026-133324  
 **Categories:** Vulnerability  
 
 ---
 
-### 38. [Drupal Installer Patch Left a Gap Attackers Are Already Exploiting](https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/)
+### 39. [Drupal Installer Patch Left a Gap Attackers Are Already Exploiting](https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 09:12:26 +0000  
 **Severity:** Low  
-**CVEs:** CVE-2026-132165, CVE-2026-136716  
+**CVEs:** CVE-2026-136716, CVE-2026-132165  
 **Categories:** Vulnerability  
 
 ---
 
-### 39. [1Password Breach Exposes Customer Data, Internal Source Code](https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/)
+### 40. [1Password Breach Exposes Customer Data, Internal Source Code](https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 08:32:10 +0000  
 **Severity:** High  
 **Categories:** Data Breach, Vulnerability, Phishing  
-
----
-
-### 40. [Two Newly Disclosed GeoServer Vulnerabilities Under Attack](https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/)
-
-**Source:** Security Week  
-**Published:** Wed, 25 Nov 2026 15:27:36 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-120704, CVE-2026-129243, CVE-2026-129245, CVE-2026-120705, CVE-2026-129242, CVE-2026-129244  
-**Categories:** Vulnerability  
 
 ---
 
@@ -459,7 +457,7 @@
 **Source:** Talos Blog  
 **Published:** Wed, 11 Nov 2026 01:41:17 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-118148, CVE-2026-113862, CVE-2026-118146, CVE-2026-124194  
+**CVEs:** CVE-2026-113862, CVE-2026-118146, CVE-2026-124194, CVE-2026-118148  
 **Categories:** Vulnerability  
 
 ---
@@ -634,7 +632,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -654,7 +652,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 14:53:16 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-136716  
+**CVEs:** CVE-2026-136716, CVE-2026-132165  
 **Categories:** Vulnerability, Phishing  
 
 ---
