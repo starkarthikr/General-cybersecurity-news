@@ -244,14 +244,15 @@
     "published": "Sat, 28 Nov 2026 10:32:49 -0500",
     "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
     "analysis": {
-      "issue": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware",
+      "issue": "Story updated with additional information from cybersecurity researchers who initially discovered the attack",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Malware"
+        "Malware",
+        "Supply Chain"
       ]
     }
   },
@@ -548,8 +549,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-108398",
-        "CVE-2026-96951"
+        "CVE-2026-96951",
+        "CVE-2026-108398"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -629,8 +630,8 @@
       "cves": [
         "CVE-2026-129514",
         "CVE-2026-130411",
-        "CVE-2026-124283",
-        "CVE-2026-133555"
+        "CVE-2026-133555",
+        "CVE-2026-124283"
       ],
       "threat_categories": [
         "Data Breach",
@@ -709,11 +710,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-133311",
-        "CVE-2026-133303",
-        "CVE-2026-133275",
         "CVE-2026-133323",
-        "CVE-2026-133324"
+        "CVE-2026-133275",
+        "CVE-2026-133324",
+        "CVE-2026-133311",
+        "CVE-2026-133303"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -733,8 +734,8 @@
       "timeline": null,
       "severity": "Low",
       "cves": [
-        "CVE-2026-136716",
-        "CVE-2026-132165"
+        "CVE-2026-132165",
+        "CVE-2026-136716"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -943,10 +944,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-113862",
-        "CVE-2026-118146",
+        "CVE-2026-118148",
         "CVE-2026-124194",
-        "CVE-2026-118148"
+        "CVE-2026-118146",
+        "CVE-2026-113862"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1300,8 +1301,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1342,8 +1343,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-136716",
-        "CVE-2026-132165"
+        "CVE-2026-132165",
+        "CVE-2026-136716"
       ],
       "threat_categories": [
         "Vulnerability",
