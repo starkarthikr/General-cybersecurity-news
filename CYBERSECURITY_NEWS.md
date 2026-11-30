@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-11-29 20:14:04 UTC
+**Last Updated:** 2026-11-30 07:27:32 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
+### 1. [Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 30 Nov 2026 11:16:07 +0530  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 2. [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 28 Nov 2026 13:38:11 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
+### 3. [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 22:06:11 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
+### 4. [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 17:19:34 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [How to Keep Your Security Picture Current When Attackers Move at AI Speed](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
+### 5. [How to Keep Your Security Picture Current When Attackers Move at AI Speed](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 16:02:18 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
+### 6. [Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 14:59:30 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
+### 7. [Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 11:34:20 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)
+### 8. [Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 11:18:20 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories](https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html)
+### 9. [ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories](https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 27 Nov 2026 01:09:57 +0530  
@@ -76,21 +85,12 @@
 
 ---
 
-### 9. [North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html)
+### 10. [North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 26 Nov 2026 20:43:41 +0530  
 **Severity:** Low  
 **Categories:** Malware  
-
----
-
-### 10. [Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls](https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 26 Nov 2026 16:27:55 +0530  
-**Severity:** Low  
-**Categories:** Phishing  
 
 ---
 
@@ -346,7 +346,7 @@
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 11:35:25 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133323, CVE-2026-133275, CVE-2026-133324, CVE-2026-133311, CVE-2026-133303  
+**CVEs:** CVE-2026-133323, CVE-2026-133324, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275  
 **Categories:** Vulnerability  
 
 ---
@@ -457,7 +457,7 @@
 **Source:** Talos Blog  
 **Published:** Wed, 11 Nov 2026 01:41:17 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-118148, CVE-2026-124194, CVE-2026-118146, CVE-2026-113862  
+**CVEs:** CVE-2026-113862, CVE-2026-124194, CVE-2026-118146, CVE-2026-118148  
 **Categories:** Vulnerability  
 
 ---

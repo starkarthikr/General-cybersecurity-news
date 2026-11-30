@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "published": "Mon, 30 Nov 2026 11:16:07 +0530",
+    "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a",
+    "analysis": {
+      "issue": "2 flaw could let man-in-the-middle attackers impersonate servers and read or modify encrypted traffic",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
     "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "published": "Sat, 28 Nov 2026 13:38:11 +0530",
@@ -159,24 +177,6 @@
       "cves": [],
       "threat_categories": [
         "Malware"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-    "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-    "published": "Thu, 26 Nov 2026 16:27:55 +0530",
-    "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about.\n\nAt Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user.\n\nHow an",
-    "analysis": {
-      "issue": "Push Security reports DOMDIFFER led phishing kit breakthrough rates from August to October 2026, targeting corporate Google and Microsoft accounts",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Phishing"
       ]
     }
   },
@@ -711,10 +711,10 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-133323",
-        "CVE-2026-133275",
         "CVE-2026-133324",
+        "CVE-2026-133303",
         "CVE-2026-133311",
-        "CVE-2026-133303"
+        "CVE-2026-133275"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -944,10 +944,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-118148",
+        "CVE-2026-113862",
         "CVE-2026-124194",
         "CVE-2026-118146",
-        "CVE-2026-113862"
+        "CVE-2026-118148"
       ],
       "threat_categories": [
         "Vulnerability"
