@@ -559,6 +559,26 @@
   },
   {
     "source": "Security Week",
+    "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+    "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "published": "Mon, 30 Nov 2026 08:22:53 +0000",
+    "summary": "<p>The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.</p>\n<p>The post <a href=\"https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/\">UK&#8217;s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The United Kingdom’s Department for Work and Pensions took its systems offline due to a deliberate cyberattack",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware",
+        "Vulnerability",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
     "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
     "published": "Sun, 29 Nov 2026 08:30:58 +0000",
@@ -628,10 +648,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-129514",
-        "CVE-2026-130411",
         "CVE-2026-133555",
-        "CVE-2026-124283"
+        "CVE-2026-129514",
+        "CVE-2026-124283",
+        "CVE-2026-130411"
       ],
       "threat_categories": [
         "Data Breach",
@@ -712,9 +732,9 @@
       "cves": [
         "CVE-2026-133323",
         "CVE-2026-133324",
+        "CVE-2026-133275",
         "CVE-2026-133303",
-        "CVE-2026-133311",
-        "CVE-2026-133275"
+        "CVE-2026-133311"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -734,31 +754,11 @@
       "timeline": null,
       "severity": "Low",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-136716"
+        "CVE-2026-136716",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-    "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-    "published": "Thu, 26 Nov 2026 08:32:10 +0000",
-    "summary": "<p>A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.</p>\n<p>The post <a href=\"https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/\">1Password Breach Exposes Customer Data, Internal Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability",
-        "Phishing"
       ]
     }
   },
@@ -944,10 +944,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-113862",
-        "CVE-2026-124194",
         "CVE-2026-118146",
-        "CVE-2026-118148"
+        "CVE-2026-118148",
+        "CVE-2026-124194",
+        "CVE-2026-113862"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1332,6 +1332,24 @@
   },
   {
     "source": "Malwarebytes",
+    "title": "A week in security (November 23 – November 29)",
+    "link": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
+    "published": "Mon, 30 Nov 2026 08:01:00 GMT",
+    "summary": "A list of topics we covered in the week of November 23 to November 29 of 2026",
+    "analysis": {
+      "issue": "Last week on Malwarebytes Labs: Stay safe",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
     "title": "Drupal sites are being hijacked, and a follow-up flaw is already under attack",
     "link": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
     "published": "Fri, 27 Nov 2026 14:53:16 GMT",
@@ -1496,25 +1514,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Researchers planted secrets in AI prompts. Attackers found them",
-    "link": "https://www.malwarebytes.com/blog/ai/2026/11/researchers-planted-secrets-in-ai-prompts-attackers-found-them",
-    "published": "Tue, 24 Nov 2026 11:21:42 GMT",
-    "summary": "Researchers planted access keys in AI prompts. Within hours, attackers were testing some of them against Amazon cloud accounts.",
-    "analysis": {
-      "issue": "Attackers have been reading queries sent indirectly to online AI services",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Supply Chain"
       ]
     }
   },

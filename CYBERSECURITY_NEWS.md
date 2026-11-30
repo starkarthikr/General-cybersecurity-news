@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-11-30 07:27:32 UTC
+**Last Updated:** 2026-11-30 08:51:30 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -276,7 +276,16 @@
 
 ---
 
-### 31. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
+### 31. [UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
+
+**Source:** Security Week  
+**Published:** Mon, 30 Nov 2026 08:22:53 +0000  
+**Severity:** Critical  
+**Categories:** Ransomware, Vulnerability, Malware  
+
+---
+
+### 32. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
 
 **Source:** Security Week  
 **Published:** Sun, 29 Nov 2026 08:30:58 +0000  
@@ -285,7 +294,7 @@
 
 ---
 
-### 32. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
+### 33. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 11:00:00 +0000  
@@ -294,7 +303,7 @@
 
 ---
 
-### 33. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
+### 34. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 09:30:54 +0000  
@@ -303,17 +312,17 @@
 
 ---
 
-### 34. [Hex Package Manager Warns of Potential Data Breach](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
+### 35. [Hex Package Manager Warns of Potential Data Breach](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 07:44:49 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-129514, CVE-2026-130411, CVE-2026-133555, CVE-2026-124283  
+**CVEs:** CVE-2026-133555, CVE-2026-129514, CVE-2026-124283, CVE-2026-130411  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
 
-### 35. [SAP Confirms Cyberattack, Source Code Reportedly Compromised](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/)
+### 36. [SAP Confirms Cyberattack, Source Code Reportedly Compromised](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 07:36:14 +0000  
@@ -322,7 +331,7 @@
 
 ---
 
-### 36. [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/)
+### 37. [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 17:06:55 +0000  
@@ -331,7 +340,7 @@
 
 ---
 
-### 37. [Critical Juniper Session Smart Conductor Flaw Exploited in Attacks](https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/)
+### 38. [Critical Juniper Session Smart Conductor Flaw Exploited in Attacks](https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 13:04:06 +0000  
@@ -341,32 +350,23 @@
 
 ---
 
-### 38. [Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
+### 39. [Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 11:35:25 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133323, CVE-2026-133324, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275  
+**CVEs:** CVE-2026-133323, CVE-2026-133324, CVE-2026-133275, CVE-2026-133303, CVE-2026-133311  
 **Categories:** Vulnerability  
 
 ---
 
-### 39. [Drupal Installer Patch Left a Gap Attackers Are Already Exploiting](https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/)
+### 40. [Drupal Installer Patch Left a Gap Attackers Are Already Exploiting](https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/)
 
 **Source:** Security Week  
 **Published:** Thu, 26 Nov 2026 09:12:26 +0000  
 **Severity:** Low  
-**CVEs:** CVE-2026-132165, CVE-2026-136716  
+**CVEs:** CVE-2026-136716, CVE-2026-132165  
 **Categories:** Vulnerability  
-
----
-
-### 40. [1Password Breach Exposes Customer Data, Internal Source Code](https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/)
-
-**Source:** Security Week  
-**Published:** Thu, 26 Nov 2026 08:32:10 +0000  
-**Severity:** High  
-**Categories:** Data Breach, Vulnerability, Phishing  
 
 ---
 
@@ -457,7 +457,7 @@
 **Source:** Talos Blog  
 **Published:** Wed, 11 Nov 2026 01:41:17 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-113862, CVE-2026-124194, CVE-2026-118146, CVE-2026-118148  
+**CVEs:** CVE-2026-118146, CVE-2026-118148, CVE-2026-124194, CVE-2026-113862  
 **Categories:** Vulnerability  
 
 ---
@@ -647,7 +647,16 @@
 
 ---
 
-### 71. [Drupal sites are being hijacked, and a follow-up flaw is already under attack](https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack)
+### 71. [A week in security (November 23 – November 29)](https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2)
+
+**Source:** Malwarebytes  
+**Published:** Mon, 30 Nov 2026 08:01:00 GMT  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 72. [Drupal sites are being hijacked, and a follow-up flaw is already under attack](https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 14:53:16 GMT  
@@ -657,7 +666,7 @@
 
 ---
 
-### 72. [Malware steals Gmail messages using a fake Google Sheets extension](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension)
+### 73. [Malware steals Gmail messages using a fake Google Sheets extension](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 12:09:14 GMT  
@@ -666,7 +675,7 @@
 
 ---
 
-### 73. [Anthropic built a honeypot to see if AI agents will break out](https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out)
+### 74. [Anthropic built a honeypot to see if AI agents will break out](https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 14:36:43 GMT  
@@ -675,7 +684,7 @@
 
 ---
 
-### 74. [Why New York is banning AI chatbot toys](https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys)
+### 75. [Why New York is banning AI chatbot toys](https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 12:20:27 GMT  
@@ -684,7 +693,7 @@
 
 ---
 
-### 75. [Missing teen rescued after finding help through Among Us chat](https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat)
+### 76. [Missing teen rescued after finding help through Among Us chat](https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 10:57:25 GMT  
@@ -693,7 +702,7 @@
 
 ---
 
-### 76. [AI agents found an unpatched flaw after being told to “break in”](https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in)
+### 77. [AI agents found an unpatched flaw after being told to “break in”](https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 25 Nov 2026 14:24:16 GMT  
@@ -702,7 +711,7 @@
 
 ---
 
-### 77. [Two exposed databases held over 3.5 billion records](https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records)
+### 78. [Two exposed databases held over 3.5 billion records](https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 25 Nov 2026 12:27:36 GMT  
@@ -711,7 +720,7 @@
 
 ---
 
-### 78. [A bot tested an AWS key within 8 seconds of exposure](https://www.malwarebytes.com/blog/ai/2026/11/a-bot-tested-an-aws-key-within-8-seconds-of-exposure)
+### 79. [A bot tested an AWS key within 8 seconds of exposure](https://www.malwarebytes.com/blog/ai/2026/11/a-bot-tested-an-aws-key-within-8-seconds-of-exposure)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 24 Nov 2026 17:08:51 GMT  
@@ -720,21 +729,12 @@
 
 ---
 
-### 79. [New Windows security check could let apps block access](https://www.malwarebytes.com/blog/news/2026/11/new-windows-security-check-could-let-apps-block-access)
+### 80. [New Windows security check could let apps block access](https://www.malwarebytes.com/blog/news/2026/11/new-windows-security-check-could-let-apps-block-access)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 24 Nov 2026 12:22:17 GMT  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 80. [Researchers planted secrets in AI prompts. Attackers found them](https://www.malwarebytes.com/blog/ai/2026/11/researchers-planted-secrets-in-ai-prompts-attackers-found-them)
-
-**Source:** Malwarebytes  
-**Published:** Tue, 24 Nov 2026 11:21:42 GMT  
-**Severity:** High  
-**Categories:** Data Breach, Supply Chain  
 
 ---
 
