@@ -1,6 +1,60 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "published": "Tue, 01 Dec 2026 10:57:31 +0530",
+    "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.\n\n\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+    "analysis": {
+      "issue": "Google will let users opt out of AI training on future Search, Maps, and Shopping activity while keeping their search history enabled",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+    "analysis": {
+      "issue": "CISA adds actively exploited Rejetto HFS and TYPO3 flaws to its KEV catalog, with an HFS server compromised to support attacks targeting Check Point",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+    "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+    "analysis": {
+      "issue": "Anthropic's Claude discovers a theoretical quantum attack on structured lattices, but current ML-KEM and ML-DSA standards remain secure against it",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
     "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
     "published": "Mon, 30 Nov 2026 23:23:41 +0530",
@@ -128,50 +182,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "published": "Mon, 30 Nov 2026 14:21:11 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+    "source": "Bleeping Computer",
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+    "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "published": "Tue, 01 Dec 2026 02:00:00 -0500",
+    "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
     "analysis": {
-      "issue": "Godfather Tech Android malware targets 182 banks and 38 crypto and payment platforms with phishing overlays, remote control, and AI profiling",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware",
-        "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-    "published": "Mon, 30 Nov 2026 11:16:07 +0530",
-    "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a",
-    "analysis": {
-      "issue": "2 flaw could let man-in-the-middle attackers impersonate servers and read or modify encrypted traffic",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-    "published": "Sat, 28 Nov 2026 13:38:11 +0530",
-    "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-    "analysis": {
-      "issue": "pCloud Pass confirms a cyber attack exposed some user email addresses and involved login attempts, but says stored passwords remain secure",
+      "issue": "Xerox is replacing service labels on certain printers in the UK after a legacy web domain referenced by QR codes on the devices expired and became unaffiliated with the company",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -189,7 +206,7 @@
     "published": "Mon, 30 Nov 2026 18:16:29 -0500",
     "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
     "analysis": {
-      "issue": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts",
+      "issue": "Update from Google added to the end of the article",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -349,24 +366,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "easyDNS data breach exposes customer personal info, AWS keys",
-    "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "published": "Mon, 30 Nov 2026 03:53:56 -0500",
-    "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-    "analysis": {
-      "issue": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
       ]
     }
   },
@@ -552,11 +551,29 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-108398",
-        "CVE-2026-96951"
+        "CVE-2026-96951",
+        "CVE-2026-108398"
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+    "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+    "published": "Tue, 01 Dec 2026 06:56:20 +0000",
+    "summary": "<p>Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards.</p>\n<p>The post <a href=\"https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/\">Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Supply Chain"
       ]
     }
   },
@@ -731,31 +748,6 @@
       "cves": [],
       "threat_categories": [
         "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Hex Package Manager Warns of Potential Data Breach",
-    "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-    "published": "Fri, 27 Nov 2026 07:44:49 +0000",
-    "summary": "<p>A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.</p>\n<p>The post <a href=\"https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/\">Hex Package Manager Warns of Potential Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "pm allowed hackers to run commands on web servers",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-129514",
-        "CVE-2026-133555",
-        "CVE-2026-130411",
-        "CVE-2026-124283"
-      ],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability",
-        "Supply Chain"
       ]
     }
   },
@@ -941,10 +933,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-124194",
         "CVE-2026-118146",
+        "CVE-2026-113862",
         "CVE-2026-118148",
-        "CVE-2026-113862"
+        "CVE-2026-124194"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1298,8 +1290,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1376,8 +1368,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-136716"
+        "CVE-2026-136716",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability",

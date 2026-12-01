@@ -1,10 +1,37 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-01 01:35:00 UTC
+**Last Updated:** 2026-12-01 07:09:15 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
+### 1. [Google to Let Users Stop AI Training on Their Data Without Losing Search History](https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 10:57:31 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 10:40:24 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 3. [Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 07:59:47 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 4. [New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 23:23:41 +0530  
@@ -13,7 +40,7 @@
 
 ---
 
-### 2. [GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
+### 5. [GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 22:08:52 +0530  
@@ -22,7 +49,7 @@
 
 ---
 
-### 3. [easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
+### 6. [easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 21:32:56 +0530  
@@ -31,7 +58,7 @@
 
 ---
 
-### 4. [⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
+### 7. [⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 20:46:38 +0530  
@@ -40,7 +67,7 @@
 
 ---
 
-### 5. [Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
+### 8. [Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 17:53:02 +0530  
@@ -49,7 +76,7 @@
 
 ---
 
-### 6. [ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
+### 9. [ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 17:34:14 +0530  
@@ -58,7 +85,7 @@
 
 ---
 
-### 7. [Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
+### 10. [Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 30 Nov 2026 16:13:14 +0530  
@@ -67,34 +94,16 @@
 
 ---
 
-### 8. [Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)
+### 11. [Xerox replacing UK printer QR labels after old domain serves porn](https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 14:21:11 +0530  
-**Severity:** Low  
-**Categories:** Malware, Phishing  
-
----
-
-### 9. [Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 11:16:07 +0530  
-**Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 10. [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-
-**Source:** The Hacker News  
-**Published:** Sat, 28 Nov 2026 13:38:11 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 02:00:00 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 11. [New Google Authenticator update locks iOS 27 users out of accounts](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/)
+### 12. [New Google Authenticator update locks iOS 27 users out of accounts](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 18:16:29 -0500  
@@ -103,7 +112,7 @@
 
 ---
 
-### 12. [Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
+### 13. [Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 16:26:26 -0500  
@@ -112,7 +121,7 @@
 
 ---
 
-### 13. [German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
+### 14. [German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 15:18:59 -0500  
@@ -121,7 +130,7 @@
 
 ---
 
-### 14. [Hackers exploit critical WordPress WP Rocket flaw to breach sites](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
+### 15. [Hackers exploit critical WordPress WP Rocket flaw to breach sites](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 11:20:14 -0500  
@@ -131,7 +140,7 @@
 
 ---
 
-### 15. [AI agents can cut security corners—and you wouldn’t even notice](https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/)
+### 16. [AI agents can cut security corners—and you wouldn’t even notice](https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 10:01:11 -0500  
@@ -140,7 +149,7 @@
 
 ---
 
-### 16. [Insurance provider Pacific Blue Cross investigates cyberattack](https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/)
+### 17. [Insurance provider Pacific Blue Cross investigates cyberattack](https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 08:08:08 -0500  
@@ -149,7 +158,7 @@
 
 ---
 
-### 17. [AI-powered React2Keys campaign steals secrets from 400 organizations](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
+### 18. [AI-powered React2Keys campaign steals secrets from 400 organizations](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 07:39:54 -0500  
@@ -159,7 +168,7 @@
 
 ---
 
-### 18. [Com group leader gets 14.5 years for blackmailing young girls](https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/)
+### 19. [Com group leader gets 14.5 years for blackmailing young girls](https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 06:24:10 -0500  
@@ -168,21 +177,12 @@
 
 ---
 
-### 19. [RuneScape dev discloses breach, warns players to change passwords](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
+### 20. [RuneScape dev discloses breach, warns players to change passwords](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 30 Nov 2026 05:10:14 -0500  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 20. [easyDNS data breach exposes customer personal info, AWS keys](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 03:53:56 -0500  
-**Severity:** Low  
-**Categories:** Data Breach  
 
 ---
 
@@ -273,12 +273,21 @@
 **Source:** Krebs On Security  
 **Published:** Tue, 13 Oct 2026 23:24:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-108398, CVE-2026-96951  
+**CVEs:** CVE-2026-96951, CVE-2026-108398  
 **Categories:** Vulnerability  
 
 ---
 
-### 31. [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
+### 31. [Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns](https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 06:56:20 +0000  
+**Severity:** High  
+**Categories:** Supply Chain  
+
+---
+
+### 32. [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 18:55:41 +0000  
@@ -287,7 +296,7 @@
 
 ---
 
-### 32. [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
+### 33. [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 18:38:45 +0000  
@@ -296,7 +305,7 @@
 
 ---
 
-### 33. [SAT Administrator College Board Breached in AI-Assisted Attack](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)
+### 34. [SAT Administrator College Board Breached in AI-Assisted Attack](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 18:27:07 +0000  
@@ -305,7 +314,7 @@
 
 ---
 
-### 34. [Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask](https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/)
+### 35. [Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask](https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 12:00:00 +0000  
@@ -314,7 +323,7 @@
 
 ---
 
-### 35. [Boston Scientific Data Breach Exposes 177,000 People](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
+### 36. [Boston Scientific Data Breach Exposes 177,000 People](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 10:02:45 +0000  
@@ -323,7 +332,7 @@
 
 ---
 
-### 36. [UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
+### 37. [UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 08:22:53 +0000  
@@ -332,7 +341,7 @@
 
 ---
 
-### 37. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
+### 38. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
 
 **Source:** Security Week  
 **Published:** Sun, 29 Nov 2026 08:30:58 +0000  
@@ -341,7 +350,7 @@
 
 ---
 
-### 38. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
+### 39. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 11:00:00 +0000  
@@ -350,22 +359,12 @@
 
 ---
 
-### 39. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
+### 40. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
 
 **Source:** Security Week  
 **Published:** Fri, 27 Nov 2026 09:30:54 +0000  
 **Severity:** Low  
 **Categories:** Data Breach  
-
----
-
-### 40. [Hex Package Manager Warns of Potential Data Breach](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
-
-**Source:** Security Week  
-**Published:** Fri, 27 Nov 2026 07:44:49 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-129514, CVE-2026-133555, CVE-2026-130411, CVE-2026-124283  
-**Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
 
@@ -456,7 +455,7 @@
 **Source:** Talos Blog  
 **Published:** Wed, 11 Nov 2026 01:41:17 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-124194, CVE-2026-118146, CVE-2026-118148, CVE-2026-113862  
+**CVEs:** CVE-2026-118146, CVE-2026-113862, CVE-2026-118148, CVE-2026-124194  
 **Categories:** Vulnerability  
 
 ---
@@ -631,7 +630,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -669,7 +668,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 14:53:16 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-136716  
+**CVEs:** CVE-2026-136716, CVE-2026-132165  
 **Categories:** Vulnerability, Phishing  
 
 ---
