@@ -1,6 +1,153 @@
 [
   {
     "source": "The Hacker News",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "published": "Mon, 30 Nov 2026 23:23:41 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.\n\nThe Web3 security services provider",
+    "analysis": {
+      "issue": "CertiK demonstrates Weight2Shell, an AI backdoor technique that uses floating-point differences to trigger hardware-specific agent tool calls",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "published": "Mon, 30 Nov 2026 22:08:52 +0530",
+    "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.\n\nA typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+    "analysis": {
+      "issue": "GreedyRat hijacks Android TV boxes to sell residential bandwidth, with researchers estimating more than 100,000 daily active nodes",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "published": "Mon, 30 Nov 2026 21:32:56 +0530",
+    "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.\n\nAnyone who keeps an AWS key in",
+    "analysis": {
+      "issue": "easyDNS disclosed a breach exposing customer data, stored AWS keys, and easyMail password hashes, with customers reporting unauthorized key use",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "published": "Mon, 30 Nov 2026 20:46:38 +0530",
+    "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems.\n\nSome of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+    "analysis": {
+      "issue": "This week's cybersecurity recap covers the 1Password breach, iPhone attacks, Drupal exploits, AI-assisted ransomware, GitHub poisoning, and encryption",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware",
+        "Vulnerability",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "published": "Mon, 30 Nov 2026 17:53:02 +0530",
+    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.\n\nThe maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.\n\nThe flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+    "analysis": {
+      "issue": "A critical RabbitMQ flaw lets unauthenticated callers mint privileged tokens on affected OAuth2 deployments, potentially gaining administrator access",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "published": "Mon, 30 Nov 2026 17:34:14 +0530",
+    "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.\n\n\"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+    "analysis": {
+      "issue": "ThreatBook has discontinued CyberStrikeAI after attackers abused the AI penetration testing tool, though independent forks remain accessible",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+    "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "published": "Mon, 30 Nov 2026 16:13:14 +0530",
+    "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.\n\nIn local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+    "analysis": {
+      "issue": "org fixes a critical gem upload flaw chained with a Ruby memory corruption bug to demonstrate code execution in local testing",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "published": "Mon, 30 Nov 2026 14:21:11 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+    "analysis": {
+      "issue": "Godfather Tech Android malware targets 182 banks and 38 crypto and payment platforms with phishing overlays, remote control, and AI profiling",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware",
+        "Phishing"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
     "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
     "published": "Mon, 30 Nov 2026 11:16:07 +0530",
@@ -36,13 +183,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "published": "Fri, 27 Nov 2026 22:06:11 +0530",
-    "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+    "source": "Bleeping Computer",
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+    "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+    "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
     "analysis": {
-      "issue": "Suspected Vietnam-linked WeaveLotus hackers compromised five Thai and Philippine targets and conducted reconnaissance against Indonesian agencies",
+      "issue": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -54,35 +201,17 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "published": "Fri, 27 Nov 2026 17:19:34 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+    "source": "Bleeping Computer",
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "published": "Mon, 30 Nov 2026 16:26:26 -0500",
+    "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
     "analysis": {
-      "issue": "Attackers abused a Microsoft Store app called Setup Assistant to deploy Vinci RAT, a previously undocumented PowerShell-based remote access trojan",
+      "issue": "Education technology company Turnitin has issued an update on last week’s cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "published": "Fri, 27 Nov 2026 16:02:18 +0530",
-    "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-    "analysis": {
-      "issue": "Continuous security posture visibility helps teams address outdated metrics, fragmented data, and the growing pace of AI-accelerated threats",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
+      "severity": "High",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -90,142 +219,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "published": "Fri, 27 Nov 2026 14:59:30 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-    "analysis": {
-      "issue": "Trojanized Q-Dir and DesktopOK installers from SoftwareOK's official website deploy a Python RAT capable of remote command execution",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "published": "Fri, 27 Nov 2026 11:34:20 +0530",
-    "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-    "analysis": {
-      "issue": "Switzerland confirms its first five cyberattacks using AI agents, four of which succeeded, including two against critical infrastructure",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "published": "Fri, 27 Nov 2026 11:18:20 +0530",
-    "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-    "analysis": {
-      "issue": "31 zero-day PoC demonstrates unauthenticated remote code execution in four HTTP requests when guest access is enabled",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-    "published": "Fri, 27 Nov 2026 01:09:57 +0530",
-    "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.\n\nThen there’s the question of who gets to use what. Stolen logins are opening",
-    "analysis": {
-      "issue": "This week's ThreatsDay tracks hidden browser threats, critical NGINX flaws, credential theft, ransomware trends, and major cybercrime busts",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-    "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-    "published": "Thu, 26 Nov 2026 20:43:41 +0530",
-    "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025.\n\n\"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-    "analysis": {
-      "issue": "SafeDep found a PolinRider Python loader in 375 GitHub repositories that uses Ethereum transactions to retrieve and execute JavaScript",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
     "source": "Bleeping Computer",
-    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "published": "Sun, 29 Nov 2026 10:16:42 -0500",
-    "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+    "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "published": "Mon, 30 Nov 2026 15:18:59 -0500",
+    "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
     "analysis": {
-      "issue": "New Balance Japan suffered a third-party data breach that exposed 3",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-    "published": "Sun, 29 Nov 2026 09:20:29 -0500",
-    "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-    "analysis": {
-      "issue": "An employee can have a strong password and multifactor authentication enabled and still lose control of an account",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "College Board confirms data breach after unauthorized password changes",
-    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "published": "Sat, 28 Nov 2026 12:45:59 -0500",
-    "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-    "analysis": {
-      "issue": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems",
+      "issue": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -233,41 +233,60 @@
       "cves": [],
       "threat_categories": [
         "Data Breach",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "published": "Sat, 28 Nov 2026 10:32:49 -0500",
-    "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-    "analysis": {
-      "issue": "Story updated with additional information from cybersecurity researchers who initially discovered the attack",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware",
         "Supply Chain"
       ]
     }
   },
   {
     "source": "Bleeping Computer",
-    "title": "pCloud confirms password manager hack after suspicious login alerts",
-    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-    "published": "Fri, 27 Nov 2026 14:26:04 -0500",
-    "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+    "published": "Mon, 30 Nov 2026 11:20:14 -0500",
+    "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
     "analysis": {
-      "issue": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled",
+      "issue": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "AI agents can cut security corners—and you wouldn’t even notice",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "published": "Mon, 30 Nov 2026 10:01:11 -0500",
+    "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+    "analysis": {
+      "issue": "AI is starting to take on real work, not just answer simple questions",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "published": "Mon, 30 Nov 2026 08:08:08 -0500",
+    "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+    "analysis": {
+      "issue": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -276,37 +295,21 @@
   },
   {
     "source": "Bleeping Computer",
-    "title": "New Boston Scientific data breach exposes personal, medical info",
-    "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "published": "Fri, 27 Nov 2026 13:57:42 -0500",
-    "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "published": "Mon, 30 Nov 2026 07:39:54 -0500",
+    "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
     "analysis": {
-      "issue": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-    "published": "Fri, 27 Nov 2026 12:06:13 -0500",
-    "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-    "analysis": {
-      "issue": "Update about released security fix added to the end of the article",
+      "issue": "js servers have been targeted in a campaign dubbed 'React2Keys' that stole more than 50,000 credentials from at least 19,000 hosts at 400 organizations",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Critical",
-      "cves": [],
+      "cves": [
+        "CVE-2025-55182"
+      ],
       "threat_categories": [
+        "Ransomware",
         "Vulnerability",
         "Malware",
         "Phishing"
@@ -315,12 +318,12 @@
   },
   {
     "source": "Bleeping Computer",
-    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "published": "Fri, 27 Nov 2026 10:09:40 -0500",
-    "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+    "title": "Com group leader gets 14.5 years for blackmailing young girls",
+    "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+    "published": "Mon, 30 Nov 2026 06:24:10 -0500",
+    "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
     "analysis": {
-      "issue": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department",
+      "issue": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -333,37 +336,37 @@
   },
   {
     "source": "Bleeping Computer",
-    "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-    "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "published": "Fri, 27 Nov 2026 10:00:10 -0500",
-    "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
+    "title": "RuneScape dev discloses breach, warns players to change passwords",
+    "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "published": "Mon, 30 Nov 2026 05:10:14 -0500",
+    "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
     "analysis": {
-      "issue": "When discussing IT infrastructure security, the focus is usually on firewalls, EDR, backup, vulnerability management, and network segmentation",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-    "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-    "published": "Fri, 27 Nov 2026 09:22:06 -0500",
-    "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-    "analysis": {
-      "issue": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal se",
+      "issue": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Malware"
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "easyDNS data breach exposes customer personal info, AWS keys",
+    "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "published": "Mon, 30 Nov 2026 03:53:56 -0500",
+    "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+    "analysis": {
+      "issue": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
       ]
     }
   },
@@ -549,11 +552,107 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-96951",
-        "CVE-2026-108398"
+        "CVE-2026-108398",
+        "CVE-2026-96951"
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+    "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+    "published": "Mon, 30 Nov 2026 18:55:41 +0000",
+    "summary": "<p>pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.</p>\n<p>The post <a href=\"https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/\">pCloud Says Hackers Accessed Encrypted Password Manager Data</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "Phishing"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+    "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+    "published": "Mon, 30 Nov 2026 18:38:45 +0000",
+    "summary": "<p>The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.</p>\n<p>The post <a href=\"https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/\">&#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+    "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "published": "Mon, 30 Nov 2026 18:27:07 +0000",
+    "summary": "<p>The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.</p>\n<p>The post <a href=\"https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/\">SAT Administrator College Board Breached in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+    "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+    "published": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "summary": "<p>Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption.</p>\n<p>The post <a href=\"https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/\">Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Boston Scientific Data Breach Exposes 177,000 People",
+    "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+    "published": "Mon, 30 Nov 2026 10:02:45 +0000",
+    "summary": "<p>The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. </p>\n<p>The post <a href=\"https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/\">Boston Scientific Data Breach Exposes 177,000 People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Phishing"
       ]
     }
   },
@@ -648,117 +747,15 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-133555",
         "CVE-2026-129514",
-        "CVE-2026-124283",
-        "CVE-2026-130411"
+        "CVE-2026-133555",
+        "CVE-2026-130411",
+        "CVE-2026-124283"
       ],
       "threat_categories": [
         "Data Breach",
         "Vulnerability",
         "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-    "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "published": "Fri, 27 Nov 2026 07:36:14 +0000",
-    "summary": "<p>SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.</p>\n<p>The post <a href=\"https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/\">SAP Confirms Cyberattack, Source Code Reportedly Compromised  </a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-    "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-    "published": "Thu, 26 Nov 2026 17:06:55 +0000",
-    "summary": "<p>FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.</p>\n<p>The post <a href=\"https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/\">FIFA Says It Has Been Victim of a Cyberattack Accessing &#8216;Personal and Business Information&#8217;</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-    "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-    "published": "Thu, 26 Nov 2026 13:04:06 +0000",
-    "summary": "<p>Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/\">Critical Juniper Session Smart Conductor Flaw Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-103406"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-    "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-    "published": "Thu, 26 Nov 2026 11:35:25 +0000",
-    "summary": "<p>Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.</p>\n<p>The post <a href=\"https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/\">Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-133323",
-        "CVE-2026-133324",
-        "CVE-2026-133275",
-        "CVE-2026-133303",
-        "CVE-2026-133311"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-    "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-    "published": "Thu, 26 Nov 2026 09:12:26 +0000",
-    "summary": "<p>Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap.</p>\n<p>The post <a href=\"https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/\">Drupal Installer Patch Left a Gap Attackers Are Already Exploiting</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2026-136716",
-        "CVE-2026-132165"
-      ],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -944,13 +941,31 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-124194",
         "CVE-2026-118146",
         "CVE-2026-118148",
-        "CVE-2026-124194",
         "CVE-2026-113862"
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Recorded Future",
+    "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
+    "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
+    "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "summary": "Discover how combining Malicious Traffic Analysis and Digital Risk Protection helps organizations anticipate and mitigate ransomware threats.",
+    "analysis": {
+      "issue": "Discover how combining Malicious Traffic Analysis and Digital Risk Protection helps organizations anticipate and mitigate ransomware threats",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware"
       ]
     }
   },
@@ -1106,24 +1121,6 @@
     "summary": "Discover 2026 trends in AI-enabled cyber threats, supply-chain vulnerabilities, state-sponsored agentic attacks, and key mitigations.",
     "analysis": {
       "issue": "Discover 2026 trends in AI-enabled cyber threats, supply-chain vulnerabilities, state-sponsored agentic attacks, and key mitigations",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Recorded Future",
-    "title": "DoppelCart Fraud Network Grows to More Than 250,000 Domains",
-    "link": "https://www.recordedfuture.com/blog/doppelcart-fraud-network-grows-domains",
-    "published": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "summary": "Explore DoppelCart, a 260K+ domain shopping fraud network impersonating global brands, utilizing shared infrastructure and Medusa.",
-    "analysis": {
-      "issue": "Explore DoppelCart, a 260K+ domain shopping fraud network impersonating global brands, utilizing shared infrastructure and Medusa",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -1301,8 +1298,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1327,6 +1324,24 @@
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "Hackers trigger password resets in College Board breach",
+    "link": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
+    "published": "Mon, 30 Nov 2026 12:16:32 GMT",
+    "summary": "College Board suspects hackers used AI tools to gain access to its account registration and financial aid systems.",
+    "analysis": {
+      "issue": "On Thanksgiving, US students began receiving emails from College Board saying their passwords had changed, even though they hadn’t asked for a reset",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
       ]
     }
   },
@@ -1500,13 +1515,13 @@
     }
   },
   {
-    "source": "Malwarebytes",
-    "title": "New Windows security check could let apps block access",
-    "link": "https://www.malwarebytes.com/blog/news/2026/11/new-windows-security-check-could-let-apps-block-access",
-    "published": "Tue, 24 Nov 2026 12:22:17 GMT",
-    "summary": "Windows baseline protection will show which of eight safeguards your PC is missing and help you turn them on.",
+    "source": "Crowdstrike Blog",
+    "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+    "published": "Nov 30, 2026 00:00:00-0800",
+    "summary": "",
     "analysis": {
-      "issue": "Microsoft announced plans to introduce Windows baseline protection, a feature that brings eight existing safeguards together into a single, verifiable security status",
+      "issue": "A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -1683,22 +1698,18 @@
     }
   },
   {
-    "source": "Crowdstrike Blog",
-    "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
-    "published": "Nov 12, 2026 00:00:00-0600",
-    "summary": "",
-    "analysis": {
-      "issue": "IDC places CrowdStrike in the Leaders category of its inaugural MarketScape for Augmented Identity Security Solutions",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
+    "source": "Cisa Alerts",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "published": "Mon, 30 Nov 26 12:00:00 +0000",
+    "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added two new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-61500\" target=\"_blank\">CVE-2026-61500</a> Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125160\" target=\"_blank\">CVE-2026-125160</a> TYPO3 CMS Information Disclosure Vulnerability</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>"
+  },
+  {
+    "source": "Cisa Alerts",
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "published": "Mon, 30 Nov 26 12:00:00 +0000",
+    "summary": "<h2><strong>Purpose</strong></h2>\n<p>CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities.</p>\n<p>As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations.</p>\n<h2><strong>Actions to Take</strong></h2>\n<p>AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued. Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach. CISA urges organizations to immediately take the following actions to help defend their networks:</p>\n<h3>Reduce Exposure</h3>\n<ul>\n<li><strong>Limit internet-facing assets</strong>.<strong> </strong>Implement compensating controls where it is not feasible to remove internet exposure. See CISA’s<strong>&nbsp;</strong><a href=\"https://www.cisa.gov/resources-tools/resources/exposure-reduction\">Internet Exposure Reduction Guidance</a>.</li>\n<li><strong>Implement effective patch management</strong>. Apply security updates promptly and prioritize the highest-risk vulnerabilities. If patching is not immediately feasible, consider removing the asset or implementing compensating controls.&nbsp;<br />\n<ul type=\"circle\">\n<li>For a framework to prioritize remediation, see CISA’s <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04</a> and <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">associated implementation guidance</a>.&nbsp;</li>\n</ul>\n</li>\n<li><strong>Adopt phishing-resistant multifactor authentication (MFA)</strong> and eliminate legacy authentication methods.</li>\n<li><strong>Use principles of least privilege</strong>. Verify that accounts, roles, and processes operate with the minimum permissions necessary.<br />\n<ul type=\"circle\">\n<li>Give public-facing appliances and service principals access only to the internal resources they need to perform their assigned functions.</li>\n</ul>\n</li>\n<li><strong>Segment networks</strong>. Implement physical or logical boundaries within networks to limit the impact of compromise.</li>\n</ul>\n<h3><strong>Enhance Detection Capabilities</strong></h3>\n<ul type=\"square\">\n<li><strong>Collect and offload logs</strong>. Centralize security and operational logs in a separate security information and event management (SIEM) platform that network defenders monitor and protect from tampering.</li>\n<li><strong>Improve detections for automated intrusions</strong>. Monitor for high-volume bursts of activity and disabled security tools consistent with AOF-enabled compromise.<br />\n<ul type=\"circle\">\n<li>Examine outgoing network traffic for activity that deviates from a system’s normal operations as AOFs may connect to external services while exploiting vulnerabilities or exfiltrating data.</li>\n</ul>\n</li>\n</ul>\n<h3><strong>Develop and Practice Incident Response Plans</strong></h3>\n<ul type=\"square\">\n<li><strong>Create and rehearse incident response plans</strong>. Develop and regularly exercise incident response playbooks for AOF-enabled incidents, including public-facing exploitation, identity compromise, API authorization abuse, and exposure of secrets or credentials.</li>\n<li><strong>Identify system owners</strong>. Designate authorized users to perform preapproved and tested containment actions during an incident.</li>\n<li><strong>Practice forensic collection procedures</strong>. Ensure teams can rapidly preserve forensic evidence across major enterprise platforms. Validate processes for collecting support bundles, disk images, files, and memory captures.</li>\n</ul>\n<h2><strong>Resources</strong></h2>\n<p>CISA urges network defenders to review the following resources and apply necessary updates:</p>\n<ul type=\"square\">\n<li>FBI Flash: <a href=\"https://www.ic3.gov/CSA/2026/261113.pdf\" target=\"_blank\">Threat Overview of ARTEX Autonomous Penetration Testing Framework</a></li>\n<li>Canadian Centre for Cyber Security (Cyber Centre) Cybersecurity Advisory: <a href=\"https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks\" target=\"_blank\">Cyber threat actors increasingly use automated and ai-enabled tools in cyber attacks</a></li>\n<li>United Kingdom National Cyber Security Centre’s (NCSC-UK) Alert: <a href=\"https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks\" target=\"_blank\">Familiar weaknesses, exploited faster: defending against agentic cyber attacks</a></li>\n<li>Google blog: <a href=\"https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks\" target=\"_blank\">ARTEX and Friends: Enter Agentic Offensive Frameworks</a></li>\n<li>Microsoft blog: <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/\" target=\"_blank\">ARTEX abuse expands as cybercriminals target financial sector</a></li>\n<li>CISA, FBI, and international partners guidance: <a href=\"https://www.cisa.gov/resources-tools/resources/communicating-under-pressure-best-practices-service-providers\">Communicating Under Pressure: Best Practices for Service Providers</a></li>\n</ul>\n<h2><strong>Disclaimer</strong></h2>\n<p>The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA. </p>\n<h2><strong>Acknowledgements&nbsp;</strong></h2>\n<p>The Canadian Centre for Cyber Security (Cyber Centre) contributed to this Alert.</p>"
   },
   {
     "source": "Cisa Alerts",
@@ -1716,13 +1727,6 @@
   },
   {
     "source": "Cisa Alerts",
-    "title": "AutomationDirect C-More EA9 Programming Software",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-    "published": "Tue, 24 Nov 26 12:00:00 +0000",
-    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file.</strong></p>\n<p>The following versions of AutomationDirect C-More EA9 Programming Software are affected:</p>\n<ul>\n<li>C-More EA9 Programming Software &lt;=V6.80 (CVE-2026-127280)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 7.8</td>\n<td>AutomationDirect</td>\n<td>C-More EA9 Programming Software</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Heap-based Buffer Overflow</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Critical Manufacturing, Energy, Water and Wastewater Systems</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>United States</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-127280</div>\n<div class=\"c-expandable-textbox__body\">C-More EA9 Programming Software V6.80 does not adequately validate data read from a project file before using it in heap memory operations. A crafted file causes a heap buffer overrun during file open, resulting in heap corruption and instability within the application. An attacker can exploit this vulnerability by convincing a user to open a malicious project file delivered through common distribution channels such as email, file sharing, or removable media.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>AutomationDirect C-More EA9 Programming Software &lt;=V6.80</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Update C-More EA9 Programming Software to V6.81: https://www.automationdirect.com/support/software-downloads</p>\n</div>\n<div>\n<p><strong>Mitigation</strong><br />If you cannot update to the latest software or firmware version right away, apply the following compensating controls to reduce risk until the update can be performed. These measures are temporary and do not replace the update, which remains the primary and recommended remediation. Apply these controls as appropriate based on the vulnerability, assessed risk, operational requirements, and characteristics of your environment. Implement changes under your established management-of-change process. Before implementing isolation, access-control, or network-configuration changes, evaluate potential impacts to safety, availability, and essential operational functions. • Isolate affected engineering workstations and OT systems from external and nonessential networks, including the internet and corporate IT networks, where operationally feasible. • Disable or tightly restrict vendor, contractor, and other remote access to the affected OT environment until the vulnerability can be remediated. Where remote access is operationally required, use a hardened jump host, enforce multi-factor authentication, apply least-privilege access, and limit access to authorized, time-bound sessions. • Use trusted, dedicated OT networks for device communication. Where practicable and appropriate to the assessed risk, use dedicated or physically separated infrastructure for higher-criticality systems. Where logical segmentation is used, ensure segmentation controls are appropriately configured, secured, and monitored. • Restrict both physical and logical access to affected systems to authorized personnel only. Apply least-privilege principles to administrative, engineering, maintenance, and service access. • Configure application allowlisting, where supported, so that only trusted and pre-approved applications are permitted to execute. Block unauthorized software. • Use appropriate antivirus or endpoint detection and response (EDR) tools where supported and compatible with the affected system. Configure host-based and network firewalls to permit only required communications. • Disable unnecessary services, ports, protocols, and communication pathways associated with the affected systems. Where a service or protocol cannot be disabled for operational reasons, restrict access to trusted systems and authorized users wherever possible. • Enable and regularly review available system, security, and network logs to identify suspicious or unauthorized activity. Where appropriate, monitor communications to and from affected systems for unexpected connections or changes in network behavior. • Maintain secure, tested, and preferably offline backups of PLC programs, device configurations, engineering workstation configurations, and other information necessary to restore operations. Periodically verify that backups can be successfully restored. • Verify that critical OT functions can continue operating without unnecessary dependencies on external networks, cloud services, remote-access services, corporate IT services, or other nonessential systems. • If removable media is required to transfer files into an isolated or restricted environment, use controlled and trusted media and scan it for malicious content before use. • Continuously evaluate the risks associated with operating vulnerable or outdated firmware or software. Adjust compensating controls as the threat environment, operational requirements, or available vulnerability information changes. These compensating controls are intended to reduce exposure while remediation is pending. Organizations should prioritize applying the vendor-provided update as soon as it can be safely tested and deployed within the operational environment.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/122.html\">CWE-122 Heap-based Buffer Overflow</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>7.8</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H\">CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>8.4</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N\">CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127280\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>rgod of TrendAI Zero Day Initiative reported this vulnerability to CISA.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-24</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-24</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
-  },
-  {
-    "source": "Cisa Alerts",
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "published": "Tue, 24 Nov 26 12:00:00 +0000",
@@ -1730,17 +1734,24 @@
   },
   {
     "source": "Cisa Alerts",
-    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-    "published": "Tue, 24 Nov 26 12:00:00 +0000",
-    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code.</strong></p>\n<p>The following versions of Schneider Electric EcoStruxure Power Build Rapsody software are affected:</p>\n<ul>\n<li>EcoStruxure Power Build Rapsody software vers:generic/&lt;=2.9.1.0_FR, 2.9.12.0101_FR, vers:generic/&lt;=2.8.5.0301_ESP, 2.9.5.0000_ESP, vers:generic/&lt;=2.8.7.0101_PT, 2.9.7.0000_PT, vers:generic/&lt;=2.8.8.0201_BEL(FR), 2.9.8.0000_BELFR, vers:generic/&lt;=2.8.3.0201_BEL(EN), 2.9.3.0000_BELEN, vers:generic/&lt;=2.8.4.0401_INT(EN), 2.9.4.0000_INTEN, vers:generic/&lt;=2.8.6.0000_INT(FR), 2.9.6.0000_INTFR, vers:generic/&lt;=2.8.2.0000_NL, 2.9.6.0000_NL (CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 5.3</td>\n<td>Schneider Electric</td>\n<td>EcoStruxure Power Build Rapsody software</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Use After Free</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Energy, Critical Manufacturing, Commercial Facilities</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>France</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-119055</div>\n<div class=\"c-expandable-textbox__body\">A CWE- 416: Use After Free vulnerability exists that could cause arbitrary code execution when a local attacker could trick the end user to open a specially crafted malicious SSD file.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>8 Affected Products</h4>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions FR 2.9.1.0 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions ESP 2.8.5.0301 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions PT 2.8.7.0101 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(FR) 2.8.8.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(EN) 2.8.3.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(EN) 2.8.4.0401 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(FR) 2.8.6.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions NL 2.8.2.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/416.html\">CWE-416 Use After Free</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>5.3</td>\n<td>MEDIUM</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L\">CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119055\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Schneider Electric CPCERT reported this vulnerability to CISA.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>&nbsp;</p>\n<hr />\n<h2>Advisory Conversion Disclaimer</h2>\n<p>This ICSA is a verbatim republication of Schneider Electric CPCERT SEVD-2026-314-01 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory. This is republished to CISA's website as a means of increasing visibility and is provided \"as-is\" for informational purposes only. CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory. Further, CISA does not endorse any commercial product or service. Please contact Schneider Electric CPCERT directly for any questions regarding this advisory.</p>\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-10</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-10</td>\n<td>1</td>\n<td>Original Release</td>\n</tr>\n<tr>\n<td>2026-11-24</td>\n<td>2</td>\n<td>Initial CISA Republication of Schneider Electric CPCERT SEVD-2026-314-01 advisory</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
-  },
-  {
-    "source": "Cisa Alerts",
     "title": "Danfoss AK-SM 8xxA Series",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
     "published": "Tue, 24 Nov 26 12:00:00 +0000",
     "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-03.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges.</strong></p>\n<p>The following versions of Danfoss AK-SM 8xxA Series are affected:</p>\n<ul>\n<li>AK-SM8xxA &lt;=5.4.0 (CVE-2026-129713)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 9.8</td>\n<td>Danfoss</td>\n<td>AK-SM8xxA</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Stack-based Buffer Overflow</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Commercial Facilities</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>Denmark</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-129713</div>\n<div class=\"c-expandable-textbox__body\">A stack-based buffer overflow in an unauthenticated CGI handler of the Danfoss AK-SM 8xxA Series controller allows remote attackers to send specially crafted HTTP/S POST requests, leading to memory corruption, webserver restart and hypothetically potential arbitrary code execution with webserver privileges. Authentication is not required to exploit this vulnerability.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>Danfoss AK-SM8xxA &lt;=5.4.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Mitigation</strong><br />This vulnerability will be addressed in an upcoming Danfoss AK-SM 800A Series software release (version 5.5.x). In addition, Danfoss will remove the ability for users to disable Strict Mode in future software releases.</p>\n</div>\n<div>\n<p><strong>Mitigation</strong><br />Until a software update is available, Danfoss recommends the following mitigations: * Follow the guidance provided in the product documentation and do not expose devices directly to the Internet or assign them public IP addresses. * Restrict remote access to affected devices by using a secure VPN or other protected network architecture. * Configure all affected devices to operate in Strict Mode, which provides enhanced security protections. * Use strong, unique passwords for all user accounts and administrative access. * For additional security recommendations and best practices see the Danfoss AK-SM 800 security guidance page: https://www.danfoss.com/en/service-and-support/downloads/dcs/adap-kool-software/ak-sm-800a/#tab-overview</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/121.html\">CWE-121 Stack-based Buffer Overflow</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>9.8</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\">CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>9.3</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N\">CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129713\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Carlo Meijer of Midnight Blue reported CVE-2026-129713 to CISA.</li>\n</ul>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-24</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-24</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
+  },
+  {
+    "source": "Cisa Alerts",
+    "title": "AutomationDirect C-More EA9 Programming Software",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+    "published": "Tue, 24 Nov 26 12:00:00 +0000",
+    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-01.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file.</strong></p>\n<p>The following versions of AutomationDirect C-More EA9 Programming Software are affected:</p>\n<ul>\n<li>C-More EA9 Programming Software &lt;=V6.80 (CVE-2026-127280)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 7.8</td>\n<td>AutomationDirect</td>\n<td>C-More EA9 Programming Software</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Heap-based Buffer Overflow</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Critical Manufacturing, Energy, Water and Wastewater Systems</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>United States</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-127280</div>\n<div class=\"c-expandable-textbox__body\">C-More EA9 Programming Software V6.80 does not adequately validate data read from a project file before using it in heap memory operations. A crafted file causes a heap buffer overrun during file open, resulting in heap corruption and instability within the application. An attacker can exploit this vulnerability by convincing a user to open a malicious project file delivered through common distribution channels such as email, file sharing, or removable media.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>AutomationDirect C-More EA9 Programming Software &lt;=V6.80</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Update C-More EA9 Programming Software to V6.81: https://www.automationdirect.com/support/software-downloads</p>\n</div>\n<div>\n<p><strong>Mitigation</strong><br />If you cannot update to the latest software or firmware version right away, apply the following compensating controls to reduce risk until the update can be performed. These measures are temporary and do not replace the update, which remains the primary and recommended remediation. Apply these controls as appropriate based on the vulnerability, assessed risk, operational requirements, and characteristics of your environment. Implement changes under your established management-of-change process. Before implementing isolation, access-control, or network-configuration changes, evaluate potential impacts to safety, availability, and essential operational functions. • Isolate affected engineering workstations and OT systems from external and nonessential networks, including the internet and corporate IT networks, where operationally feasible. • Disable or tightly restrict vendor, contractor, and other remote access to the affected OT environment until the vulnerability can be remediated. Where remote access is operationally required, use a hardened jump host, enforce multi-factor authentication, apply least-privilege access, and limit access to authorized, time-bound sessions. • Use trusted, dedicated OT networks for device communication. Where practicable and appropriate to the assessed risk, use dedicated or physically separated infrastructure for higher-criticality systems. Where logical segmentation is used, ensure segmentation controls are appropriately configured, secured, and monitored. • Restrict both physical and logical access to affected systems to authorized personnel only. Apply least-privilege principles to administrative, engineering, maintenance, and service access. • Configure application allowlisting, where supported, so that only trusted and pre-approved applications are permitted to execute. Block unauthorized software. • Use appropriate antivirus or endpoint detection and response (EDR) tools where supported and compatible with the affected system. Configure host-based and network firewalls to permit only required communications. • Disable unnecessary services, ports, protocols, and communication pathways associated with the affected systems. Where a service or protocol cannot be disabled for operational reasons, restrict access to trusted systems and authorized users wherever possible. • Enable and regularly review available system, security, and network logs to identify suspicious or unauthorized activity. Where appropriate, monitor communications to and from affected systems for unexpected connections or changes in network behavior. • Maintain secure, tested, and preferably offline backups of PLC programs, device configurations, engineering workstation configurations, and other information necessary to restore operations. Periodically verify that backups can be successfully restored. • Verify that critical OT functions can continue operating without unnecessary dependencies on external networks, cloud services, remote-access services, corporate IT services, or other nonessential systems. • If removable media is required to transfer files into an isolated or restricted environment, use controlled and trusted media and scan it for malicious content before use. • Continuously evaluate the risks associated with operating vulnerable or outdated firmware or software. Adjust compensating controls as the threat environment, operational requirements, or available vulnerability information changes. These compensating controls are intended to reduce exposure while remediation is pending. Organizations should prioritize applying the vendor-provided update as soon as it can be safely tested and deployed within the operational environment.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/122.html\">CWE-122 Heap-based Buffer Overflow</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>7.8</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H\">CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>8.4</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N\">CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127280\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>rgod of TrendAI Zero Day Initiative reported this vulnerability to CISA.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-24</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-24</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
+  },
+  {
+    "source": "Cisa Alerts",
+    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+    "published": "Tue, 24 Nov 26 12:00:00 +0000",
+    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code.</strong></p>\n<p>The following versions of Schneider Electric EcoStruxure Power Build Rapsody software are affected:</p>\n<ul>\n<li>EcoStruxure Power Build Rapsody software vers:generic/&lt;=2.9.1.0_FR, 2.9.12.0101_FR, vers:generic/&lt;=2.8.5.0301_ESP, 2.9.5.0000_ESP, vers:generic/&lt;=2.8.7.0101_PT, 2.9.7.0000_PT, vers:generic/&lt;=2.8.8.0201_BEL(FR), 2.9.8.0000_BELFR, vers:generic/&lt;=2.8.3.0201_BEL(EN), 2.9.3.0000_BELEN, vers:generic/&lt;=2.8.4.0401_INT(EN), 2.9.4.0000_INTEN, vers:generic/&lt;=2.8.6.0000_INT(FR), 2.9.6.0000_INTFR, vers:generic/&lt;=2.8.2.0000_NL, 2.9.6.0000_NL (CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 5.3</td>\n<td>Schneider Electric</td>\n<td>EcoStruxure Power Build Rapsody software</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Use After Free</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Energy, Critical Manufacturing, Commercial Facilities</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>France</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-119055</div>\n<div class=\"c-expandable-textbox__body\">A CWE- 416: Use After Free vulnerability exists that could cause arbitrary code execution when a local attacker could trick the end user to open a specially crafted malicious SSD file.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>8 Affected Products</h4>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions FR 2.9.1.0 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions ESP 2.8.5.0301 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions PT 2.8.7.0101 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(FR) 2.8.8.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(EN) 2.8.3.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(EN) 2.8.4.0401 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(FR) 2.8.6.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions NL 2.8.2.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure™ Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/416.html\">CWE-416 Use After Free</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>5.3</td>\n<td>MEDIUM</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L\">CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119055\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Schneider Electric CPCERT reported this vulnerability to CISA.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>&nbsp;</p>\n<hr />\n<h2>Advisory Conversion Disclaimer</h2>\n<p>This ICSA is a verbatim republication of Schneider Electric CPCERT SEVD-2026-314-01 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory. This is republished to CISA's website as a means of increasing visibility and is provided \"as-is\" for informational purposes only. CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory. Further, CISA does not endorse any commercial product or service. Please contact Schneider Electric CPCERT directly for any questions regarding this advisory.</p>\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-10</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-10</td>\n<td>1</td>\n<td>Original Release</td>\n</tr>\n<tr>\n<td>2026-11-24</td>\n<td>2</td>\n<td>Initial CISA Republication of Schneider Electric CPCERT SEVD-2026-314-01 advisory</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
   },
   {
     "source": "Cisa Alerts",
@@ -1755,19 +1766,5 @@
     "link": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
     "published": "Fri, 20 Nov 26 12:00:00 +0000",
     "summary": "<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2025-42884\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2025-42884</u></a> SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability</li>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-76466\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-76466</u></a> Cisco Expressway Series Use of Hard-coded Credentials Vulnerability</li>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-123890\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-123890</u></a> VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability</li>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-129448\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-129448</u></a> Apache Roller Deserialization of Untrusted Data Vulnerability</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp;</p>\n<p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.&nbsp;</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" target=\"_blank\"><u>specified criteria</u></a>.&nbsp;</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;</p>\n</div>"
-  },
-  {
-    "source": "Cisa Alerts",
-    "title": "libumqtt",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-    "published": "Thu, 19 Nov 26 12:00:00 +0000",
-    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-323-03.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure.</strong></p>\n<p>The following versions of libumqtt are affected:</p>\n<ul>\n<li>libumqtt &lt;=1.1.1 (CVE-2026-125132)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 8.6</td>\n<td>libumqtt</td>\n<td>libumqtt</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Integer Underflow (Wrap or Wraparound)</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Critical Manufacturing, Energy, Information Technology, Transportation Systems, Water and Wastewater</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>China</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-125132</div>\n<div class=\"c-expandable-textbox__body\">The affected product is vulnerable to an integer underflow which may allow a remote attacker to cause a denial of service, memory corruption, or information disclosure.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>libumqtt libumqtt &lt;=1.1.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />The repository owners of libumqtt did not respond to CISA's request for coordination. Users are encouraged to reach out to libumqtt for support. Their GitHub page is located at https://github.com/zhaojh329/libumqtt.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/191.html\">CWE-191 Integer Underflow (Wrap or Wraparound)</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>8.6</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H\">CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>8.8</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N\">CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125132\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Joseph Devasia reported this vulnerability to CISA</li>\n</ul>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting this vulnerability has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-19</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-19</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
-  },
-  {
-    "source": "Cisa Alerts",
-    "title": "Elecbrakes EB2, VM1, ELBC2000",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-    "published": "Thu, 19 Nov 26 12:00:00 +0000",
-    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-323-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features.</strong></p>\n<p>The following versions of Elecbrakes EB2, VM1, ELBC2000 are affected:</p>\n<ul>\n<li>EB2 &lt;=3.0.4.2.0 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805)</li>\n<li>ELBC2000 vers:all/* (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805)</li>\n<li>VM1 &lt;1.3.4.2.1 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 9.6</td>\n<td>Elecbrakes</td>\n<td>EB2</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>3 Vulnerabilities</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Exposed Dangerous Method or Function, Authentication Bypass by Capture-replay, Missing Authentication for Critical Function</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Transportation Systems</li>\n<li><strong>Countries/Areas Deployed: </strong>Australia, New Zealand</li>\n<li><strong>Company Headquarters Location: </strong>Australia</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"icsa-etb-toggle-wrapper\"><a class=\"icsa-etb-toggle-all\" href=\"https://www.cisa.gov/\">Expand All +</a></div>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-124281</div>\n<div class=\"c-expandable-textbox__body\">The affected product uses an unprotected firmware-update channel, which may allow for unauthorized firmware modification.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>3 Affected Products</h4>\n<hr />\n<h5>Elecbrakes EB2 &lt;=3.0.4.2.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (EB2 3.0.4.4.3). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes VM1 &lt;1.3.4.2.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (VM1 1.3.4.2.1). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes ELBC2000 vers:all/*</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />This device is the predecessor to the EB2 and the VM1 and is no longer sold. The vendor is determining how to address these vulnerabilities for this particular controller.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/749.html\">CWE-749 Exposed Dangerous Method or Function</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>6.1</td>\n<td>MEDIUM</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:L\">CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:L</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>5.3</td>\n<td>MEDIUM</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:L/SA:L\">CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:L/SA:L</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124281\">View CVE Details</a></p>\n</div>\n</div>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-125273</div>\n<div class=\"c-expandable-textbox__body\">No replay or command-integrity protection. Commands lack sequence numbers, nonces, or session tokens; captured commands can be replayed, and the last command persists across sessions.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>6 Affected Products</h4>\n<hr />\n<h5>Elecbrakes EB2 &lt;=3.0.4.2.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (EB2 3.0.4.4.3). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes VM1 &lt;1.3.4.2.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (VM1 1.3.4.2.1). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes ELBC2000 vers:all/*</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />This device is the predecessor to the EB2 and the VM1 and is no longer sold. The vendor is determining how to address these vulnerabilities for this particular controller.</p>\n</div>\n<hr />\n<h5>Elecbrakes EB2 &lt;=3.0.4.2.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (EB2 3.0.4.4.3). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes ELBC2000 vers:all/*</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />This device is the predecessor to the EB2 and the VM1 and is no longer sold. The vendor is determining how to address these vulnerabilities for this particular controller.</p>\n</div>\n<hr />\n<h5>Elecbrakes VM1 &lt;1.3.4.2.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (VM1 1.3.4.2.1). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/294.html\">CWE-294 Authentication Bypass by Capture-replay</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>9.6</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H\">CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>8.5</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:L/SI:H/SA:H/S:P\">CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:L/SI:H/SA:H/S:P</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125273\">View CVE Details</a></p>\n</div>\n</div>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-96805</div>\n<div class=\"c-expandable-textbox__body\">The affected product has an unauthenticated command injection, which may allow an in-range BLE device to gain access to write to the control interface and influence braking with no authentication or pairing.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>9 Affected Products</h4>\n<hr />\n<h5>Elecbrakes EB2 &lt;=3.0.4.2.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (EB2 3.0.4.4.3). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes VM1 &lt;1.3.4.2.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (VM1 1.3.4.2.1). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes ELBC2000 vers:all/*</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />This device is the predecessor to the EB2 and the VM1 and is no longer sold. The vendor is determining how to address these vulnerabilities for this particular controller.</p>\n</div>\n<hr />\n<h5>Elecbrakes EB2 &lt;=3.0.4.2.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (EB2 3.0.4.4.3). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes ELBC2000 vers:all/*</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />This device is the predecessor to the EB2 and the VM1 and is no longer sold. The vendor is determining how to address these vulnerabilities for this particular controller.</p>\n</div>\n<hr />\n<h5>Elecbrakes VM1 &lt;1.3.4.2.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (VM1 1.3.4.2.1). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes ELBC2000 vers:all/*</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />This device is the predecessor to the EB2 and the VM1 and is no longer sold. The vendor is determining how to address these vulnerabilities for this particular controller.</p>\n</div>\n<hr />\n<h5>Elecbrakes EB2 &lt;=3.0.4.2.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (EB2 3.0.4.4.3). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h5>Elecbrakes VM1 &lt;1.3.4.2.1</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Elecbrakes has released updated firmware (VM1 1.3.4.2.1). Users should open the Elecbrakes app and install the firmware update.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/306.html\">CWE-306 Missing Authentication for Critical Function</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>9.6</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H\">CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>8.5</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:N/SI:H/SA:H/S:P\">CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:N/SI:H/SA:H/S:P</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96805\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Patrick Forck and Jeremy McCarthy of Element Digital reported these vulnerabilities to CISA.</li>\n</ul>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-19</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-19</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
   }
 ]
