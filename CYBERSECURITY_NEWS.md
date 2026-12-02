@@ -1,188 +1,188 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-01 07:09:15 UTC
+**Last Updated:** 2026-12-02 06:00:54 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Google to Let Users Stop AI Training on Their Data Without Losing Search History](https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html)
+### 1. [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
 
 **Source:** The Hacker News  
-**Published:** Tue, 01 Dec 2026 10:57:31 +0530  
+**Published:** Tue, 01 Dec 2026 22:20:26 +0530  
 **Severity:** Low  
+**Categories:** Vulnerability, Malware  
+
+---
+
+### 2. [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 22:01:45 +0530  
+**Severity:** Critical  
 **Categories:** General Security  
 
 ---
 
-### 2. [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
+### 3. [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
 
 **Source:** The Hacker News  
-**Published:** Tue, 01 Dec 2026 10:40:24 +0530  
+**Published:** Tue, 01 Dec 2026 21:10:23 +0530  
 **Severity:** Low  
-**Categories:** Vulnerability  
+**Categories:** Supply Chain  
 
 ---
 
-### 3. [Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html)
+### 4. [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
 
 **Source:** The Hacker News  
-**Published:** Tue, 01 Dec 2026 07:59:47 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 4. [New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 23:23:41 +0530  
+**Published:** Tue, 01 Dec 2026 18:06:27 +0530  
 **Severity:** Low  
 **Categories:** Malware  
 
 ---
 
-### 5. [GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
+### 5. [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
 
 **Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 22:08:52 +0530  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 6. [easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 21:32:56 +0530  
+**Published:** Tue, 01 Dec 2026 17:03:30 +0530  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 7. [⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
+### 6. [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
 
 **Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 20:46:38 +0530  
+**Published:** Tue, 01 Dec 2026 15:53:27 +0530  
 **Severity:** Low  
-**Categories:** Ransomware, Vulnerability, Malware  
+**Categories:** General Security  
 
 ---
 
-### 8. [Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
+### 7. [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
 
 **Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 17:53:02 +0530  
+**Published:** Tue, 01 Dec 2026 15:07:01 +0530  
+**Severity:** Low  
+**Categories:** Phishing  
+
+---
+
+### 8. [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 13:08:25 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 9. [Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 11:56:48 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 10. [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 01 Dec 2026 11:50:22 +0530  
 **Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 9. [ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 17:34:14 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 30 Nov 2026 16:13:14 +0530  
-**Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 11. [Xerox replacing UK printer QR labels after old domain serves porn](https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 01 Dec 2026 02:00:00 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 12. [New Google Authenticator update locks iOS 27 users out of accounts](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 18:16:29 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 13. [Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 16:26:26 -0500  
-**Severity:** High  
-**Categories:** General Security  
-
----
-
-### 14. [German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 15:18:59 -0500  
-**Severity:** High  
-**Categories:** Data Breach, Supply Chain  
-
----
-
-### 15. [Hackers exploit critical WordPress WP Rocket flaw to breach sites](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 11:20:14 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-125812  
 **Categories:** Vulnerability  
 
 ---
 
-### 16. [AI agents can cut security corners—and you wouldn’t even notice](https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/)
+### 11. [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
 
 **Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 10:01:11 -0500  
+**Published:** Tue, 01 Dec 2026 16:59:05 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-136998  
+**Categories:** Vulnerability, Supply Chain  
+
+---
+
+### 12. [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 15:35:25 -0500  
+**Severity:** High  
+**Categories:** Malware  
+
+---
+
+### 13. [UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 14:59:41 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 14. [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 13:07:57 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 15. [Anthropic cryptography disclosure draws backlash after RSA panic](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 12:50:15 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 16. [Google lets users opt out of AI training on Search activity without disabling Search history](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 11:10:33 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 17. [Why the Service Desk Must Rethink Identity Verification](https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 10:01:11 -0500  
+**Severity:** High  
+**Categories:** Phishing  
+
+---
+
+### 18. [Japan's largest power company JERA hacked, operations unaffected](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 01 Dec 2026 09:18:36 -0500  
 **Severity:** Low  
 **Categories:** Data Breach  
 
 ---
 
-### 17. [Insurance provider Pacific Blue Cross investigates cyberattack](https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/)
+### 19. [CISA orders federal agencies to patch HFS servers by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/)
 
 **Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 08:08:08 -0500  
-**Severity:** High  
-**Categories:** General Security  
-
----
-
-### 18. [AI-powered React2Keys campaign steals secrets from 400 organizations](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 07:39:54 -0500  
+**Published:** Tue, 01 Dec 2026 08:08:08 -0500  
 **Severity:** Critical  
-**CVEs:** CVE-2025-55182  
-**Categories:** Ransomware, Vulnerability, Malware, Phishing  
-
----
-
-### 19. [Com group leader gets 14.5 years for blackmailing young girls](https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 06:24:10 -0500  
-**Severity:** Low  
+**CVEs:** CVE-2026-61500  
 **Categories:** Vulnerability  
 
 ---
 
-### 20. [RuneScape dev discloses breach, warns players to change passwords](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
+### 20. [Microsoft rolls out Entra ID MFA checks to block automated fraud](https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/)
 
 **Source:** Bleeping Computer  
-**Published:** Mon, 30 Nov 2026 05:10:14 -0500  
+**Published:** Tue, 01 Dec 2026 06:56:28 -0500  
 **Severity:** Low  
-**Categories:** General Security  
+**Categories:** Phishing, APT  
 
 ---
 
@@ -278,7 +278,73 @@
 
 ---
 
-### 31. [Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns](https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/)
+### 31. [easyDNS Data Breach Impacts Customer Information](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 13:37:38 +0000  
+**Severity:** Critical  
+**Categories:** Data Breach, Vulnerability  
+
+---
+
+### 32. [Typo3 CMS Vulnerability Exploited in Attacks](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 13:27:50 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-61500, CVE-2026-125160  
+**Categories:** Vulnerability  
+
+---
+
+### 33. [Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC](https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 13:17:08 +0000  
+**Severity:** High  
+**Categories:** Vulnerability  
+
+---
+
+### 34. [React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 11:22:16 +0000  
+**Severity:** High  
+**CVEs:** CVE-2025-55182  
+**Categories:** Vulnerability, Supply Chain  
+
+---
+
+### 35. [Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 11:11:46 +0000  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 36. [Critical WordPress WP Rocket Vulnerability Exploited Days After Patching](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 10:59:57 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-125812  
+**Categories:** Data Breach, Vulnerability  
+
+---
+
+### 37. [Hackers Exfiltrate Data From Japanese Power Giant JERA](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/)
+
+**Source:** Security Week  
+**Published:** Tue, 01 Dec 2026 09:01:01 +0000  
+**Severity:** Low  
+**Categories:** Data Breach, Vulnerability  
+
+---
+
+### 38. [Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns](https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 06:56:20 +0000  
@@ -287,7 +353,7 @@
 
 ---
 
-### 32. [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
+### 39. [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 18:55:41 +0000  
@@ -296,7 +362,7 @@
 
 ---
 
-### 33. [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
+### 40. [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 18:38:45 +0000  
@@ -305,70 +371,16 @@
 
 ---
 
-### 34. [SAT Administrator College Board Breached in AI-Assisted Attack](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)
+### 41. [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
 
-**Source:** Security Week  
-**Published:** Mon, 30 Nov 2026 18:27:07 +0000  
-**Severity:** High  
-**Categories:** Data Breach  
-
----
-
-### 35. [Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask](https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/)
-
-**Source:** Security Week  
-**Published:** Mon, 30 Nov 2026 12:00:00 +0000  
-**Severity:** Critical  
-**Categories:** Data Breach, Vulnerability, APT  
-
----
-
-### 36. [Boston Scientific Data Breach Exposes 177,000 People](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
-
-**Source:** Security Week  
-**Published:** Mon, 30 Nov 2026 10:02:45 +0000  
+**Source:** Talos Blog  
+**Published:** Tue, 01 Dec 2026 11:00:00 GMT  
 **Severity:** Low  
-**Categories:** Data Breach, Phishing  
+**Categories:** Vulnerability, APT, Supply Chain  
 
 ---
 
-### 37. [UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
-
-**Source:** Security Week  
-**Published:** Mon, 30 Nov 2026 08:22:53 +0000  
-**Severity:** Critical  
-**Categories:** Ransomware, Vulnerability, Malware  
-
----
-
-### 38. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
-
-**Source:** Security Week  
-**Published:** Sun, 29 Nov 2026 08:30:58 +0000  
-**Severity:** Critical  
-**Categories:** Data Breach, Supply Chain  
-
----
-
-### 39. [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
-
-**Source:** Security Week  
-**Published:** Fri, 27 Nov 2026 11:00:00 +0000  
-**Severity:** Critical  
-**Categories:** Ransomware, Data Breach, Vulnerability, Supply Chain  
-
----
-
-### 40. [100,000 Potentially Impacted by Colorado Data Breach](https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/)
-
-**Source:** Security Week  
-**Published:** Fri, 27 Nov 2026 09:30:54 +0000  
-**Severity:** Low  
-**Categories:** Data Breach  
-
----
-
-### 41. [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
+### 42. [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 19:00:00 GMT  
@@ -377,7 +389,7 @@
 
 ---
 
-### 42. [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
+### 43. [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 11:00:00 GMT  
@@ -386,7 +398,7 @@
 
 ---
 
-### 43. [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
+### 44. [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 11:00:00 GMT  
@@ -395,7 +407,7 @@
 
 ---
 
-### 44. [The internet needs a nap (and you do, too)](https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/)
+### 45. [The internet needs a nap (and you do, too)](https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 19 Nov 2026 19:00:00 GMT  
@@ -404,7 +416,7 @@
 
 ---
 
-### 45. [The challenge of defending against bulletproof dead drops on public blockchains](https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/)
+### 46. [The challenge of defending against bulletproof dead drops on public blockchains](https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 18 Nov 2026 11:00:00 GMT  
@@ -413,7 +425,7 @@
 
 ---
 
-### 46. [UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing](https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/)
+### 47. [UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing](https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 18 Nov 2026 11:00:00 GMT  
@@ -422,7 +434,7 @@
 
 ---
 
-### 47. [CVE-2026-114938: Critical vulnerability in OpenJDK Java](https://blog.talosintelligence.com/java4shell/)
+### 48. [CVE-2026-114938: Critical vulnerability in OpenJDK Java](https://blog.talosintelligence.com/java4shell/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 18 Nov 2026 01:53:03 GMT  
@@ -432,7 +444,7 @@
 
 ---
 
-### 48. [ARTEX and beyond: AI-enabled penetration testing platforms](https://blog.talosintelligence.com/artex-and-beyond/)
+### 49. [ARTEX and beyond: AI-enabled penetration testing platforms](https://blog.talosintelligence.com/artex-and-beyond/)
 
 **Source:** Talos Blog  
 **Published:** Fri, 13 Nov 2026 20:57:13 GMT  
@@ -441,7 +453,7 @@
 
 ---
 
-### 49. [Never be afraid to ask questions](https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/)
+### 50. [Never be afraid to ask questions](https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 12 Nov 2026 19:00:00 GMT  
@@ -450,17 +462,16 @@
 
 ---
 
-### 50. [Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/)
+### 51. [Tracking the Evolving Infrastructure Behind AI-Assisted Attacks](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure)
 
-**Source:** Talos Blog  
-**Published:** Wed, 11 Nov 2026 01:41:17 GMT  
-**Severity:** Critical  
-**CVEs:** CVE-2026-118146, CVE-2026-113862, CVE-2026-118148, CVE-2026-124194  
-**Categories:** Vulnerability  
+**Source:** Recorded Future  
+**Published:** Tue, 01 Dec 2026 00:00:00 GMT  
+**Severity:** Low  
+**Categories:** General Security  
 
 ---
 
-### 51. [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
+### 52. [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
 
 **Source:** Recorded Future  
 **Published:** Mon, 30 Nov 2026 00:00:00 GMT  
@@ -469,7 +480,7 @@
 
 ---
 
-### 52. [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
+### 53. [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
 
 **Source:** Recorded Future  
 **Published:** Thu, 26 Nov 2026 00:00:00 GMT  
@@ -478,7 +489,7 @@
 
 ---
 
-### 53. [The Cyber Threats Behind Space Race 2.0](https://www.recordedfuture.com/blog/cyber-threats-space-race)
+### 54. [The Cyber Threats Behind Space Race 2.0](https://www.recordedfuture.com/blog/cyber-threats-space-race)
 
 **Source:** Recorded Future  
 **Published:** Tue, 24 Nov 2026 00:00:00 GMT  
@@ -487,7 +498,7 @@
 
 ---
 
-### 54. [What are threat intelligence feeds?](https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds)
+### 55. [What are threat intelligence feeds?](https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds)
 
 **Source:** Recorded Future  
 **Published:** Mon, 23 Nov 2026 00:00:00 GMT  
@@ -496,7 +507,7 @@
 
 ---
 
-### 55. [AI Joins the Industrial Attack Workflow](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow)
+### 56. [AI Joins the Industrial Attack Workflow](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow)
 
 **Source:** Recorded Future  
 **Published:** Fri, 20 Nov 2026 00:00:00 GMT  
@@ -505,7 +516,7 @@
 
 ---
 
-### 56. [Regional Insights: 2027 State of Threat Intelligence](https://www.recordedfuture.com/blog/2027-soti-regional-summaries)
+### 57. [Regional Insights: 2027 State of Threat Intelligence](https://www.recordedfuture.com/blog/2027-soti-regional-summaries)
 
 **Source:** Recorded Future  
 **Published:** Thu, 19 Nov 2026 00:00:00 GMT  
@@ -514,7 +525,7 @@
 
 ---
 
-### 57. [Recorded Future Launches New Automation Capabilities for Tech Stack Watch List](https://www.recordedfuture.com/blog/tech-stack-automation)
+### 58. [Recorded Future Launches New Automation Capabilities for Tech Stack Watch List](https://www.recordedfuture.com/blog/tech-stack-automation)
 
 **Source:** Recorded Future  
 **Published:** Wed, 18 Nov 2026 00:00:00 GMT  
@@ -523,7 +534,7 @@
 
 ---
 
-### 58. [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
+### 59. [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
 
 **Source:** Recorded Future  
 **Published:** Tue, 17 Nov 2026 00:00:00 GMT  
@@ -532,19 +543,10 @@
 
 ---
 
-### 59. [Five Findings From the 2027 State of Threat Intelligence](https://www.recordedfuture.com/blog/state-of-threat-intelligence-2027)
+### 60. [Five Findings From the 2027 State of Threat Intelligence](https://www.recordedfuture.com/blog/state-of-threat-intelligence-2027)
 
 **Source:** Recorded Future  
 **Published:** Thu, 12 Nov 2026 00:00:00 GMT  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 60. [AI Is Both Target and Tool for Threat Actors](https://www.recordedfuture.com/research/ai-cyber-threat-trends-2026)
-
-**Source:** Recorded Future  
-**Published:** Wed, 11 Nov 2026 00:00:00 GMT  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -630,7 +632,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -645,7 +647,25 @@
 
 ---
 
-### 71. [Hackers trigger password resets in College Board breach](https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach)
+### 71. [Meta says its glasses hide faces. Privacy groups say otherwise](https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise)
+
+**Source:** Malwarebytes  
+**Published:** Tue, 01 Dec 2026 17:02:44 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 72. [Can AI break post-quantum encryption? Here’s what Anthropic found](https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found)
+
+**Source:** Malwarebytes  
+**Published:** Tue, 01 Dec 2026 12:51:20 GMT  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 73. [Hackers trigger password resets in College Board breach](https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 30 Nov 2026 12:16:32 GMT  
@@ -654,7 +674,7 @@
 
 ---
 
-### 72. [A week in security (November 23 – November 29)](https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2)
+### 74. [A week in security (November 23 – November 29)](https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 30 Nov 2026 08:01:00 GMT  
@@ -663,7 +683,7 @@
 
 ---
 
-### 73. [Drupal sites are being hijacked, and a follow-up flaw is already under attack](https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack)
+### 75. [Drupal sites are being hijacked, and a follow-up flaw is already under attack](https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 14:53:16 GMT  
@@ -673,7 +693,7 @@
 
 ---
 
-### 74. [Malware steals Gmail messages using a fake Google Sheets extension](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension)
+### 76. [Malware steals Gmail messages using a fake Google Sheets extension](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 12:09:14 GMT  
@@ -682,7 +702,7 @@
 
 ---
 
-### 75. [Anthropic built a honeypot to see if AI agents will break out](https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out)
+### 77. [Anthropic built a honeypot to see if AI agents will break out](https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 14:36:43 GMT  
@@ -691,7 +711,7 @@
 
 ---
 
-### 76. [Why New York is banning AI chatbot toys](https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys)
+### 78. [Why New York is banning AI chatbot toys](https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 12:20:27 GMT  
@@ -700,7 +720,7 @@
 
 ---
 
-### 77. [Missing teen rescued after finding help through Among Us chat](https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat)
+### 79. [Missing teen rescued after finding help through Among Us chat](https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 10:57:25 GMT  
@@ -709,7 +729,7 @@
 
 ---
 
-### 78. [AI agents found an unpatched flaw after being told to “break in”](https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in)
+### 80. [AI agents found an unpatched flaw after being told to “break in”](https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 25 Nov 2026 14:24:16 GMT  
@@ -718,25 +738,34 @@
 
 ---
 
-### 79. [Two exposed databases held over 3.5 billion records](https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records)
+### 81. [Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/)
 
-**Source:** Malwarebytes  
-**Published:** Wed, 25 Nov 2026 12:27:36 GMT  
-**Severity:** Low  
-**Categories:** Data Breach, Malware  
-
----
-
-### 80. [A bot tested an AWS key within 8 seconds of exposure](https://www.malwarebytes.com/blog/ai/2026/11/a-bot-tested-an-aws-key-within-8-seconds-of-exposure)
-
-**Source:** Malwarebytes  
-**Published:** Tue, 24 Nov 2026 17:08:51 GMT  
+**Source:** Crowdstrike Blog  
+**Published:** Dec 01, 2026 00:00:00-0600  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 81. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
+### 82. [How Session Token Theft Works and How CrowdStrike Stops It](https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 01, 2026 00:00:00-0600  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 83. [CrowdStrike Secures AI Agents and the AWS Workloads Behind Them](https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 01, 2026 00:00:00-0600  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 84. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 30, 2026 00:00:00-0800  
@@ -745,7 +774,7 @@
 
 ---
 
-### 82. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
+### 85. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 25, 2026 00:00:00-0800  
@@ -754,7 +783,7 @@
 
 ---
 
-### 83. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
+### 86. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 25, 2026 00:00:00-0800  
@@ -763,7 +792,7 @@
 
 ---
 
-### 84. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
+### 87. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 24, 2026 00:00:00-0800  
@@ -772,7 +801,7 @@
 
 ---
 
-### 85. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
+### 88. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 19, 2026 00:00:00-0600  
@@ -782,7 +811,7 @@
 
 ---
 
-### 86. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
+### 89. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 19, 2026 00:00:00-0600  
@@ -791,7 +820,7 @@
 
 ---
 
-### 87. [CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/)
+### 90. [CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Nov 18, 2026 00:00:00-0800  
@@ -800,100 +829,73 @@
 
 ---
 
-### 88. [CrowdStrike Brings the Human Advantage to AI Detection and Response](https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/)
+### 91. [Nextgen Healthcare Mirth Connect](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
 
-**Source:** Crowdstrike Blog  
-**Published:** Nov 18, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Cisa Alerts  
+**Published:** Tue, 01 Dec 26 12:00:00 +0000  
 
 ---
 
-### 89. [Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models](https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/)
+### 92. [OFFIS DCMTK (DICOM Toolkit)](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
 
-**Source:** Crowdstrike Blog  
-**Published:** Nov 16, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** Malware, Supply Chain  
+**Source:** Cisa Alerts  
+**Published:** Tue, 01 Dec 26 12:00:00 +0000  
 
 ---
 
-### 90. [Inside Falcon AI Gateway: One Control Point for AI Traffic](https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/)
+### 93. [WAGO OS Linux](https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01)
 
-**Source:** Crowdstrike Blog  
-**Published:** Nov 13, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Cisa Alerts  
+**Published:** Tue, 01 Dec 26 12:00:00 +0000  
 
 ---
 
-### 91. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 94. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Mon, 30 Nov 26 12:00:00 +0000  
 
 ---
 
-### 92. [Defending Against Malicious Use of Agentic Offensive Frameworks](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
+### 95. [Defending Against Malicious Use of Agentic Offensive Frameworks](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
 
 **Source:** Cisa Alerts  
 **Published:** Mon, 30 Nov 26 12:00:00 +0000  
 
 ---
 
-### 93. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+### 96. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Fri, 27 Nov 26 12:00:00 +0000  
 
 ---
 
-### 94. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+### 97. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 25 Nov 26 12:00:00 +0000  
 
 ---
 
-### 95. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+### 98. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 24 Nov 26 12:00:00 +0000  
 
 ---
 
-### 96. [Danfoss AK-SM 8xxA Series](https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03)
+### 99. [Danfoss AK-SM 8xxA Series](https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 24 Nov 26 12:00:00 +0000  
 
 ---
 
-### 97. [AutomationDirect C-More EA9 Programming Software](https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01)
+### 100. [AutomationDirect C-More EA9 Programming Software](https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 24 Nov 26 12:00:00 +0000  
-
----
-
-### 98. [Schneider Electric EcoStruxure Power Build Rapsody software](https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 24 Nov 26 12:00:00 +0000  
-
----
-
-### 99. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog)
-
-**Source:** Cisa Alerts  
-**Published:** Mon, 23 Nov 26 12:00:00 +0000  
-
----
-
-### 100. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog)
-
-**Source:** Cisa Alerts  
-**Published:** Fri, 20 Nov 26 12:00:00 +0000  
 
 ---
 
