@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+    "analysis": {
+      "issue": "TZRat Android malware abuses accessibility services to enable persistent ADB access, remotely control infected devices, and stream their screens",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "published": "Wed, 02 Dec 2026 11:52:12 +0530",
+    "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+    "analysis": {
+      "issue": "Microsoft linked CyberStrikeAI to an ISP intrusion that accessed subscriber records and planted PHP web shells on three servers within 13 minutes",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
     "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
     "published": "Tue, 01 Dec 2026 22:20:26 +0530",
@@ -145,13 +181,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "published": "Tue, 01 Dec 2026 11:56:48 +0530",
-    "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+    "source": "Bleeping Computer",
+    "title": "FBI warns of scammers impersonating European venture capitalists",
+    "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+    "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+    "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
     "analysis": {
-      "issue": "Canada confirms a breach of its export permit system amid suspected AI-assisted attacks on federal networks, with data exposure still unconfirmed",
+      "issue": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -163,20 +199,20 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-    "published": "Tue, 01 Dec 2026 11:50:22 +0530",
-    "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+    "source": "Bleeping Computer",
+    "title": "Google upgrades Android security and scam protection features",
+    "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+    "published": "Wed, 02 Dec 2026 03:54:02 -0500",
+    "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
     "analysis": {
-      "issue": "Attackers are exploiting a critical WP Rocket flaw that enables unauthenticated PHP code execution on sites with certain optimization features enabled",
+      "issue": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Critical",
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Vulnerability"
+        "General Security"
       ]
     }
   },
@@ -324,45 +360,6 @@
       "cves": [],
       "threat_categories": [
         "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-    "published": "Tue, 01 Dec 2026 08:08:08 -0500",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-    "analysis": {
-      "issue": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-61500"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-    "published": "Tue, 01 Dec 2026 06:56:28 -0500",
-    "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-    "analysis": {
-      "issue": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA)",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Phishing",
-        "APT"
       ]
     }
   },
@@ -548,11 +545,29 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-96951",
-        "CVE-2026-108398"
+        "CVE-2026-108398",
+        "CVE-2026-96951"
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+    "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+    "published": "Wed, 02 Dec 2026 08:15:56 +0000",
+    "summary": "<p>The wealth management company said hackers accessed names, SSNs, account numbers, and other information.</p>\n<p>The post <a href=\"https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/\">Osaic Wealth Data Breach Affects 3.3 Million Individuals</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
       ]
     }
   },
@@ -588,8 +603,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
+        "CVE-2026-125160",
+        "CVE-2026-61500"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -728,25 +743,6 @@
         "Data Breach",
         "Vulnerability",
         "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-    "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-    "published": "Mon, 30 Nov 2026 18:38:45 +0000",
-    "summary": "<p>The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.</p>\n<p>The post <a href=\"https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/\">&#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability"
       ]
     }
   },
@@ -1317,6 +1313,24 @@
   },
   {
     "source": "Malwarebytes",
+    "title": "Google will stop making you turn off search history to opt out of AI training",
+    "link": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+    "published": "Wed, 02 Dec 2026 09:30:12 GMT",
+    "summary": "Google is rolling out a setting that lets you keep your search history and stop new searches from being used to train AI.",
+    "analysis": {
+      "issue": "Google is dropping a policy that made you choose between keeping your search history and keeping it out of AI training",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
     "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
     "link": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
     "published": "Tue, 01 Dec 2026 17:02:44 GMT",
@@ -1479,25 +1493,6 @@
       "cves": [],
       "threat_categories": [
         "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "AI agents found an unpatched flaw after being told to “break in”",
-    "link": "https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in",
-    "published": "Wed, 25 Nov 2026 14:24:16 GMT",
-    "summary": "AI agents discovered a previously unknown vulnerability and later used it to take control of a university server.",
-    "analysis": {
-      "issue": "Give an AI agent a target and tell it to break in",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "APT"
       ]
     }
   },

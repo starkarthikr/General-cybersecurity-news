@@ -1,10 +1,28 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-02 06:00:54 UTC
+**Last Updated:** 2026-12-02 10:31:22 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+### 1. [New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+
+**Source:** The Hacker News  
+**Published:** Wed, 02 Dec 2026 14:56:17 +0530  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 2. [Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html)
+
+**Source:** The Hacker News  
+**Published:** Wed, 02 Dec 2026 11:52:12 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 22:20:26 +0530  
@@ -13,7 +31,7 @@
 
 ---
 
-### 2. [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+### 4. [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 22:01:45 +0530  
@@ -22,7 +40,7 @@
 
 ---
 
-### 3. [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
+### 5. [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 21:10:23 +0530  
@@ -31,7 +49,7 @@
 
 ---
 
-### 4. [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
+### 6. [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 18:06:27 +0530  
@@ -40,7 +58,7 @@
 
 ---
 
-### 5. [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
+### 7. [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 17:03:30 +0530  
@@ -49,7 +67,7 @@
 
 ---
 
-### 6. [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
+### 8. [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 15:53:27 +0530  
@@ -58,7 +76,7 @@
 
 ---
 
-### 7. [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
+### 9. [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 15:07:01 +0530  
@@ -67,7 +85,7 @@
 
 ---
 
-### 8. [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
+### 10. [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 01 Dec 2026 13:08:25 +0530  
@@ -76,25 +94,25 @@
 
 ---
 
-### 9. [Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
+### 11. [FBI warns of scammers impersonating European venture capitalists](https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/)
 
-**Source:** The Hacker News  
-**Published:** Tue, 01 Dec 2026 11:56:48 +0530  
+**Source:** Bleeping Computer  
+**Published:** Wed, 02 Dec 2026 05:16:28 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 10. [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
+### 12. [Google upgrades Android security and scam protection features](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/)
 
-**Source:** The Hacker News  
-**Published:** Tue, 01 Dec 2026 11:50:22 +0530  
-**Severity:** Critical  
-**Categories:** Vulnerability  
+**Source:** Bleeping Computer  
+**Published:** Wed, 02 Dec 2026 03:54:02 -0500  
+**Severity:** Low  
+**Categories:** General Security  
 
 ---
 
-### 11. [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
+### 13. [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 16:59:05 -0500  
@@ -104,7 +122,7 @@
 
 ---
 
-### 12. [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
+### 14. [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 15:35:25 -0500  
@@ -113,7 +131,7 @@
 
 ---
 
-### 13. [UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
+### 15. [UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 14:59:41 -0500  
@@ -122,7 +140,7 @@
 
 ---
 
-### 14. [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
+### 16. [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 13:07:57 -0500  
@@ -131,7 +149,7 @@
 
 ---
 
-### 15. [Anthropic cryptography disclosure draws backlash after RSA panic](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
+### 17. [Anthropic cryptography disclosure draws backlash after RSA panic](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 12:50:15 -0500  
@@ -140,7 +158,7 @@
 
 ---
 
-### 16. [Google lets users opt out of AI training on Search activity without disabling Search history](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/)
+### 18. [Google lets users opt out of AI training on Search activity without disabling Search history](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 11:10:33 -0500  
@@ -149,7 +167,7 @@
 
 ---
 
-### 17. [Why the Service Desk Must Rethink Identity Verification](https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/)
+### 19. [Why the Service Desk Must Rethink Identity Verification](https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 10:01:11 -0500  
@@ -158,31 +176,12 @@
 
 ---
 
-### 18. [Japan's largest power company JERA hacked, operations unaffected](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
+### 20. [Japan's largest power company JERA hacked, operations unaffected](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 01 Dec 2026 09:18:36 -0500  
 **Severity:** Low  
 **Categories:** Data Breach  
-
----
-
-### 19. [CISA orders federal agencies to patch HFS servers by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 01 Dec 2026 08:08:08 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-61500  
-**Categories:** Vulnerability  
-
----
-
-### 20. [Microsoft rolls out Entra ID MFA checks to block automated fraud](https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 01 Dec 2026 06:56:28 -0500  
-**Severity:** Low  
-**Categories:** Phishing, APT  
 
 ---
 
@@ -273,12 +272,21 @@
 **Source:** Krebs On Security  
 **Published:** Tue, 13 Oct 2026 23:24:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-96951, CVE-2026-108398  
+**CVEs:** CVE-2026-108398, CVE-2026-96951  
 **Categories:** Vulnerability  
 
 ---
 
-### 31. [easyDNS Data Breach Impacts Customer Information](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
+### 31. [Osaic Wealth Data Breach Affects 3.3 Million Individuals](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
+
+**Source:** Security Week  
+**Published:** Wed, 02 Dec 2026 08:15:56 +0000  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 32. [easyDNS Data Breach Impacts Customer Information](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 13:37:38 +0000  
@@ -287,17 +295,17 @@
 
 ---
 
-### 32. [Typo3 CMS Vulnerability Exploited in Attacks](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)
+### 33. [Typo3 CMS Vulnerability Exploited in Attacks](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 13:27:50 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-61500, CVE-2026-125160  
+**CVEs:** CVE-2026-125160, CVE-2026-61500  
 **Categories:** Vulnerability  
 
 ---
 
-### 33. [Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC](https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/)
+### 34. [Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC](https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 13:17:08 +0000  
@@ -306,7 +314,7 @@
 
 ---
 
-### 34. [React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/)
+### 35. [React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 11:22:16 +0000  
@@ -316,7 +324,7 @@
 
 ---
 
-### 35. [Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/)
+### 36. [Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 11:11:46 +0000  
@@ -325,7 +333,7 @@
 
 ---
 
-### 36. [Critical WordPress WP Rocket Vulnerability Exploited Days After Patching](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
+### 37. [Critical WordPress WP Rocket Vulnerability Exploited Days After Patching](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 10:59:57 +0000  
@@ -335,7 +343,7 @@
 
 ---
 
-### 37. [Hackers Exfiltrate Data From Japanese Power Giant JERA](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/)
+### 38. [Hackers Exfiltrate Data From Japanese Power Giant JERA](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 09:01:01 +0000  
@@ -344,7 +352,7 @@
 
 ---
 
-### 38. [Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns](https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/)
+### 39. [Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns](https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/)
 
 **Source:** Security Week  
 **Published:** Tue, 01 Dec 2026 06:56:20 +0000  
@@ -353,21 +361,12 @@
 
 ---
 
-### 39. [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
+### 40. [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
 
 **Source:** Security Week  
 **Published:** Mon, 30 Nov 2026 18:55:41 +0000  
 **Severity:** Low  
 **Categories:** Data Breach, Vulnerability, Phishing  
-
----
-
-### 40. [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
-
-**Source:** Security Week  
-**Published:** Mon, 30 Nov 2026 18:38:45 +0000  
-**Severity:** Critical  
-**Categories:** Data Breach, Vulnerability  
 
 ---
 
@@ -647,7 +646,16 @@
 
 ---
 
-### 71. [Meta says its glasses hide faces. Privacy groups say otherwise](https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise)
+### 71. [Google will stop making you turn off search history to opt out of AI training](https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training)
+
+**Source:** Malwarebytes  
+**Published:** Wed, 02 Dec 2026 09:30:12 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 72. [Meta says its glasses hide faces. Privacy groups say otherwise](https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 01 Dec 2026 17:02:44 GMT  
@@ -656,7 +664,7 @@
 
 ---
 
-### 72. [Can AI break post-quantum encryption? Here’s what Anthropic found](https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found)
+### 73. [Can AI break post-quantum encryption? Here’s what Anthropic found](https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 01 Dec 2026 12:51:20 GMT  
@@ -665,7 +673,7 @@
 
 ---
 
-### 73. [Hackers trigger password resets in College Board breach](https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach)
+### 74. [Hackers trigger password resets in College Board breach](https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 30 Nov 2026 12:16:32 GMT  
@@ -674,7 +682,7 @@
 
 ---
 
-### 74. [A week in security (November 23 – November 29)](https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2)
+### 75. [A week in security (November 23 – November 29)](https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 30 Nov 2026 08:01:00 GMT  
@@ -683,7 +691,7 @@
 
 ---
 
-### 75. [Drupal sites are being hijacked, and a follow-up flaw is already under attack](https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack)
+### 76. [Drupal sites are being hijacked, and a follow-up flaw is already under attack](https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 14:53:16 GMT  
@@ -693,7 +701,7 @@
 
 ---
 
-### 76. [Malware steals Gmail messages using a fake Google Sheets extension](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension)
+### 77. [Malware steals Gmail messages using a fake Google Sheets extension](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 27 Nov 2026 12:09:14 GMT  
@@ -702,7 +710,7 @@
 
 ---
 
-### 77. [Anthropic built a honeypot to see if AI agents will break out](https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out)
+### 78. [Anthropic built a honeypot to see if AI agents will break out](https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 14:36:43 GMT  
@@ -711,7 +719,7 @@
 
 ---
 
-### 78. [Why New York is banning AI chatbot toys](https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys)
+### 79. [Why New York is banning AI chatbot toys](https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 12:20:27 GMT  
@@ -720,21 +728,12 @@
 
 ---
 
-### 79. [Missing teen rescued after finding help through Among Us chat](https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat)
+### 80. [Missing teen rescued after finding help through Among Us chat](https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 26 Nov 2026 10:57:25 GMT  
 **Severity:** Low  
 **Categories:** Malware  
-
----
-
-### 80. [AI agents found an unpatched flaw after being told to “break in”](https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in)
-
-**Source:** Malwarebytes  
-**Published:** Wed, 25 Nov 2026 14:24:16 GMT  
-**Severity:** Low  
-**Categories:** Vulnerability, APT  
 
 ---
 
