@@ -1,6 +1,61 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "published": "Thu, 03 Dec 2026 19:43:09 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+    "analysis": {
+      "issue": "Lunex Stealer targets Europe's hospitality sector through a new JScript delivery chain and uses a fake Google Translate browser extension",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "published": "Thu, 03 Dec 2026 18:04:55 +0530",
+    "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
+    "analysis": {
+      "issue": "An Okta webinar will draw on 6,000 social engineering attacks to explain AI-assisted phishing, MFA downgrade attacks, and authentication defenses",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Phishing"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "published": "Thu, 03 Dec 2026 17:33:32 +0530",
+    "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+    "analysis": {
+      "issue": "Validated mitigations help security teams reduce vulnerability exposure while awaiting patches and verify that existing security controls work",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
     "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
     "published": "Thu, 03 Dec 2026 15:03:45 +0530",
@@ -130,31 +185,31 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-    "published": "Wed, 02 Dec 2026 19:00:23 +0530",
-    "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+    "source": "Bleeping Computer",
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "published": "Thu, 03 Dec 2026 09:14:17 -0500",
+    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
     "analysis": {
-      "issue": "Django4Shell lets authenticated attackers exploit GeoDjango RasterField form validation to write arbitrary files and achieve remote code execution",
+      "issue": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Vulnerability"
+        "Phishing"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-    "published": "Wed, 02 Dec 2026 17:00:00 +0530",
-    "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.\n\nPeople get so wrapped up in the complexity of these technologies that they",
+    "source": "Bleeping Computer",
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "published": "Thu, 03 Dec 2026 08:30:00 -0500",
+    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
     "analysis": {
-      "issue": "Enterprise AI adoption requires security fluency, clear governance, least-privilege access, and accountability beyond technical teams",
+      "issue": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -166,20 +221,20 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-    "published": "Wed, 02 Dec 2026 14:56:17 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
+    "source": "Bleeping Computer",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "published": "Thu, 03 Dec 2026 06:33:14 -0500",
+    "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
     "analysis": {
-      "issue": "TZRat Android malware abuses accessibility services to enable persistent ADB access, remotely control infected devices, and stream their screens",
+      "issue": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "Critical",
       "cves": [],
       "threat_categories": [
-        "Malware"
+        "Ransomware"
       ]
     }
   },
@@ -300,60 +355,6 @@
     "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
     "analysis": {
       "issue": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Foxconn confirms security breach after hackers demand $15 million",
-    "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-    "published": "Wed, 02 Dec 2026 14:28:48 -0500",
-    "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-    "analysis": {
-      "issue": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-    "published": "Wed, 02 Dec 2026 12:18:56 -0500",
-    "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
-    "analysis": {
-      "issue": "Reddit recently told investors it would move to a \"primarily logged-in\" experience, with scraping one of the stated reasons for the change",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "pCloud confirms hackers accessed encrypted password vaults",
-    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-    "published": "Wed, 02 Dec 2026 11:06:23 -0500",
-    "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-    "analysis": {
-      "issue": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -553,6 +554,135 @@
   },
   {
     "source": "Security Week",
+    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+    "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+    "published": "Thu, 03 Dec 2026 13:51:00 +0000",
+    "summary": "<p>The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.</p>\n<p>The post <a href=\"https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/\">Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+    "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+    "published": "Thu, 03 Dec 2026 12:23:15 +0000",
+    "summary": "<p>Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO.</p>\n<p>The post <a href=\"https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/\">CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Malware",
+        "APT",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+    "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+    "published": "Thu, 03 Dec 2026 12:13:50 +0000",
+    "summary": "<p>Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.</p>\n<p>The post <a href=\"https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/\">Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-15307",
+        "CVE-2026-124827",
+        "CVE-2026-87890"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+    "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+    "published": "Thu, 03 Dec 2026 12:01:49 +0000",
+    "summary": "<p>Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.</p>\n<p>The post <a href=\"https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/\">Accenture Responds to INC Ransomware Group’s Data Theft Claims</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware",
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+    "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+    "published": "Thu, 03 Dec 2026 10:54:19 +0000",
+    "summary": "<p>Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information.</p>\n<p>The post <a href=\"https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/\">HPE Patches Critical Flaws in Central On-Premises Platform</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-137288",
+        "CVE-2026-137287",
+        "CVE-2026-137289",
+        "CVE-2026-137293",
+        "CVE-2026-137291",
+        "CVE-2026-137290",
+        "CVE-2026-137286",
+        "CVE-2026-137296",
+        "CVE-2026-137294",
+        "CVE-2026-137295",
+        "CVE-2026-137285",
+        "CVE-2026-137292"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+    "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+    "published": "Thu, 03 Dec 2026 10:32:11 +0000",
+    "summary": "<p>Google rolled out enhanced security and privacy features and improved scam protections for more Android users.</p>\n<p>The post <a href=\"https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/\">Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
     "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
     "published": "Thu, 03 Dec 2026 09:29:48 +0000",
@@ -627,114 +757,21 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-    "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-    "published": "Wed, 02 Dec 2026 13:59:24 +0000",
-    "summary": "<p>Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’.</p>\n<p>The post <a href=\"https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/\">Chrome 158 Update Patches 229 Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "source": "Talos Blog",
+    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+    "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+    "published": "Thu, 03 Dec 2026 11:00:00 GMT",
+    "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.",
     "analysis": {
-      "issue": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-    "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-    "published": "Wed, 02 Dec 2026 13:11:38 +0000",
-    "summary": "<p>A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted.</p>\n<p>The post <a href=\"https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/\">Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "A breach at Proliance Surgeons claimed by Payouts King affects 1",
+      "issue": "In August 2026, Cisco Talos reported on UAT-10147’s use of AI-assisted tools against web servers",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Ransomware",
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-    "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-    "published": "Wed, 02 Dec 2026 11:50:57 +0000",
-    "summary": "<p>Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update.</p>\n<p>The post <a href=\"https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/\">Telegram, WhatsApp Urge Users to Immediately Update Older iPhones</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
         "Vulnerability",
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-    "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-    "published": "Wed, 02 Dec 2026 11:33:56 +0000",
-    "summary": "<p>Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach.</p>\n<p>The post <a href=\"https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/\">Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "DDoS"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-    "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-    "published": "Wed, 02 Dec 2026 10:55:11 +0000",
-    "summary": "<p>AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement.</p>\n<p>The post <a href=\"https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/\">Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Phishing",
         "APT"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-    "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-    "published": "Wed, 02 Dec 2026 10:47:13 +0000",
-    "summary": "<p>OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI).</p>\n<p>The post <a href=\"https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/\">UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI)",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -906,24 +943,6 @@
         "Ransomware",
         "Vulnerability",
         "APT"
-      ]
-    }
-  },
-  {
-    "source": "Talos Blog",
-    "title": "Never be afraid to ask questions",
-    "link": "https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/",
-    "published": "Thu, 12 Nov 2026 19:00:00 GMT",
-    "summary": "Amy reflects on a formative college anthropology course that taught her the power of asking questions to bridge cultural gaps.",
-    "analysis": {
-      "issue": "Welcome to this week's edition of the Threat Source newsletter",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -1274,8 +1293,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1300,6 +1319,42 @@
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "Tech giants and the NSA urge faster encryption upgrades",
+    "link": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
+    "published": "Thu, 03 Dec 2026 13:26:08 GMT",
+    "summary": "Tech giants, AI companies, and the NSA are urging a faster move to post-quantum encryption. What does that mean for you?",
+    "analysis": {
+      "issue": "Apple, Google, Microsoft, and OpenAI are among the companies that want the internet to upgrade its encryption now",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "Private chats could be part of this AI company’s bankruptcy sale",
+    "link": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+    "published": "Thu, 03 Dec 2026 12:25:21 GMT",
+    "summary": "If the court approves Character.AI's bankruptcy sale, adult chat histories will transfer to the new owner.",
+    "analysis": {
+      "issue": "A coalition of 42 attorneys general objected to an earlier version of the proposed sale of consumer data by bankrupt AI chatbot company Character",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "APT"
       ]
     }
   },
@@ -1449,43 +1504,20 @@
     }
   },
   {
-    "source": "Malwarebytes",
-    "title": "Drupal sites are being hijacked, and a follow-up flaw is already under attack",
-    "link": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
-    "published": "Fri, 27 Nov 2026 14:53:16 GMT",
-    "summary": "Attackers are exploiting a second critical Drupal flaw. Some sites remained vulnerable even after the first patch.",
+    "source": "Crowdstrike Blog",
+    "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+    "published": "Dec 03, 2026 00:00:00-0600",
+    "summary": "",
     "analysis": {
-      "issue": "Attackers are exploiting a second critical flaw in Drupal, the content management system (CMS) behind many government, university, corporate, and media websites",
+      "issue": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-136716",
-        "CVE-2026-132165"
-      ],
-      "threat_categories": [
-        "Vulnerability",
-        "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Malware steals Gmail messages using a fake Google Sheets extension",
-    "link": "https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension",
-    "published": "Fri, 27 Nov 2026 12:09:14 GMT",
-    "summary": "Remus’s fake Chrome extension can read Gmail after a password change if you sign back in on the infected browser.",
-    "analysis": {
-      "issue": "In our earlier post about Remus, we covered the claim that the infostealer could read your Gmail even after you changed your password",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
+      "severity": "High",
       "cves": [],
       "threat_categories": [
-        "Vulnerability",
-        "Malware"
+        "General Security"
       ]
     }
   },
@@ -1646,26 +1678,6 @@
       "timeline": null,
       "severity": "Low",
       "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Crowdstrike Blog",
-    "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
-    "published": "Nov 19, 2026 00:00:00-0600",
-    "summary": "",
-    "analysis": {
-      "issue": "The Falcon platform helps organizations understand their exposure and detect post-exploitation activity related to Java4Shell",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2026-114938"
-      ],
       "threat_categories": [
         "Vulnerability"
       ]
