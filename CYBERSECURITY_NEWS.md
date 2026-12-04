@@ -1,10 +1,46 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-04 08:59:07 UTC
+**Last Updated:** 2026-12-04 13:18:22 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+### 1. [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 04 Dec 2026 17:32:04 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 04 Dec 2026 17:06:14 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 04 Dec 2026 16:31:47 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 4. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 04 Dec 2026 15:26:39 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 5. [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 12:56:58 +0530  
@@ -13,7 +49,7 @@
 
 ---
 
-### 2. [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+### 6. [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 12:38:57 +0530  
@@ -22,7 +58,7 @@
 
 ---
 
-### 3. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+### 7. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 09:49:14 +0530  
@@ -32,7 +68,7 @@
 
 ---
 
-### 4. [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
+### 8. [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 03 Dec 2026 23:53:43 +0530  
@@ -42,7 +78,7 @@
 
 ---
 
-### 5. [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
+### 9. [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 03 Dec 2026 23:15:35 +0530  
@@ -51,7 +87,7 @@
 
 ---
 
-### 6. [Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
+### 10. [Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 03 Dec 2026 23:13:10 +0530  
@@ -60,62 +96,42 @@
 
 ---
 
-### 7. [8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
+### 11. [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
 
-**Source:** The Hacker News  
-**Published:** Thu, 03 Dec 2026 22:54:41 +0530  
-**Severity:** Low  
-**Categories:** Malware  
+**Source:** Bleeping Computer  
+**Published:** Fri, 04 Dec 2026 08:05:24 -0500  
 
 ---
 
-### 8. [Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
+### 12. [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
 
-**Source:** The Hacker News  
-**Published:** Thu, 03 Dec 2026 22:34:49 +0530  
-**Severity:** Low  
-**Categories:** Malware  
+**Source:** Bleeping Computer  
+**Published:** Fri, 04 Dec 2026 05:50:25 -0500  
 
 ---
 
-### 9. [Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
+### 13. [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
 
-**Source:** The Hacker News  
-**Published:** Thu, 03 Dec 2026 19:43:09 +0530  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Bleeping Computer  
+**Published:** Fri, 04 Dec 2026 04:44:22 -0500  
 
 ---
 
-### 10. [How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks](https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 03 Dec 2026 18:04:55 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability, Phishing  
-
----
-
-### 11. [Woolworths discloses data breach affecting 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+### 14. [Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 03:38:40 -0500  
-**Severity:** Low  
-**Categories:** Data Breach  
 
 ---
 
-### 12. [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
+### 15. [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 02:37:14 -0500  
-**Severity:** High  
-**CVEs:** CVE-2026-87887  
-**Categories:** Vulnerability  
 
 ---
 
-### 13. [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
+### 16. [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 03 Dec 2026 20:08:48 -0500  
@@ -124,68 +140,34 @@
 
 ---
 
-### 14. [Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/)
+### 17. [Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 03 Dec 2026 17:14:03 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
-### 15. [American Bar Association battles AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/)
+### 18. [American Bar Association battles AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 03 Dec 2026 16:39:06 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
-### 16. [Critical vBulletin flaw lets attackers run commands without logging in](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
+### 19. [Critical vBulletin flaw lets attackers run commands without logging in](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 03 Dec 2026 16:04:26 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-137330  
-**Categories:** Vulnerability  
 
 ---
 
-### 17. [Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
+### 20. [Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 03 Dec 2026 14:21:39 -0500  
 **Severity:** Critical  
 **CVEs:** CVE-2026-139281  
 **Categories:** Vulnerability  
-
----
-
-### 18. [How Attackers Are Adapting ClickFix Into Longer Attack Chains](https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 03 Dec 2026 10:01:11 -0500  
-**Severity:** High  
-**Categories:** APT  
-
----
-
-### 19. [Device-code phishing campaign plants rogue devices in 305 Entra tenants](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 03 Dec 2026 09:14:17 -0500  
-**Severity:** Low  
-**Categories:** Phishing  
-
----
-
-### 20. [Zero-Click attacks in Microsoft 365 Copilot enabled data theft](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 03 Dec 2026 08:30:00 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -280,7 +262,44 @@
 
 ---
 
-### 31. [F5 Bets $700 Million on AI Agent Security With Zenity Deal](https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/)
+### 31. [DoorDash User Information Compromised in AI-Assisted Attack](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/)
+
+**Source:** Security Week  
+**Published:** Fri, 04 Dec 2026 11:50:11 +0000  
+**Severity:** Low  
+**Categories:** Ransomware, Data Breach, Phishing  
+
+---
+
+### 32. [Acquia Data Breach Puts Customer Credentials at Risk](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
+
+**Source:** Security Week  
+**Published:** Fri, 04 Dec 2026 11:34:01 +0000  
+**Severity:** High  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 33. [JetBrains TeamCity Vulnerability Exploited One Day After Disclosure](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
+
+**Source:** Security Week  
+**Published:** Fri, 04 Dec 2026 10:51:24 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-136858  
+**Categories:** Vulnerability  
+
+---
+
+### 34. [UK Advances Targeted Ransomware Payment Ban](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/)
+
+**Source:** Security Week  
+**Published:** Fri, 04 Dec 2026 10:42:06 +0000  
+**Severity:** Critical  
+**Categories:** Ransomware, Malware  
+
+---
+
+### 35. [F5 Bets $700 Million on AI Agent Security With Zenity Deal](https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/)
 
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 08:54:17 +0000  
@@ -289,7 +308,7 @@
 
 ---
 
-### 32. [Another Acronis Backup Plugin Zero-Day Exploited in Attacks](https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/)
+### 36. [Another Acronis Backup Plugin Zero-Day Exploited in Attacks](https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 08:02:45 +0000  
@@ -299,7 +318,7 @@
 
 ---
 
-### 33. [Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt](https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/)
+### 37. [Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt](https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/)
 
 **Source:** Security Week  
 **Published:** Thu, 03 Dec 2026 16:51:28 +0000  
@@ -308,7 +327,7 @@
 
 ---
 
-### 34. [GitHub History Exposes Two Years of Chinese Espionage Orders](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/)
+### 38. [GitHub History Exposes Two Years of Chinese Espionage Orders](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/)
 
 **Source:** Security Week  
 **Published:** Thu, 03 Dec 2026 16:04:12 +0000  
@@ -317,7 +336,7 @@
 
 ---
 
-### 35. [Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography](https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/)
+### 39. [Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography](https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/)
 
 **Source:** Security Week  
 **Published:** Thu, 03 Dec 2026 13:51:00 +0000  
@@ -326,50 +345,12 @@
 
 ---
 
-### 36. [CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO](https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/)
+### 40. [CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO](https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/)
 
 **Source:** Security Week  
 **Published:** Thu, 03 Dec 2026 12:23:15 +0000  
 **Severity:** Critical  
 **Categories:** Vulnerability, Malware, APT, Supply Chain  
-
----
-
-### 37. [Django Patches ‘Django4Shell’ Flaw Leading to RCE](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
-
-**Source:** Security Week  
-**Published:** Thu, 03 Dec 2026 12:13:50 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-124827, CVE-2026-15307, CVE-2026-87890  
-**Categories:** Vulnerability  
-
----
-
-### 38. [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/)
-
-**Source:** Security Week  
-**Published:** Thu, 03 Dec 2026 12:01:49 +0000  
-**Severity:** Low  
-**Categories:** Ransomware, Data Breach  
-
----
-
-### 39. [HPE Patches Critical Flaws in Central On-Premises Platform](https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/)
-
-**Source:** Security Week  
-**Published:** Thu, 03 Dec 2026 10:54:19 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-137287, CVE-2026-137288, CVE-2026-137291, CVE-2026-137292, CVE-2026-137289, CVE-2026-137290, CVE-2026-137294, CVE-2026-137286, CVE-2026-137295, CVE-2026-137296, CVE-2026-137285, CVE-2026-137293  
-**Categories:** Vulnerability  
-
----
-
-### 40. [Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections](https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/)
-
-**Source:** Security Week  
-**Published:** Thu, 03 Dec 2026 10:32:11 +0000  
-**Severity:** Critical  
-**Categories:** Vulnerability  
 
 ---
 
@@ -649,7 +630,16 @@
 
 ---
 
-### 71. [Android 17 update fixes flaws that require no user interaction](https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction)
+### 71. [Sex, drugs, and knives: Amazon cracks down on kids’ AI toys](https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys)
+
+**Source:** Malwarebytes  
+**Published:** Fri, 04 Dec 2026 11:27:25 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 72. [Android 17 update fixes flaws that require no user interaction](https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 03 Dec 2026 17:51:48 GMT  
@@ -658,7 +648,7 @@
 
 ---
 
-### 72. [Tech giants and the NSA urge faster encryption upgrades](https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades)
+### 73. [Tech giants and the NSA urge faster encryption upgrades](https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 03 Dec 2026 13:26:08 GMT  
@@ -667,7 +657,7 @@
 
 ---
 
-### 73. [Private chats could be part of this AI company’s bankruptcy sale](https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it)
+### 74. [Private chats could be part of this AI company’s bankruptcy sale](https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 03 Dec 2026 12:25:21 GMT  
@@ -676,7 +666,7 @@
 
 ---
 
-### 74. [21 critical vulnerabilities in the latest Chrome update](https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update)
+### 75. [21 critical vulnerabilities in the latest Chrome update](https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 02 Dec 2026 13:30:46 GMT  
@@ -685,7 +675,7 @@
 
 ---
 
-### 75. [WhatsApp will block vulnerable iPhones unless you update iOS](https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios)
+### 76. [WhatsApp will block vulnerable iPhones unless you update iOS](https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 02 Dec 2026 13:06:44 GMT  
@@ -694,7 +684,7 @@
 
 ---
 
-### 76. [Comet users say their private searches went to Perplexity anyway](https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway)
+### 77. [Comet users say their private searches went to Perplexity anyway](https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 02 Dec 2026 12:08:00 GMT  
@@ -703,7 +693,7 @@
 
 ---
 
-### 77. [Google will stop making you turn off search history to opt out of AI training](https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training)
+### 78. [Google will stop making you turn off search history to opt out of AI training](https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 02 Dec 2026 09:30:12 GMT  
@@ -712,7 +702,7 @@
 
 ---
 
-### 78. [Meta says its glasses hide faces. Privacy groups say otherwise](https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise)
+### 79. [Meta says its glasses hide faces. Privacy groups say otherwise](https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 01 Dec 2026 17:02:44 GMT  
@@ -721,21 +711,12 @@
 
 ---
 
-### 79. [Can AI break post-quantum encryption? Here’s what Anthropic found](https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found)
+### 80. [Can AI break post-quantum encryption? Here’s what Anthropic found](https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 01 Dec 2026 12:51:20 GMT  
 **Severity:** Low  
 **Categories:** Vulnerability  
-
----
-
-### 80. [Hackers trigger password resets in College Board breach](https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach)
-
-**Source:** Malwarebytes  
-**Published:** Mon, 30 Nov 2026 12:16:32 GMT  
-**Severity:** High  
-**Categories:** General Security  
 
 ---
 
