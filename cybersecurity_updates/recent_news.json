@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+    "analysis": {
+      "issue": "EAGERBEE attacks in Russia and Belarus use a newly documented HiveMind plugin supporting 52 commands, including data exfiltration and lateral movement",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
     "published": "Fri, 04 Dec 2026 17:32:04 +0530",
@@ -168,13 +186,148 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-    "published": "Thu, 03 Dec 2026 23:13:10 +0530",
-    "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
+    "source": "Bleeping Computer",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
     "analysis": {
-      "issue": "A critical CODESYS flaw enables unauthenticated remote code execution via online services, affecting 26 products, with fixes available for 13",
+      "issue": "The official website of computer accessory manufacturer G",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "analysis": {
+      "issue": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+    "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+    "analysis": {
+      "issue": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+    "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+    "analysis": {
+      "issue": "Getting a device to do something its standard settings did not allow once took a fair amount of knowledge and patience",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "published": "Fri, 04 Dec 2026 09:15:23 -0500",
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "analysis": {
+      "issue": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "published": "Fri, 04 Dec 2026 08:05:24 -0500",
+    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "analysis": {
+      "issue": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Phishing",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "published": "Fri, 04 Dec 2026 05:50:25 -0500",
+    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "analysis": {
+      "issue": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-58072",
+        "CVE-2026-58073"
+      ],
+      "threat_categories": [
+        "Ransomware",
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "published": "Fri, 04 Dec 2026 04:44:22 -0500",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+    "analysis": {
+      "issue": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -187,93 +340,36 @@
   },
   {
     "source": "Bleeping Computer",
-    "title": "OpenEMR healthcare software bugs exploited for credential theft",
-    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-    "published": "Fri, 04 Dec 2026 08:05:24 -0500",
-    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Hackers now exploiting critical Veeam flaws patched in August",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "published": "Fri, 04 Dec 2026 05:50:25 -0500",
-    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "published": "Fri, 04 Dec 2026 04:44:22 -0500",
-    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
     "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
     "published": "Fri, 04 Dec 2026 03:38:40 -0500",
-    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
+    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+    "analysis": {
+      "issue": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
+      ]
+    }
   },
   {
     "source": "Bleeping Computer",
     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
     "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
     "published": "Fri, 04 Dec 2026 02:37:14 -0500",
-    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-    "published": "Thu, 03 Dec 2026 20:08:48 -0500",
-    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
     "analysis": {
-      "issue": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal users' information",
+      "issue": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-    "published": "Thu, 03 Dec 2026 17:14:03 -0500",
-    "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "American Bar Association battles AI-powered cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-    "published": "Thu, 03 Dec 2026 16:39:06 -0500",
-    "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-    "published": "Thu, 03 Dec 2026 16:04:26 -0500",
-    "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "published": "Thu, 03 Dec 2026 14:21:39 -0500",
-    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-    "analysis": {
-      "issue": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
       "cves": [
-        "CVE-2026-139281"
+        "CVE-2026-87887"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -469,6 +565,53 @@
   },
   {
     "source": "Security Week",
+    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "published": "Fri, 04 Dec 2026 15:13:53 +0000",
+    "summary": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-58072",
+        "CVE-2026-98232",
+        "CVE-2026-127148",
+        "CVE-2026-58073",
+        "CVE-2026-85259"
+      ],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "Malware",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+    "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "published": "Fri, 04 Dec 2026 13:18:36 +0000",
+    "summary": "<p>Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.</p>\n<p>The post <a href=\"https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/\">Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "DoorDash User Information Compromised in AI-Assisted Attack",
     "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
     "published": "Fri, 04 Dec 2026 11:50:11 +0000",
@@ -620,45 +763,6 @@
         "Vulnerability",
         "Malware",
         "APT"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-    "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-    "published": "Thu, 03 Dec 2026 13:51:00 +0000",
-    "summary": "<p>The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.</p>\n<p>The post <a href=\"https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/\">Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-    "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-    "published": "Thu, 03 Dec 2026 12:23:15 +0000",
-    "summary": "<p>Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO.</p>\n<p>The post <a href=\"https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/\">CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Malware",
-        "APT",
-        "Supply Chain"
       ]
     }
   },
@@ -1197,8 +1301,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1223,6 +1327,26 @@
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "Extortion gang emails LifeStance patients a link to leaked data",
+    "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+    "published": "Fri, 04 Dec 2026 15:52:15 GMT",
+    "summary": "The mental health provider confirmed a breach at one of its vendors and is urging patients to avoid links in the emails.",
+    "analysis": {
+      "issue": "Some patients of LifeStance Health, a large US mental health provider, found an unwelcome email in their inboxes this week from an extortion group calling itself Redwire",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Phishing",
+        "Supply Chain"
       ]
     }
   },
@@ -1390,17 +1514,17 @@
     }
   },
   {
-    "source": "Malwarebytes",
-    "title": "Can AI break post-quantum encryption? Here’s what Anthropic found",
-    "link": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
-    "published": "Tue, 01 Dec 2026 12:51:20 GMT",
-    "summary": "AI claims to have found a \"galactic\" weakness in future-proof encryption. We explain what that means for you.",
+    "source": "Crowdstrike Blog",
+    "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+    "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+    "published": "Dec 04, 2026 00:00:00-0600",
+    "summary": "",
     "analysis": {
-      "issue": "Anthropic’s AI found a theoretical way to attack some of the math behind post-quantum encryption",
+      "issue": "Falcon Exposure Management brings compensating control awareness into the vulnerability prioritization workflow so teams can address their most critical issues",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "Critical",
       "cves": [],
       "threat_categories": [
         "Vulnerability"
@@ -1570,22 +1694,11 @@
     }
   },
   {
-    "source": "Crowdstrike Blog",
-    "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-    "published": "Nov 25, 2026 00:00:00-0600",
-    "summary": "",
-    "analysis": {
-      "issue": "CrowdStrike has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center (ISOC) Systems",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
+    "source": "Cisa Alerts",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "published": "Fri, 04 Dec 26 12:00:00 +0000",
+    "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li>\n<div class=\"ListContainerWrapper SCXW233858518 BCX8\">\n<p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-80325\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-80325</u></a> Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW233858518 BCX8\">\n<p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-80326\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-80326</u></a> Ping Identity PingIDM Improper Preservation of Permissions Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW233858518 BCX8\">\n<p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-139934\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-139934</u></a> Microsoft Azure API Management Incorrect Authorization Vulnerability</p>\n</div>\n</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>"
   },
   {
     "source": "Cisa Alerts",
@@ -1649,12 +1762,5 @@
     "link": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "published": "Wed, 25 Nov 26 12:00:00 +0000",
     "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added 10 new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2023-25914\" target=\"_blank\">CVE-2023-25914</a> Danfoss AK-SM 800A Series Path Traversal Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2023-25915\" target=\"_blank\">CVE-2023-25915</a> Danfoss AK-SM 800A Series Improper Input Validation Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-41450\" target=\"_blank\">CVE-2025-41450</a> Danfoss AK-SM 800A Series Improper Authentication Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-103406\" target=\"_blank\">CVE-2026-103406</a> Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133275\" target=\"_blank\">CVE-2026-133275</a> Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133303\" target=\"_blank\">CVE-2026-133303</a> Mitel MiCollab XML Injection Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133311\" target=\"_blank\">CVE-2026-133311</a> Mitel MiCollab Weak Authentication Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133323\" target=\"_blank\">CVE-2026-133323</a> Mitel MiCollab OS Command Injection Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133324\" target=\"_blank\">CVE-2026-133324</a> Mitel MiCollab Not Failing Securely Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133469\" target=\"_blank\">CVE-2026-133469</a> Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability&nbsp;</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;</p>\n</div>"
-  },
-  {
-    "source": "Cisa Alerts",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "published": "Tue, 24 Nov 26 12:00:00 +0000",
-    "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li>\n<div class=\"ListContainerWrapper SCXW85334591 BCX8\">\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131914\" target=\"_blank\"><u>CVE-2026-131914</u></a> Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp;</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW85334591 BCX8\">\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132165\" target=\"_blank\"><u>CVE-2026-132165</u></a> Drupal Core Remote Code Execution Vulnerability&nbsp;</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW85334591 BCX8\">\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132224\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-132224</u></a> Optimizely Web Experimentation External Control of Critical State Data Vulnerability&nbsp;</p>\n</div>\n</li>\n</ul>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>"
   }
 ]
