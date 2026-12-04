@@ -1,6 +1,156 @@
 [
   {
     "source": "The Hacker News",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "published": "Fri, 04 Dec 2026 12:56:58 +0530",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the",
+    "analysis": {
+      "issue": "Rapid7 details nine Zimbra flaws, including a delegation bypass that preserves mailbox access after password resets, with five still unpatched",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+    "analysis": {
+      "issue": "plans to ban ransomware payments by public sector and critical infrastructure entities and mandate 72-hour attack reporting for businesses",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "published": "Fri, 04 Dec 2026 09:49:14 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+    "analysis": {
+      "issue": "CISA adds CVE-2026-87887 to its KEV catalog after Acronis confirms targeted attacks exploiting its Backup plugin for cPanel and WHM",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "published": "Thu, 03 Dec 2026 23:53:43 +0530",
+    "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+    "analysis": {
+      "issue": "A critical Linux Netfilter flaw (CVE-2026-139281) allows remote attackers to bypass stateful firewall rules using crafted IPv6 fragments",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-139281"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "published": "Thu, 03 Dec 2026 23:15:35 +0530",
+    "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+    "analysis": {
+      "issue": "This week’s ThreatsDay covers AI-powered cyberattacks, mass credential theft, zero-day exploit sales, supply chain attacks, phishing and flaws",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Phishing",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "published": "Thu, 03 Dec 2026 23:13:10 +0530",
+    "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
+    "analysis": {
+      "issue": "A critical CODESYS flaw enables unauthenticated remote code execution via online services, affecting 26 products, with fixes available for 13",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "published": "Thu, 03 Dec 2026 22:54:41 +0530",
+    "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+    "analysis": {
+      "issue": "Eight malicious PyPI packages use loaded Python dependencies to decrypt hidden payloads, evade detection, and establish persistence",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "published": "Thu, 03 Dec 2026 22:34:49 +0530",
+    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+    "analysis": {
+      "issue": "Malicious MCP servers on GitHub pose as crypto exchange tools and launch a stealer and clipboard hijacker on Windows before the first agent tool call",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
     "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
     "published": "Thu, 03 Dec 2026 19:43:09 +0530",
@@ -37,31 +187,106 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Patches Take Weeks, Here's What to Do Until Then",
-    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-    "published": "Thu, 03 Dec 2026 17:33:32 +0530",
-    "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+    "source": "Bleeping Computer",
+    "title": "Woolworths discloses data breach affecting 14 million Australians",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "published": "Fri, 04 Dec 2026 03:38:40 -0500",
+    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
     "analysis": {
-      "issue": "Validated mitigations help security teams reduce vulnerability exposure while awaiting patches and verify that existing security controls work",
+      "issue": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "analysis": {
+      "issue": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "threat_categories": [
         "Vulnerability"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-    "published": "Thu, 03 Dec 2026 15:03:45 +0530",
-    "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+    "source": "Bleeping Computer",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "published": "Thu, 03 Dec 2026 20:08:48 -0500",
+    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
     "analysis": {
-      "issue": "A public PoC for critical vBulletin flaw CVE-2026-137330 enables unauthenticated command execution on unpatched servers, with no confirmed attacks",
+      "issue": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal users' information",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "published": "Thu, 03 Dec 2026 17:14:03 -0500",
+    "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+    "analysis": {
+      "issue": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "published": "Thu, 03 Dec 2026 16:39:06 -0500",
+    "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+    "analysis": {
+      "issue": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "published": "Thu, 03 Dec 2026 16:04:26 -0500",
+    "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "analysis": {
+      "issue": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -75,55 +300,19 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-    "published": "Thu, 03 Dec 2026 14:26:46 +0530",
-    "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\n\"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+    "source": "Bleeping Computer",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "published": "Thu, 03 Dec 2026 14:21:39 -0500",
+    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
     "analysis": {
-      "issue": "Perplexity blocked an autonomous AI agent seeking AWS credentials, while related attacks obtained cloud credentials at two other companies",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-    "published": "Thu, 03 Dec 2026 12:33:36 +0530",
-    "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
-    "analysis": {
-      "issue": "NSA urges faster post-quantum migration for national security systems after private AI disclosures raised concerns over existing cryptography",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-    "published": "Thu, 03 Dec 2026 12:14:42 +0530",
-    "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-    "analysis": {
-      "issue": "JetBrains patches CVE-2026-136858, a critical TeamCity authentication bypass that could enable build agent takeover and exposure of build secrets",
+      "issue": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-136858"
+        "CVE-2026-139281"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -131,56 +320,20 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-    "published": "Thu, 03 Dec 2026 11:14:47 +0530",
-    "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.\n\nThe activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
+    "source": "Bleeping Computer",
+    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+    "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "published": "Thu, 03 Dec 2026 10:01:11 -0500",
+    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
     "analysis": {
-      "issue": "Iran-linked hackers are targeting exposed industrial control systems in the U",
+      "issue": "ClickFix is most commonly known for tricking people into running a command that downloads a malicious script, loader, or infostealer",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "High",
       "cves": [],
       "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-    "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-    "published": "Wed, 02 Dec 2026 21:00:43 +0530",
-    "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.\n\nTwo of them could be",
-    "analysis": {
-      "issue": "Google fixes 85 Android 17 QPR2 flaws, including two that could allow remote code execution without user interaction",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-    "published": "Wed, 02 Dec 2026 20:27:04 +0530",
-    "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-    "analysis": {
-      "issue": "HPE patches 13 Networking Central On-Premises flaws, including two CVSS 10",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
+        "APT"
       ]
     }
   },
@@ -210,151 +363,6 @@
     "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
     "analysis": {
       "issue": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "UK announces ransomware payment ban for public sector orgs",
-    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-    "published": "Thu, 03 Dec 2026 06:33:14 -0500",
-    "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-    "analysis": {
-      "issue": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-    "published": "Thu, 03 Dec 2026 05:20:08 -0500",
-    "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-    "analysis": {
-      "issue": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043)",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-    "published": "Thu, 03 Dec 2026 04:08:34 -0500",
-    "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-    "analysis": {
-      "issue": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-    "published": "Thu, 03 Dec 2026 02:25:58 -0500",
-    "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-    "analysis": {
-      "issue": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-    "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-    "published": "Wed, 02 Dec 2026 17:32:39 -0500",
-    "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-    "analysis": {
-      "issue": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-    "published": "Wed, 02 Dec 2026 16:06:22 -0500",
-    "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-    "analysis": {
-      "issue": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "New TZRat Android malware silently livestreams victims’ screens",
-    "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-    "published": "Wed, 02 Dec 2026 15:57:23 -0500",
-    "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-    "analysis": {
-      "issue": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-    "published": "Wed, 02 Dec 2026 14:30:57 -0500",
-    "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-    "analysis": {
-      "issue": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -554,6 +562,84 @@
   },
   {
     "source": "Security Week",
+    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+    "published": "Fri, 04 Dec 2026 08:54:17 +0000",
+    "summary": "<p>This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.</p>\n<p>The post <a href=\"https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/\">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+    "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+    "published": "Fri, 04 Dec 2026 08:02:45 +0000",
+    "summary": "<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>\n<p>The post <a href=\"https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/\">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-87887",
+        "CVE-2026-87886"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+    "published": "Thu, 03 Dec 2026 16:51:28 +0000",
+    "summary": "<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p>\n<p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware",
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+    "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+    "published": "Thu, 03 Dec 2026 16:04:12 +0000",
+    "summary": "<p>The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors.</p>\n<p>The post <a href=\"https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/\">GitHub History Exposes Two Years of Chinese Espionage Orders</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Malware",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
     "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
     "published": "Thu, 03 Dec 2026 13:51:00 +0000",
@@ -604,8 +690,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-15307",
         "CVE-2026-124827",
+        "CVE-2026-15307",
         "CVE-2026-87890"
       ],
       "threat_categories": [
@@ -645,18 +731,18 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-137288",
         "CVE-2026-137287",
-        "CVE-2026-137289",
-        "CVE-2026-137293",
+        "CVE-2026-137288",
         "CVE-2026-137291",
+        "CVE-2026-137292",
+        "CVE-2026-137289",
         "CVE-2026-137290",
-        "CVE-2026-137286",
-        "CVE-2026-137296",
         "CVE-2026-137294",
+        "CVE-2026-137286",
         "CVE-2026-137295",
+        "CVE-2026-137296",
         "CVE-2026-137285",
-        "CVE-2026-137292"
+        "CVE-2026-137293"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -682,77 +768,20 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-    "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-    "published": "Thu, 03 Dec 2026 09:29:48 +0000",
-    "summary": "<p>The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.</p>\n<p>The post <a href=\"https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/\">Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "source": "Talos Blog",
+    "title": "The Good Chocolate",
+    "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+    "published": "Thu, 03 Dec 2026 19:00:00 GMT",
+    "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
     "analysis": {
-      "issue": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B",
+      "issue": "I’m 41 and my mum still sends me an advent calendar every year",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Vulnerability",
-        "Malware",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-    "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-    "published": "Wed, 02 Dec 2026 14:40:38 +0000",
-    "summary": "<p>Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.</p>\n<p>The post <a href=\"https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/\">Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-    "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-    "published": "Wed, 02 Dec 2026 14:24:38 +0000",
-    "summary": "<p>The startup provides a unified platform that secures AI agents across enterprise environments.</p>\n<p>The post <a href=\"https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/\">Mint Security Emerges From Stealth With $35 Million in Funding</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The startup provides a unified platform that secures AI agents across enterprise environments",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-    "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-    "published": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "summary": "<p>Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise.</p>\n<p>The post <a href=\"https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/\">2026 CISO Salary Report: Company Size Matters More Than AI</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Supply Chain"
+        "General Security"
       ]
     }
   },
@@ -927,22 +956,20 @@
     }
   },
   {
-    "source": "Talos Blog",
-    "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
-    "link": "https://blog.talosintelligence.com/artex-and-beyond/",
-    "published": "Fri, 13 Nov 2026 20:57:13 GMT",
-    "summary": "AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for attackers and accelerating intrusions when the tools are misused.",
+    "source": "Recorded Future",
+    "title": "Quantum Risk: What Security Leaders Need to Know",
+    "link": "https://www.recordedfuture.com/research/post-quantum-cryptography-migration",
+    "published": "Thu, 03 Dec 2026 00:00:00 GMT",
+    "summary": "Discover essential quantum risk insights for security leaders, including PQC migration timelines, key cryptographic threats, and strategic mitigations.",
     "analysis": {
-      "issue": "Cisco Talos is tracking the growing in-the-wild usage of AI-enabled penetration testing frameworks",
+      "issue": "Discover essential quantum risk insights for security leaders, including PQC migration timelines, key cryptographic threats, and strategic mitigations",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "High",
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Ransomware",
-        "Vulnerability",
-        "APT"
+        "General Security"
       ]
     }
   },
@@ -1102,24 +1129,6 @@
       "cause": null,
       "timeline": null,
       "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Recorded Future",
-    "title": "What Is Threat Intelligence Worth? 142 Security Teams Did the Math.",
-    "link": "https://www.recordedfuture.com/blog/threat-intelligence-roi",
-    "published": "Tue, 17 Nov 2026 00:00:00 GMT",
-    "summary": "We surveyed 142 Recorded Future customers on the value of threat intelligence. See the highlights, then get the full ROI Report.",
-    "analysis": {
-      "issue": "We surveyed 142 Recorded Future customers on the value of threat intelligence",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -1324,6 +1333,24 @@
   },
   {
     "source": "Malwarebytes",
+    "title": "Android 17 update fixes flaws that require no user interaction",
+    "link": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
+    "published": "Thu, 03 Dec 2026 17:51:48 GMT",
+    "summary": "Google patches three serious flaws that could let attackers run code on vulnerable phones without you tapping anything.",
+    "analysis": {
+      "issue": "Several vulnerabilities in Android could let attackers run code on vulnerable phones without any user interaction",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
     "title": "Tech giants and the NSA urge faster encryption upgrades",
     "link": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
     "published": "Thu, 03 Dec 2026 13:26:08 GMT",
@@ -1486,20 +1513,20 @@
     }
   },
   {
-    "source": "Malwarebytes",
-    "title": "A week in security (November 23 – November 29)",
-    "link": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
-    "published": "Mon, 30 Nov 2026 08:01:00 GMT",
-    "summary": "A list of topics we covered in the week of November 23 to November 29 of 2026",
+    "source": "Crowdstrike Blog",
+    "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
+    "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+    "published": "Dec 03, 2026 00:00:00-0600",
+    "summary": "",
     "analysis": {
-      "issue": "Last week on Malwarebytes Labs: Stay safe",
+      "issue": "Falcon for IT helps organizations discover cryptographic exposure, assess post-quantum readiness, and operationalize cryptographic change at scale",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Malware"
+        "General Security"
       ]
     }
   },
@@ -1515,6 +1542,24 @@
       "cause": null,
       "timeline": null,
       "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Crowdstrike Blog",
+    "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+    "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+    "published": "Dec 03, 2026 00:00:00-0600",
+    "summary": "",
+    "analysis": {
+      "issue": "This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -1648,40 +1693,11 @@
     }
   },
   {
-    "source": "Crowdstrike Blog",
-    "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
-    "link": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
-    "published": "Nov 24, 2026 00:00:00-0800",
-    "summary": "",
-    "analysis": {
-      "issue": "Automated Leads now ranks every lead by how closely its activity resembles a real attack, not just by how unusual it is, so the leads that matter rise to the top of the queue",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Crowdstrike Blog",
-    "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
-    "published": "Nov 19, 2026 00:00:00-0600",
-    "summary": "",
-    "analysis": {
-      "issue": "The Falcon platform helps organizations identify exposed assets and detect post-exploitation activity related to NGINX2Root",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
+    "source": "Cisa Alerts",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "published": "Thu, 03 Dec 26 12:00:00 +0000",
+    "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p>\n<ul type=\"disc\">\n<li><a class=\"Hyperlink SCXW183119198 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-87887\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-87887</u></a> Acronis Backup Incorrect Authorization Vulnerability</li>\n</ul>\n<p>This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.</p>\n<p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">KEV Catalog vulnerabilities</a>. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities\">specified criteria</a>.</p>\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s&nbsp;<a href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" target=\"_blank\">KEV Nomination Form</a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>"
   },
   {
     "source": "Cisa Alerts",
@@ -1745,12 +1761,5 @@
     "link": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "published": "Tue, 24 Nov 26 12:00:00 +0000",
     "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li>\n<div class=\"ListContainerWrapper SCXW85334591 BCX8\">\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131914\" target=\"_blank\"><u>CVE-2026-131914</u></a> Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp;</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW85334591 BCX8\">\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132165\" target=\"_blank\"><u>CVE-2026-132165</u></a> Drupal Core Remote Code Execution Vulnerability&nbsp;</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW85334591 BCX8\">\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132224\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-132224</u></a> Optimizely Web Experimentation External Control of Critical State Data Vulnerability&nbsp;</p>\n</div>\n</li>\n</ul>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>"
-  },
-  {
-    "source": "Cisa Alerts",
-    "title": "Danfoss AK-SM 8xxA Series",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-    "published": "Tue, 24 Nov 26 12:00:00 +0000",
-    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-03.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges.</strong></p>\n<p>The following versions of Danfoss AK-SM 8xxA Series are affected:</p>\n<ul>\n<li>AK-SM8xxA &lt;=5.4.0 (CVE-2026-129713)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 9.8</td>\n<td>Danfoss</td>\n<td>AK-SM8xxA</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Stack-based Buffer Overflow</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Commercial Facilities</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>Denmark</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-129713</div>\n<div class=\"c-expandable-textbox__body\">A stack-based buffer overflow in an unauthenticated CGI handler of the Danfoss AK-SM 8xxA Series controller allows remote attackers to send specially crafted HTTP/S POST requests, leading to memory corruption, webserver restart and hypothetically potential arbitrary code execution with webserver privileges. Authentication is not required to exploit this vulnerability.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>Danfoss AK-SM8xxA &lt;=5.4.0</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Mitigation</strong><br />This vulnerability will be addressed in an upcoming Danfoss AK-SM 800A Series software release (version 5.5.x). In addition, Danfoss will remove the ability for users to disable Strict Mode in future software releases.</p>\n</div>\n<div>\n<p><strong>Mitigation</strong><br />Until a software update is available, Danfoss recommends the following mitigations: * Follow the guidance provided in the product documentation and do not expose devices directly to the Internet or assign them public IP addresses. * Restrict remote access to affected devices by using a secure VPN or other protected network architecture. * Configure all affected devices to operate in Strict Mode, which provides enhanced security protections. * Use strong, unique passwords for all user accounts and administrative access. * For additional security recommendations and best practices see the Danfoss AK-SM 800 security guidance page: https://www.danfoss.com/en/service-and-support/downloads/dcs/adap-kool-software/ak-sm-800a/#tab-overview</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/121.html\">CWE-121 Stack-based Buffer Overflow</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>9.8</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\">CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>9.3</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N\">CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129713\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Carlo Meijer of Midnight Blue reported CVE-2026-129713 to CISA.</li>\n</ul>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-24</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-24</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
   }
 ]
