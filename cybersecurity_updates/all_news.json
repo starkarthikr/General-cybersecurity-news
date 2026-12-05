@@ -572,11 +572,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-58073",
-        "CVE-2026-85259",
         "CVE-2026-127148",
+        "CVE-2026-58072",
         "CVE-2026-98232",
-        "CVE-2026-58072"
+        "CVE-2026-58073",
+        "CVE-2026-85259"
       ],
       "threat_categories": [
         "Data Breach",
@@ -715,8 +715,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-87887",
-        "CVE-2026-87886"
+        "CVE-2026-87886",
+        "CVE-2026-87887"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1297,8 +1297,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
