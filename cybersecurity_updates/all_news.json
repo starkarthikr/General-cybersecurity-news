@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+    "analysis": {
+      "issue": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+    "analysis": {
+      "issue": "The FBI warns hackers are using AI agents to automate cyberattacks against government, law enforcement, and critical infrastructure worldwide",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "published": "Sat, 05 Dec 2026 16:47:01 +0530",
@@ -145,31 +181,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "published": "Fri, 04 Dec 2026 16:31:47 +0530",
-    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+    "source": "Bleeping Computer",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+    "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
     "analysis": {
-      "issue": "Researchers identified 8,427 exposed ARTEX consoles by IP address, with 7,596 first appearing after the AI hacking framework's GitHub removal",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-    "published": "Fri, 04 Dec 2026 12:56:58 +0530",
-    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the",
-    "analysis": {
-      "issue": "Rapid7 details nine Zimbra flaws, including a delegation bypass that preserves mailbox access after password resets, with five still unpatched",
+      "issue": "Anthropi  c and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -343,30 +361,12 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-58072",
-        "CVE-2026-58073"
+        "CVE-2026-58073",
+        "CVE-2026-58072"
       ],
       "threat_categories": [
         "Ransomware",
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "published": "Fri, 04 Dec 2026 04:44:22 -0500",
-    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-    "analysis": {
-      "issue": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -559,6 +559,24 @@
   },
   {
     "source": "Security Week",
+    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "published": "Sat, 05 Dec 2026 18:48:22 +0000",
+    "summary": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p>\n<p>The post <a href=\"https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/\">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
     "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
     "published": "Fri, 04 Dec 2026 15:13:53 +0000",
@@ -570,11 +588,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127148",
         "CVE-2026-85259",
+        "CVE-2026-127148",
         "CVE-2026-58072",
-        "CVE-2026-98232",
-        "CVE-2026-58073"
+        "CVE-2026-58073",
+        "CVE-2026-98232"
       ],
       "threat_categories": [
         "Data Breach",
@@ -713,8 +731,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-87886",
-        "CVE-2026-87887"
+        "CVE-2026-87887",
+        "CVE-2026-87886"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -737,26 +755,6 @@
       "threat_categories": [
         "Ransomware",
         "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-    "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-    "published": "Thu, 03 Dec 2026 16:04:12 +0000",
-    "summary": "<p>The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors.</p>\n<p>The post <a href=\"https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/\">GitHub History Exposes Two Years of Chinese Espionage Orders</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Malware",
-        "APT"
       ]
     }
   },
