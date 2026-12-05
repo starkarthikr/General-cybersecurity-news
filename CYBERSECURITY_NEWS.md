@@ -1,10 +1,37 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-05 08:14:24 UTC
+**Last Updated:** 2026-12-05 17:24:32 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+### 1. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 05 Dec 2026 16:47:01 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 05 Dec 2026 16:46:48 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 05 Dec 2026 16:34:59 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability, Phishing  
+
+---
+
+### 4. [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 11:25:22 +0530  
@@ -13,7 +40,7 @@
 
 ---
 
-### 2. [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+### 5. [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 11:21:09 +0530  
@@ -22,7 +49,7 @@
 
 ---
 
-### 3. [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+### 6. [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 21:46:11 +0530  
@@ -31,7 +58,7 @@
 
 ---
 
-### 4. [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+### 7. [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 17:32:04 +0530  
@@ -40,7 +67,7 @@
 
 ---
 
-### 5. [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+### 8. [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 17:06:14 +0530  
@@ -49,7 +76,7 @@
 
 ---
 
-### 6. [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+### 9. [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 16:31:47 +0530  
@@ -58,16 +85,7 @@
 
 ---
 
-### 7. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 04 Dec 2026 15:26:39 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 8. [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+### 10. [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 12:56:58 +0530  
@@ -76,26 +94,25 @@
 
 ---
 
-### 9. [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+### 11. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 
-**Source:** The Hacker News  
-**Published:** Fri, 04 Dec 2026 12:38:57 +0530  
-**Severity:** Critical  
-**Categories:** Ransomware  
-
----
-
-### 10. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 04 Dec 2026 09:49:14 +0530  
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 10:05:15 -0500  
 **Severity:** Low  
-**CVEs:** CVE-2026-87887  
-**Categories:** Vulnerability  
+**Categories:** Vulnerability, Malware  
 
 ---
 
-### 11. [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+### 12. [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 09:10:19 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 13. [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 16:56:42 -0500  
@@ -104,7 +121,7 @@
 
 ---
 
-### 12. [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+### 14. [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 14:18:19 -0500  
@@ -114,7 +131,7 @@
 
 ---
 
-### 13. [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
+### 15. [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 13:09:49 -0500  
@@ -123,7 +140,7 @@
 
 ---
 
-### 14. [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+### 16. [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 10:00:10 -0500  
@@ -132,7 +149,7 @@
 
 ---
 
-### 15. [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+### 17. [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 09:15:23 -0500  
@@ -141,7 +158,7 @@
 
 ---
 
-### 16. [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+### 18. [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 08:05:24 -0500  
@@ -150,41 +167,22 @@
 
 ---
 
-### 17. [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+### 19. [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 05:50:25 -0500  
 **Severity:** Critical  
-**CVEs:** CVE-2026-58073, CVE-2026-58072  
+**CVEs:** CVE-2026-58072, CVE-2026-58073  
 **Categories:** Ransomware, Vulnerability  
 
 ---
 
-### 18. [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
+### 20. [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 04:44:22 -0500  
 **Severity:** Critical  
 **Categories:** General Security  
-
----
-
-### 19. [Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 04 Dec 2026 03:38:40 -0500  
-**Severity:** Low  
-**Categories:** Data Breach  
-
----
-
-### 20. [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 04 Dec 2026 02:37:14 -0500  
-**Severity:** High  
-**CVEs:** CVE-2026-87887  
-**Categories:** Vulnerability  
 
 ---
 
@@ -284,7 +282,7 @@
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 15:13:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127148, CVE-2026-58072, CVE-2026-98232, CVE-2026-58073, CVE-2026-85259  
+**CVEs:** CVE-2026-127148, CVE-2026-85259, CVE-2026-58072, CVE-2026-98232, CVE-2026-58073  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
@@ -633,7 +631,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
