@@ -1,10 +1,28 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-04 23:26:35 UTC
+**Last Updated:** 2026-12-05 07:00:41 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+### 1. [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 05 Dec 2026 11:25:22 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 05 Dec 2026 11:21:09 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 3. [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 21:46:11 +0530  
@@ -13,7 +31,7 @@
 
 ---
 
-### 2. [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+### 4. [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 17:32:04 +0530  
@@ -22,7 +40,7 @@
 
 ---
 
-### 3. [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+### 5. [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 17:06:14 +0530  
@@ -31,7 +49,7 @@
 
 ---
 
-### 4. [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+### 6. [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 16:31:47 +0530  
@@ -40,7 +58,7 @@
 
 ---
 
-### 5. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+### 7. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 15:26:39 +0530  
@@ -49,7 +67,7 @@
 
 ---
 
-### 6. [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+### 8. [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 12:56:58 +0530  
@@ -58,7 +76,7 @@
 
 ---
 
-### 7. [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+### 9. [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 12:38:57 +0530  
@@ -67,32 +85,13 @@
 
 ---
 
-### 8. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+### 10. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 09:49:14 +0530  
 **Severity:** Low  
 **CVEs:** CVE-2026-87887  
 **Categories:** Vulnerability  
-
----
-
-### 9. [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 03 Dec 2026 23:53:43 +0530  
-**Severity:** Critical  
-**CVEs:** CVE-2026-139281  
-**Categories:** Vulnerability  
-
----
-
-### 10. [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 03 Dec 2026 23:15:35 +0530  
-**Severity:** Critical  
-**Categories:** Vulnerability, Phishing, Supply Chain  
 
 ---
 
@@ -156,7 +155,7 @@
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 05:50:25 -0500  
 **Severity:** Critical  
-**CVEs:** CVE-2026-58072, CVE-2026-58073  
+**CVEs:** CVE-2026-58073, CVE-2026-58072  
 **Categories:** Ransomware, Vulnerability  
 
 ---
@@ -285,7 +284,7 @@
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 15:13:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-58072, CVE-2026-98232, CVE-2026-127148, CVE-2026-58073, CVE-2026-85259  
+**CVEs:** CVE-2026-58073, CVE-2026-85259, CVE-2026-127148, CVE-2026-98232, CVE-2026-58072  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
@@ -634,7 +633,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
