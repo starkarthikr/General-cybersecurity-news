@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-05 20:10:54 UTC
+**Last Updated:** 2026-12-06 06:51:43 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,16 +94,25 @@
 
 ---
 
-### 11. [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
+### 11. [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 15:33:30 -0500  
+**Severity:** Low  
+**Categories:** Vulnerability, Supply Chain  
+
+---
+
+### 12. [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 05 Dec 2026 14:29:11 -0500  
-**Severity:** Low  
+**Severity:** Critical  
 **Categories:** General Security  
 
 ---
 
-### 12. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
+### 13. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 05 Dec 2026 10:05:15 -0500  
@@ -112,7 +121,7 @@
 
 ---
 
-### 13. [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
+### 14. [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 05 Dec 2026 09:10:19 -0500  
@@ -121,7 +130,7 @@
 
 ---
 
-### 14. [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+### 15. [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 16:56:42 -0500  
@@ -130,7 +139,7 @@
 
 ---
 
-### 15. [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+### 16. [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 14:18:19 -0500  
@@ -140,7 +149,7 @@
 
 ---
 
-### 16. [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
+### 17. [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 13:09:49 -0500  
@@ -149,7 +158,7 @@
 
 ---
 
-### 17. [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+### 18. [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 10:00:10 -0500  
@@ -158,7 +167,7 @@
 
 ---
 
-### 18. [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+### 19. [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 09:15:23 -0500  
@@ -167,22 +176,12 @@
 
 ---
 
-### 19. [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+### 20. [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 04 Dec 2026 08:05:24 -0500  
 **Severity:** Low  
 **Categories:** Vulnerability, Phishing, APT  
-
----
-
-### 20. [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 04 Dec 2026 05:50:25 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-58073, CVE-2026-58072  
-**Categories:** Ransomware, Vulnerability  
 
 ---
 
@@ -291,7 +290,7 @@
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 15:13:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-85259, CVE-2026-127148, CVE-2026-58072, CVE-2026-58073, CVE-2026-98232  
+**CVEs:** CVE-2026-98232, CVE-2026-58072, CVE-2026-58073, CVE-2026-127148, CVE-2026-85259  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---

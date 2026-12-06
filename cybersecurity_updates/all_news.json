@@ -182,16 +182,35 @@
   },
   {
     "source": "Bleeping Computer",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+    "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "analysis": {
+      "issue": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
     "published": "Sat, 05 Dec 2026 14:29:11 -0500",
     "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
     "analysis": {
-      "issue": "Anthropi  c and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet",
+      "issue": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "Critical",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -345,28 +364,6 @@
         "Vulnerability",
         "Phishing",
         "APT"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Hackers now exploiting critical Veeam flaws patched in August",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "published": "Fri, 04 Dec 2026 05:50:25 -0500",
-    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-    "analysis": {
-      "issue": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-58073",
-        "CVE-2026-58072"
-      ],
-      "threat_categories": [
-        "Ransomware",
-        "Vulnerability"
       ]
     }
   },
@@ -588,11 +585,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-85259",
-        "CVE-2026-127148",
+        "CVE-2026-98232",
         "CVE-2026-58072",
         "CVE-2026-58073",
-        "CVE-2026-98232"
+        "CVE-2026-127148",
+        "CVE-2026-85259"
       ],
       "threat_categories": [
         "Data Breach",
