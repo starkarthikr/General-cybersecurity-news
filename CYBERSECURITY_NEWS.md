@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-06 06:51:43 UTC
+**Last Updated:** 2026-12-06 07:59:34 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -290,7 +290,7 @@
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 15:13:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-98232, CVE-2026-58072, CVE-2026-58073, CVE-2026-127148, CVE-2026-85259  
+**CVEs:** CVE-2026-127148, CVE-2026-98232, CVE-2026-58073, CVE-2026-85259, CVE-2026-58072  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
