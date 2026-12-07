@@ -1,10 +1,29 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-06 20:11:36 UTC
+**Last Updated:** 2026-12-07 07:23:14 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
+### 1. [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 07 Dec 2026 11:46:21 +0530  
+**Severity:** Critical  
+**CVEs:** CVE-2026-145693  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 07 Dec 2026 11:12:14 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 3. [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 23:42:30 +0530  
@@ -13,7 +32,7 @@
 
 ---
 
-### 2. [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
+### 4. [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 22:58:53 +0530  
@@ -22,7 +41,7 @@
 
 ---
 
-### 3. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+### 5. [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 16:47:01 +0530  
@@ -31,7 +50,7 @@
 
 ---
 
-### 4. [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+### 6. [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 16:46:48 +0530  
@@ -40,7 +59,7 @@
 
 ---
 
-### 5. [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+### 7. [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 16:34:59 +0530  
@@ -49,7 +68,7 @@
 
 ---
 
-### 6. [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+### 8. [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 11:25:22 +0530  
@@ -58,7 +77,7 @@
 
 ---
 
-### 7. [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+### 9. [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 05 Dec 2026 11:21:09 +0530  
@@ -67,7 +86,7 @@
 
 ---
 
-### 8. [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+### 10. [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 04 Dec 2026 21:46:11 +0530  
@@ -76,94 +95,93 @@
 
 ---
 
-### 9. [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+### 11. [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)
 
-**Source:** The Hacker News  
-**Published:** Fri, 04 Dec 2026 17:32:04 +0530  
+**Source:** Bleeping Computer  
+**Published:** Sun, 06 Dec 2026 16:27:55 -0500  
 **Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 04 Dec 2026 17:06:14 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 11. [Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
-
-**Source:** Bleeping Computer  
-**Published:** Sun, 06 Dec 2026 13:36:49 -0500  
-
----
-
-### 12. [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Sun, 06 Dec 2026 12:23:14 -0500  
-
----
-
-### 13. [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
-
-**Source:** Bleeping Computer  
-**Published:** Sun, 06 Dec 2026 10:13:25 -0500  
-
----
-
-### 14. [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 05 Dec 2026 15:33:30 -0500  
-
----
-
-### 15. [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 05 Dec 2026 14:29:11 -0500  
-
----
-
-### 16. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 05 Dec 2026 10:05:15 -0500  
-
----
-
-### 17. [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 05 Dec 2026 09:10:19 -0500  
-
----
-
-### 18. [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 04 Dec 2026 16:56:42 -0500  
-
----
-
-### 19. [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 04 Dec 2026 14:18:19 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-136858  
 **Categories:** Vulnerability  
 
 ---
 
-### 20. [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
+### 12. [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
 
 **Source:** Bleeping Computer  
-**Published:** Fri, 04 Dec 2026 13:09:49 -0500  
+**Published:** Sun, 06 Dec 2026 16:01:30 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 13. [Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 06 Dec 2026 13:36:49 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 14. [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 06 Dec 2026 12:23:14 -0500  
+**Severity:** Critical  
+**Categories:** Data Breach  
+
+---
+
+### 15. [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 06 Dec 2026 10:13:25 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Vulnerability  
+
+---
+
+### 16. [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 15:33:30 -0500  
+**Severity:** Low  
+**Categories:** Vulnerability, Supply Chain  
+
+---
+
+### 17. [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 14:29:11 -0500  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 18. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 10:05:15 -0500  
+**Severity:** Low  
+**Categories:** Vulnerability, Malware  
+
+---
+
+### 19. [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 05 Dec 2026 09:10:19 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 20. [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+
+**Source:** Bleeping Computer  
+**Published:** Fri, 04 Dec 2026 16:56:42 -0500  
+**Severity:** High  
+**Categories:** Malware  
 
 ---
 
@@ -272,7 +290,7 @@
 **Source:** Security Week  
 **Published:** Fri, 04 Dec 2026 15:13:53 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-85259, CVE-2026-127148, CVE-2026-58072, CVE-2026-58073, CVE-2026-98232  
+**CVEs:** CVE-2026-85259, CVE-2026-58072, CVE-2026-127148, CVE-2026-58073, CVE-2026-98232  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
@@ -612,7 +630,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
