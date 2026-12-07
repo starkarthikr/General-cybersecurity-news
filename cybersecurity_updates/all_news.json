@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
+    "analysis": {
+      "issue": "Patchwork targeted 123 organizations across Pakistan, China, and Sri Lanka, using compromised mailboxes to deliver the BADNEWS backdoor",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
     "published": "Mon, 07 Dec 2026 11:46:21 +0530",
@@ -165,20 +183,23 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-    "published": "Fri, 04 Dec 2026 21:46:11 +0530",
-    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+    "source": "Bleeping Computer",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
     "analysis": {
-      "issue": "EAGERBEE attacks in Russia and Belarus use a newly documented HiveMind plugin supporting 52 commands, including data exfiltration and lateral movement",
+      "issue": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-145693",
+        "CVE-2026-42897"
+      ],
       "threat_categories": [
-        "Malware"
+        "Vulnerability"
       ]
     }
   },
@@ -345,24 +366,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "G.SKILL website hacked to distribute malware in software downloads",
-    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-    "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-    "analysis": {
-      "issue": "The official website of computer accessory manufacturer G",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
       ]
     }
   },
@@ -555,6 +558,27 @@
   },
   {
     "source": "Security Week",
+    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "published": "Mon, 07 Dec 2026 07:48:45 +0000",
+    "summary": "<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-145693",
+        "CVE-2026-42897"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
     "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
     "published": "Sat, 05 Dec 2026 18:48:22 +0000",
@@ -584,11 +608,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-85259",
-        "CVE-2026-58072",
-        "CVE-2026-127148",
         "CVE-2026-58073",
-        "CVE-2026-98232"
+        "CVE-2026-127148",
+        "CVE-2026-85259",
+        "CVE-2026-98232",
+        "CVE-2026-58072"
       ],
       "threat_categories": [
         "Data Breach",
@@ -732,25 +756,6 @@
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-    "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-    "published": "Thu, 03 Dec 2026 16:51:28 +0000",
-    "summary": "<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p>\n<p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Data Breach"
       ]
     }
   },
@@ -1320,6 +1325,25 @@
   },
   {
     "source": "Malwarebytes",
+    "title": "A week in security (November 30 – December 6)",
+    "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
+    "published": "Mon, 07 Dec 2026 08:01:00 GMT",
+    "summary": "A list of topics we covered in the week of November 30 to December 6 of 2026",
+    "analysis": {
+      "issue": "Last week on Malwarebytes Labs: Stay safe",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware",
+        "Phishing"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
     "title": "Extortion gang emails LifeStance patients a link to leaked data",
     "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
     "published": "Fri, 04 Dec 2026 15:52:15 GMT",
@@ -1473,24 +1497,6 @@
     "summary": "Google is rolling out a setting that lets you keep your search history and stop new searches from being used to train AI.",
     "analysis": {
       "issue": "Google is dropping a policy that made you choose between keeping your search history and keeping it out of AI training",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
-    "link": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
-    "published": "Tue, 01 Dec 2026 17:02:44 GMT",
-    "summary": "A Dutch consumer group disputes Meta’s claim that its glasses hide faces before sending images.",
-    "analysis": {
-      "issue": "Meta says its Ray-Ban glasses automatically blur faces in images used to answer AI questions",
       "solution": null,
       "cause": null,
       "timeline": null,
