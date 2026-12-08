@@ -181,6 +181,80 @@
   },
   {
     "source": "Bleeping Computer",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "published": "Tue, 08 Dec 2026 17:56:57 -0500",
+    "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "analysis": {
+      "issue": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC)",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "published": "Tue, 08 Dec 2026 17:26:09 -0500",
+    "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+    "analysis": {
+      "issue": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "published": "Tue, 08 Dec 2026 16:55:55 -0500",
+    "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+    "analysis": {
+      "issue": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "published": "Tue, 08 Dec 2026 15:55:48 -0500",
+    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+    "analysis": {
+      "issue": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Microsoft releases Windows 10 KB5134642 extended security update",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
     "published": "Tue, 08 Dec 2026 14:55:16 -0500",
@@ -285,82 +359,6 @@
       "threat_categories": [
         "Ransomware",
         "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-    "published": "Tue, 08 Dec 2026 10:01:11 -0500",
-    "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-    "analysis": {
-      "issue": "A zero-day attack with no patch available leaves MSPs with no time to wait for a vendor fix",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-    "published": "Tue, 08 Dec 2026 06:35:20 -0500",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-    "analysis": {
-      "issue": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-42897"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Australia Post discloses data breach affecting 5 million customers",
-    "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-    "published": "Tue, 08 Dec 2026 04:57:06 -0500",
-    "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-    "analysis": {
-      "issue": "Australia Post has disclosed a data breach after attackers stole the data of millions of customers and employees in a recent cyberattack",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Woolworths shuts down website, online shopping after new breach",
-    "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-    "published": "Tue, 08 Dec 2026 03:38:40 -0500",
-    "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-    "analysis": {
-      "issue": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -564,10 +562,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-135312",
         "CVE-2026-145693",
-        "CVE-2026-139934",
         "CVE-2026-20961",
-        "CVE-2026-135312"
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -623,17 +621,17 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-109795",
+        "CVE-2026-120161",
         "CVE-2026-40477",
+        "CVE-2026-120166",
+        "CVE-2026-120164",
         "CVE-2026-44756",
         "CVE-2026-40478",
-        "CVE-2026-120161",
+        "CVE-2026-109795",
         "CVE-2026-41901",
-        "CVE-2026-120171",
         "CVE-2026-120172",
-        "CVE-2026-120166",
-        "CVE-2026-91403",
-        "CVE-2026-120164"
+        "CVE-2026-120171",
+        "CVE-2026-91403"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -752,6 +750,38 @@
         "Ransomware",
         "Data Breach",
         "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Talos Blog",
+    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+    "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+    "published": "Tue, 08 Dec 2026 21:47:53 GMT",
+    "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\"\nMicrosoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
+    "analysis": {
+      "issue": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-144368",
+        "CVE-2026-145693",
+        "CVE-2026-122203",
+        "CVE-2026-144367",
+        "CVE-2026-125611",
+        "CVE-2026-116709",
+        "CVE-2026-118284",
+        "CVE-2026-139934",
+        "CVE-2026-122272",
+        "CVE-2026-122209",
+        "CVE-2026-128272",
+        "CVE-2026-122200",
+        "CVE-2026-130134"
+      ],
+      "threat_categories": [
+        "Vulnerability"
       ]
     }
   },
@@ -924,26 +954,6 @@
     }
   },
   {
-    "source": "Talos Blog",
-    "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
-    "link": "https://blog.talosintelligence.com/java4shell/",
-    "published": "Wed, 18 Nov 2026 01:53:03 GMT",
-    "summary": "Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).",
-    "analysis": {
-      "issue": "Update 11/18/2026: Cisco has released a security advisory on products potentially affected by this vulnerability",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Recorded Future",
     "title": "Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",
     "link": "https://www.recordedfuture.com/blog/insikt-group-agent",
@@ -951,6 +961,24 @@
     "summary": "As cyberattacks grow in number, defenders need intelligence faster. Starting December 8, Insikt Group® is introducing the Insikt Group Agent to help increase the pace of intelligence delivery., Read on to find out what the agent is, how it works, how we label its notes, and why we think this is the right way to keep pace with today’s threats.",
     "analysis": {
       "issue": "As cyberattacks grow in number, defenders need intelligence faster",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Recorded Future",
+    "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",
+    "link": "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists",
+    "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+    "summary": "ARTEX and other AI pentesting tools are showing up in the wild. Recorded Future's new daily AOF risk lists help security teams identify the servers that run them.",
+    "analysis": {
+      "issue": "ARTEX and other AI pentesting tools are showing up in the wild",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -1095,24 +1123,6 @@
     "summary": "Threat intelligence feeds are continuous streams of data that provide up-to-the-minute details about cyber threats worldwide. Learn more!",
     "analysis": {
       "issue": "Threat intelligence feeds are continuous streams of data that provide up-to-the-minute details about cyber threats worldwide",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Recorded Future",
-    "title": "AI Joins the Industrial Attack Workflow",
-    "link": "https://www.recordedfuture.com/blog/ai-industrial-attack-workflow",
-    "published": "Fri, 20 Nov 2026 00:00:00 GMT",
-    "summary": "Insikt Group analyzes how GreenJuliett and AI frameworks like ARTEX are accelerating cyberattacks on OT networks.",
-    "analysis": {
-      "issue": "Insikt Group analyzes how GreenJuliett and AI frameworks like ARTEX are accelerating cyberattacks on OT networks",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -1290,8 +1300,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",

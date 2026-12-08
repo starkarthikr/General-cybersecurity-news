@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-08 20:44:17 UTC
+**Last Updated:** 2026-12-08 23:22:59 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,7 +94,43 @@
 
 ---
 
-### 11. [Microsoft releases Windows 10 KB5134642 extended security update](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/)
+### 11. [Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 08 Dec 2026 17:56:57 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 12. [AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 08 Dec 2026 17:26:09 -0500  
+**Severity:** Low  
+**Categories:** Vulnerability, APT  
+
+---
+
+### 13. [AGCO cyberattack disrupts manufacturing, delays customer orders](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 08 Dec 2026 16:55:55 -0500  
+**Severity:** Low  
+**Categories:** Supply Chain  
+
+---
+
+### 14. [ExtendThemes supply chain attack creates rogue WordPress admins](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 08 Dec 2026 15:55:48 -0500  
+**Severity:** High  
+**Categories:** Vulnerability, Supply Chain  
+
+---
+
+### 15. [Microsoft releases Windows 10 KB5134642 extended security update](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 08 Dec 2026 14:55:16 -0500  
@@ -103,7 +139,7 @@
 
 ---
 
-### 12. [Texas Workforce Commission down for days amid account hijack reports](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/)
+### 16. [Texas Workforce Commission down for days amid account hijack reports](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 08 Dec 2026 14:34:56 -0500  
@@ -112,7 +148,7 @@
 
 ---
 
-### 13. [Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
+### 17. [Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 08 Dec 2026 14:03:53 -0500  
@@ -121,7 +157,7 @@
 
 ---
 
-### 14. [New macOS malware hides remote access behind virtual display](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/)
+### 18. [New macOS malware hides remote access behind virtual display](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 08 Dec 2026 13:55:03 -0500  
@@ -130,7 +166,7 @@
 
 ---
 
-### 15. [Windows 11 KB5135566 & KB5131087 cumulative updates released](https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/)
+### 19. [Windows 11 KB5135566 & KB5131087 cumulative updates released](https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 08 Dec 2026 13:41:02 -0500  
@@ -139,49 +175,12 @@
 
 ---
 
-### 16. [Nestlé investigates cyberattack claimed by two hacking groups](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
+### 20. [Nestlé investigates cyberattack claimed by two hacking groups](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 08 Dec 2026 11:41:24 -0500  
 **Severity:** Low  
 **Categories:** Ransomware, Supply Chain  
-
----
-
-### 17. [When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks](https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 08 Dec 2026 10:01:11 -0500  
-**Severity:** Critical  
-**Categories:** Vulnerability, Malware  
-
----
-
-### 18. [CISA orders feds to mitigate exploited Exchange flaw by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 08 Dec 2026 06:35:20 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-42897  
-**Categories:** Vulnerability  
-
----
-
-### 19. [Australia Post discloses data breach affecting 5 million customers](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 08 Dec 2026 04:57:06 -0500  
-**Severity:** Low  
-**Categories:** Data Breach  
-
----
-
-### 20. [Woolworths shuts down website, online shopping after new breach](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 08 Dec 2026 03:38:40 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -281,7 +280,7 @@
 **Source:** Security Week  
 **Published:** Tue, 08 Dec 2026 18:58:50 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-20961, CVE-2026-135312  
+**CVEs:** CVE-2026-135312, CVE-2026-145693, CVE-2026-20961, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -309,7 +308,7 @@
 **Source:** Security Week  
 **Published:** Tue, 08 Dec 2026 15:02:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-109795, CVE-2026-40477, CVE-2026-44756, CVE-2026-40478, CVE-2026-120161, CVE-2026-41901, CVE-2026-120171, CVE-2026-120172, CVE-2026-120166, CVE-2026-91403, CVE-2026-120164  
+**CVEs:** CVE-2026-120161, CVE-2026-40477, CVE-2026-120166, CVE-2026-120164, CVE-2026-44756, CVE-2026-40478, CVE-2026-109795, CVE-2026-41901, CVE-2026-120172, CVE-2026-120171, CVE-2026-91403  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -368,7 +367,17 @@
 
 ---
 
-### 41. [The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
+### 41. [Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/)
+
+**Source:** Talos Blog  
+**Published:** Tue, 08 Dec 2026 21:47:53 GMT  
+**Severity:** Critical  
+**CVEs:** CVE-2026-144368, CVE-2026-145693, CVE-2026-122203, CVE-2026-144367, CVE-2026-125611, CVE-2026-116709, CVE-2026-118284, CVE-2026-139934, CVE-2026-122272, CVE-2026-122209, CVE-2026-128272, CVE-2026-122200, CVE-2026-130134  
+**Categories:** Vulnerability  
+
+---
+
+### 42. [The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 03 Dec 2026 19:00:00 GMT  
@@ -377,7 +386,7 @@
 
 ---
 
-### 42. [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
+### 43. [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 03 Dec 2026 11:00:00 GMT  
@@ -386,7 +395,7 @@
 
 ---
 
-### 43. [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
+### 44. [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
 
 **Source:** Talos Blog  
 **Published:** Tue, 01 Dec 2026 11:00:00 GMT  
@@ -395,7 +404,7 @@
 
 ---
 
-### 44. [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
+### 45. [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 19:00:00 GMT  
@@ -404,7 +413,7 @@
 
 ---
 
-### 45. [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
+### 46. [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 11:00:00 GMT  
@@ -413,7 +422,7 @@
 
 ---
 
-### 46. [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
+### 47. [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 11:00:00 GMT  
@@ -422,7 +431,7 @@
 
 ---
 
-### 47. [The internet needs a nap (and you do, too)](https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/)
+### 48. [The internet needs a nap (and you do, too)](https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 19 Nov 2026 19:00:00 GMT  
@@ -431,7 +440,7 @@
 
 ---
 
-### 48. [The challenge of defending against bulletproof dead drops on public blockchains](https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/)
+### 49. [The challenge of defending against bulletproof dead drops on public blockchains](https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 18 Nov 2026 11:00:00 GMT  
@@ -440,22 +449,12 @@
 
 ---
 
-### 49. [UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing](https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/)
+### 50. [UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing](https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 18 Nov 2026 11:00:00 GMT  
 **Severity:** Low  
 **Categories:** Malware, APT  
-
----
-
-### 50. [CVE-2026-114938: Critical vulnerability in OpenJDK Java](https://blog.talosintelligence.com/java4shell/)
-
-**Source:** Talos Blog  
-**Published:** Wed, 18 Nov 2026 01:53:03 GMT  
-**Severity:** Critical  
-**CVEs:** CVE-2026-114938  
-**Categories:** Vulnerability  
 
 ---
 
@@ -468,7 +467,16 @@
 
 ---
 
-### 52. [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
+### 52. [Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools](https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists)
+
+**Source:** Recorded Future  
+**Published:** Tue, 08 Dec 2026 00:00:00 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 53. [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
 
 **Source:** Recorded Future  
 **Published:** Mon, 07 Dec 2026 00:00:00 GMT  
@@ -477,7 +485,7 @@
 
 ---
 
-### 53. [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
+### 54. [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
 
 **Source:** Recorded Future  
 **Published:** Thu, 03 Dec 2026 00:00:00 GMT  
@@ -486,7 +494,7 @@
 
 ---
 
-### 54. [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
+### 55. [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
 
 **Source:** Recorded Future  
 **Published:** Wed, 02 Dec 2026 00:00:00 GMT  
@@ -495,7 +503,7 @@
 
 ---
 
-### 55. [Tracking the Evolving Infrastructure Behind AI-Assisted Attacks](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure)
+### 56. [Tracking the Evolving Infrastructure Behind AI-Assisted Attacks](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure)
 
 **Source:** Recorded Future  
 **Published:** Tue, 01 Dec 2026 00:00:00 GMT  
@@ -504,7 +512,7 @@
 
 ---
 
-### 56. [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
+### 57. [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
 
 **Source:** Recorded Future  
 **Published:** Mon, 30 Nov 2026 00:00:00 GMT  
@@ -513,7 +521,7 @@
 
 ---
 
-### 57. [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
+### 58. [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
 
 **Source:** Recorded Future  
 **Published:** Thu, 26 Nov 2026 00:00:00 GMT  
@@ -522,7 +530,7 @@
 
 ---
 
-### 58. [The Cyber Threats Behind Space Race 2.0](https://www.recordedfuture.com/blog/cyber-threats-space-race)
+### 59. [The Cyber Threats Behind Space Race 2.0](https://www.recordedfuture.com/blog/cyber-threats-space-race)
 
 **Source:** Recorded Future  
 **Published:** Tue, 24 Nov 2026 00:00:00 GMT  
@@ -531,19 +539,10 @@
 
 ---
 
-### 59. [What are threat intelligence feeds?](https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds)
+### 60. [What are threat intelligence feeds?](https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds)
 
 **Source:** Recorded Future  
 **Published:** Mon, 23 Nov 2026 00:00:00 GMT  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 60. [AI Joins the Industrial Attack Workflow](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow)
-
-**Source:** Recorded Future  
-**Published:** Fri, 20 Nov 2026 00:00:00 GMT  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -629,7 +628,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
