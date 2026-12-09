@@ -1,6 +1,62 @@
 [
   {
     "source": "The Hacker News",
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "published": "Wed, 09 Dec 2026 17:00:00 +0530",
+    "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+    "analysis": {
+      "issue": "5 AI penetration testing predictions for 2027, including why buyers will require human-in-the-loop controls like Breach360 autonomous pentesting",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "published": "Wed, 09 Dec 2026 16:56:24 +0530",
+    "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+    "analysis": {
+      "issue": "NET flaw CVE-2026-142748 draws 126 exploitation attempts within 24 hours of disclosure, with no confirmed successful exploitation",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "published": "Wed, 09 Dec 2026 16:37:42 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+    "analysis": {
+      "issue": "Attackers poisoned feeds used by eight WordPress plugins, with malicious JavaScript executing via Kubio to create rogue admin accounts",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
     "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
     "published": "Wed, 09 Dec 2026 12:34:21 +0530",
@@ -128,56 +184,43 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-    "published": "Tue, 08 Dec 2026 18:20:20 +0530",
-    "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+    "source": "Bleeping Computer",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "published": "Wed, 09 Dec 2026 06:00:00 -0500",
+    "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
     "analysis": {
-      "issue": "sh suspends VM access and urges customers to rotate credentials following a security incident, with customer compromise unconfirmed",
+      "issue": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "High",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "Ransomware"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-    "published": "Tue, 08 Dec 2026 17:09:46 +0530",
-    "summary": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:",
+    "source": "Bleeping Computer",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "published": "Wed, 09 Dec 2026 05:50:25 -0500",
+    "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
     "analysis": {
-      "issue": "Five cyberattacks in 2026 show how hackers used AI agents to exploit web applications, compromise organizations, and steal sensitive data",
+      "issue": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-126126",
+        "CVE-2026-126125",
+        "CVE-2026-126127",
+        "CVE-2026-126124"
+      ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-    "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-    "published": "Tue, 08 Dec 2026 16:50:18 +0530",
-    "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
-    "analysis": {
-      "issue": "Linux fixes a nine-year-old kernel flaw that lets unprivileged local users hijack new TCP connections to certain IPv4 services",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -232,8 +275,8 @@
       "timeline": null,
       "severity": "High",
       "cves": [
-        "CVE-2026-120171",
-        "CVE-2026-120164"
+        "CVE-2026-120164",
+        "CVE-2026-120171"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -333,42 +376,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Texas Workforce Commission down for days amid account hijack reports",
-    "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-    "published": "Tue, 08 Dec 2026 14:34:56 -0500",
-    "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-    "analysis": {
-      "issue": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and several other online systems offline since last week, citing \"emergency maintenance",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "published": "Tue, 08 Dec 2026 14:03:53 -0500",
-    "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-    "analysis": {
-      "issue": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
@@ -381,9 +388,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-139934",
-        "CVE-2026-42897"
+        "CVE-2026-42897",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -561,6 +568,63 @@
   },
   {
     "source": "Security Week",
+    "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+    "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+    "published": "Wed, 09 Dec 2026 11:41:47 +0000",
+    "summary": "<p>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/\">Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "threat_categories": [
+        "Vulnerability",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+    "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+    "published": "Wed, 09 Dec 2026 11:30:21 +0000",
+    "summary": "<p>The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.</p>\n<p>The post <a href=\"https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/\">Chrome, Firefox Updates Patch 387 Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The browser updates resolve nearly 170 critical and high-severity flaws",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+    "published": "Wed, 09 Dec 2026 10:54:02 +0000",
+    "summary": "<p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p>\n<p>The post <a href=\"https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/\">Cyberattacks Hit Several Munich Re Group Companies</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
     "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
     "published": "Wed, 09 Dec 2026 09:11:10 +0000",
@@ -590,9 +654,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-139934",
         "CVE-2026-135312",
         "CVE-2026-20961",
-        "CVE-2026-139934",
         "CVE-2026-145693"
       ],
       "threat_categories": [
@@ -649,17 +713,17 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-41901",
-        "CVE-2026-120164",
         "CVE-2026-91403",
-        "CVE-2026-40477",
-        "CVE-2026-120161",
-        "CVE-2026-40478",
         "CVE-2026-109795",
-        "CVE-2026-44756",
-        "CVE-2026-120172",
         "CVE-2026-120171",
-        "CVE-2026-120166"
+        "CVE-2026-120166",
+        "CVE-2026-120161",
+        "CVE-2026-41901",
+        "CVE-2026-40477",
+        "CVE-2026-120172",
+        "CVE-2026-120164",
+        "CVE-2026-40478",
+        "CVE-2026-44756"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -707,61 +771,6 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-    "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-    "published": "Tue, 08 Dec 2026 11:53:13 +0000",
-    "summary": "<p>CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.</p>\n<p>The post <a href=\"https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/\">Cybersecurity M&#038;A Roundup: 31 Deals Announced in November 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-    "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-    "published": "Tue, 08 Dec 2026 10:50:20 +0000",
-    "summary": "<p>LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.</p>\n<p>The post <a href=\"https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/\">South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-    "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-    "published": "Tue, 08 Dec 2026 10:40:24 +0000",
-    "summary": "<p>A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.</p>\n<p>The post <a href=\"https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/\">Researcher Earns $75,000 for Google.com Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Talos Blog",
     "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
     "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
@@ -774,19 +783,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-125611",
-        "CVE-2026-145693",
-        "CVE-2026-118284",
-        "CVE-2026-130134",
-        "CVE-2026-122272",
-        "CVE-2026-122209",
-        "CVE-2026-144367",
-        "CVE-2026-122200",
-        "CVE-2026-122203",
         "CVE-2026-139934",
-        "CVE-2026-128272",
+        "CVE-2026-122200",
+        "CVE-2026-125611",
+        "CVE-2026-122209",
         "CVE-2026-144368",
-        "CVE-2026-116709"
+        "CVE-2026-122203",
+        "CVE-2026-122272",
+        "CVE-2026-130134",
+        "CVE-2026-145693",
+        "CVE-2026-144367",
+        "CVE-2026-128272",
+        "CVE-2026-116709",
+        "CVE-2026-118284"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1308,8 +1317,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1331,6 +1340,28 @@
       "severity": "Critical",
       "cves": [
         "CVE-2022-2856"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "Update Windows now to fix a flaw that lets attackers bypass sign-in",
+    "link": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in",
+    "published": "Wed, 09 Dec 2026 11:24:56 GMT",
+    "summary": "Microsoft ends a record year for security flaws with a fix for a Windows lock screen bypass.",
+    "analysis": {
+      "issue": "Microsoft’s December Patch Tuesday lists 1,329 vulnerabilities in its own products",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2026-139934",
+        "CVE-2026-135312",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1505,24 +1536,6 @@
       "cves": [],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Tech giants and the NSA urge faster encryption upgrades",
-    "link": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
-    "published": "Thu, 03 Dec 2026 13:26:08 GMT",
-    "summary": "Tech giants, AI companies, and the NSA are urging a faster move to post-quantum encryption. What does that mean for you?",
-    "analysis": {
-      "issue": "Apple, Google, Microsoft, and OpenAI are among the companies that want the internet to upgrade its encryption now",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
