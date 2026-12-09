@@ -1,6 +1,98 @@
 [
   {
     "source": "The Hacker News",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "published": "Wed, 09 Dec 2026 12:34:21 +0530",
+    "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as",
+    "analysis": {
+      "issue": "Microsoft patches IIS2Bleed (CVE-2026-145705), a Windows memory leak that can expose ASP",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "published": "Wed, 09 Dec 2026 12:12:54 +0530",
+    "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+    "analysis": {
+      "issue": "Microsoft patches a critical ASP",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "published": "Wed, 09 Dec 2026 11:52:36 +0530",
+    "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+    "analysis": {
+      "issue": "Microsoft patches a record 1,329 security flaws, including two actively exploited vulnerabilities in Azure API Management and Exchange Server",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "published": "Wed, 09 Dec 2026 11:52:09 +0530",
+    "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+    "analysis": {
+      "issue": "Ivanti, SAP, and WatchGuard patch critical flaws, including three rated CVSS 10",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "published": "Wed, 09 Dec 2026 10:22:38 +0530",
+    "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+    "analysis": {
+      "issue": "Anthropic restricts Claude from developing new ways to break widely used cryptography after AI models uncovered cryptographic weaknesses",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
     "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
     "published": "Tue, 08 Dec 2026 22:11:03 +0530",
@@ -90,17 +182,17 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "published": "Tue, 08 Dec 2026 16:19:13 +0530",
-    "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+    "source": "Bleeping Computer",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "published": "Wed, 09 Dec 2026 04:44:22 -0500",
+    "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
     "analysis": {
-      "issue": "Google previews Android 18 with NFC relay attack protections, stricter WebView access controls, and a memory-safe Rust PNG codec",
+      "issue": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "High",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -108,74 +200,43 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "published": "Tue, 08 Dec 2026 14:18:17 +0530",
-    "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.\n\nSo far, \"we have not identified evidence that",
+    "source": "Bleeping Computer",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "published": "Wed, 09 Dec 2026 04:00:37 -0500",
+    "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
     "analysis": {
-      "issue": "HashiCorp restricts releases and urges users to pause automated upgrades after a CI attack exposed release and signing credentials",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-    "published": "Tue, 08 Dec 2026 13:14:42 +0530",
-    "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
-    "analysis": {
-      "issue": "WhatsApp is rolling out an optional Scam Alert feature that uses on-device machine learning to flag suspected scam messages from unknown senders",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-    "published": "Tue, 08 Dec 2026 11:40:57 +0530",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
-    "analysis": {
-      "issue": "Microsoft confirms active exploitation of a critical Exchange Server flaw that enables attackers to read or send emails via crafted messages",
+      "issue": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Critical",
-      "cves": [],
+      "cves": [
+        "CVE-2026-142748"
+      ],
       "threat_categories": [
         "Vulnerability"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "published": "Mon, 07 Dec 2026 23:20:04 +0530",
-    "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"\n\nAccording to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+    "source": "Bleeping Computer",
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+    "published": "Wed, 09 Dec 2026 03:25:38 -0500",
+    "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
     "analysis": {
-      "issue": "An AI-assisted attacker compromised Apereo CAS across three organizations, stealing about 9,000 TOTP seeds and cryptographic keys",
+      "issue": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "High",
+      "cves": [
+        "CVE-2026-120171",
+        "CVE-2026-120164"
+      ],
       "threat_categories": [
-        "General Security"
+        "Vulnerability"
       ]
     }
   },
@@ -308,57 +369,24 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "New macOS malware hides remote access behind virtual display",
-    "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "published": "Tue, 08 Dec 2026 13:55:03 -0500",
-    "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+    "source": "Krebs On Security",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "published": "Wed, 09 Dec 2026 00:42:14 +0000",
+    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
     "analysis": {
-      "issue": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers",
+      "issue": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-145693",
+        "CVE-2026-139934",
+        "CVE-2026-42897"
+      ],
       "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-    "published": "Tue, 08 Dec 2026 13:41:02 -0500",
-    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-    "analysis": {
-      "issue": "Microsoft has released the Patch Tuesday Windows 11 KB535566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-    "published": "Tue, 08 Dec 2026 11:41:24 -0500",
-    "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-    "analysis": {
-      "issue": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Supply Chain"
+        "Vulnerability"
       ]
     }
   },
@@ -532,20 +560,20 @@
     }
   },
   {
-    "source": "Krebs On Security",
-    "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-    "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-    "published": "Wed, 14 Oct 2026 14:22:49 +0000",
-    "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
+    "source": "Security Week",
+    "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+    "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+    "published": "Wed, 09 Dec 2026 09:11:10 +0000",
+    "summary": "<p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p>\n<p>The post <a href=\"https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/\">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
     "analysis": {
-      "issue": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that ar",
+      "issue": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "High",
+      "severity": "Critical",
       "cves": [],
       "threat_categories": [
-        "Ransomware"
+        "Vulnerability"
       ]
     }
   },
@@ -563,9 +591,9 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-135312",
-        "CVE-2026-145693",
         "CVE-2026-20961",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -621,17 +649,17 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-120161",
-        "CVE-2026-40477",
-        "CVE-2026-120166",
+        "CVE-2026-41901",
         "CVE-2026-120164",
-        "CVE-2026-44756",
+        "CVE-2026-91403",
+        "CVE-2026-40477",
+        "CVE-2026-120161",
         "CVE-2026-40478",
         "CVE-2026-109795",
-        "CVE-2026-41901",
+        "CVE-2026-44756",
         "CVE-2026-120172",
         "CVE-2026-120171",
-        "CVE-2026-91403"
+        "CVE-2026-120166"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -734,26 +762,6 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-    "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-    "published": "Tue, 08 Dec 2026 10:30:19 +0000",
-    "summary": "<p>Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.</p>\n<p>The post <a href=\"https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/\">Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Data Breach",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
     "source": "Talos Blog",
     "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
     "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
@@ -766,19 +774,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-144368",
-        "CVE-2026-145693",
-        "CVE-2026-122203",
-        "CVE-2026-144367",
         "CVE-2026-125611",
-        "CVE-2026-116709",
+        "CVE-2026-145693",
         "CVE-2026-118284",
-        "CVE-2026-139934",
+        "CVE-2026-130134",
         "CVE-2026-122272",
         "CVE-2026-122209",
-        "CVE-2026-128272",
+        "CVE-2026-144367",
         "CVE-2026-122200",
-        "CVE-2026-130134"
+        "CVE-2026-122203",
+        "CVE-2026-139934",
+        "CVE-2026-128272",
+        "CVE-2026-144368",
+        "CVE-2026-116709"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1556,6 +1564,24 @@
   },
   {
     "source": "Crowdstrike Blog",
+    "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+    "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+    "published": "Dec 08, 2026 00:00:00-0600",
+    "summary": "",
+    "analysis": {
+      "issue": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Crowdstrike Blog",
     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
     "published": "Dec 07, 2026 00:00:00-0600",
@@ -1670,24 +1696,6 @@
     "summary": "",
     "analysis": {
       "issue": "CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Crowdstrike Blog",
-    "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
-    "published": "Dec 01, 2026 00:00:00-0600",
-    "summary": "",
-    "analysis": {
-      "issue": "New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes",
       "solution": null,
       "cause": null,
       "timeline": null,
