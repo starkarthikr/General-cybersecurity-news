@@ -328,10 +328,10 @@
       "timeline": null,
       "severity": "High",
       "cves": [
-        "CVE-2026-126125",
-        "CVE-2026-126127",
         "CVE-2026-126126",
-        "CVE-2026-126124"
+        "CVE-2026-126124",
+        "CVE-2026-126127",
+        "CVE-2026-126125"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -599,8 +599,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-12745",
-        "CVE-2026-12744",
-        "CVE-2026-126124"
+        "CVE-2026-126124",
+        "CVE-2026-12744"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -773,8 +773,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -796,19 +796,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-116709",
-        "CVE-2026-130134",
-        "CVE-2026-122272",
-        "CVE-2026-122209",
+        "CVE-2026-144367",
+        "CVE-2026-118284",
         "CVE-2026-122203",
         "CVE-2026-145693",
-        "CVE-2026-139934",
-        "CVE-2026-122200",
-        "CVE-2026-144367",
-        "CVE-2026-144368",
-        "CVE-2026-128272",
         "CVE-2026-125611",
-        "CVE-2026-118284"
+        "CVE-2026-116709",
+        "CVE-2026-130134",
+        "CVE-2026-122200",
+        "CVE-2026-122209",
+        "CVE-2026-139934",
+        "CVE-2026-144368",
+        "CVE-2026-122272",
+        "CVE-2026-128272"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1311,8 +1311,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1390,8 +1390,8 @@
       "severity": "Low",
       "cves": [
         "CVE-2026-145693",
-        "CVE-2026-139934",
-        "CVE-2026-135312"
+        "CVE-2026-135312",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
