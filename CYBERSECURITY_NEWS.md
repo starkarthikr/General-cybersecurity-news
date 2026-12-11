@@ -1,10 +1,20 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-11 01:49:54 UTC
+**Last Updated:** 2026-12-11 05:37:45 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
+### 1. [Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 11 Dec 2026 10:33:54 +0530  
+**Severity:** Low  
+**CVEs:** CVE-2026-105519  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 00:14:25 +0530  
@@ -13,7 +23,7 @@
 
 ---
 
-### 2. [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
+### 3. [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 23:48:28 +0530  
@@ -23,7 +33,7 @@
 
 ---
 
-### 3. [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
+### 4. [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 23:37:02 +0530  
@@ -32,7 +42,7 @@
 
 ---
 
-### 4. [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
+### 5. [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 23:13:18 +0530  
@@ -41,7 +51,7 @@
 
 ---
 
-### 5. [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
+### 6. [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 21:53:21 +0530  
@@ -50,7 +60,7 @@
 
 ---
 
-### 6. [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
+### 7. [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 19:30:57 +0530  
@@ -59,7 +69,7 @@
 
 ---
 
-### 7. [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
+### 8. [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 16:49:29 +0530  
@@ -68,7 +78,7 @@
 
 ---
 
-### 8. [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
+### 9. [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 16:15:54 +0530  
@@ -77,21 +87,12 @@
 
 ---
 
-### 9. [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
+### 10. [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 10 Dec 2026 12:57:01 +0530  
 **Severity:** Critical  
 **Categories:** General Security  
-
----
-
-### 10. [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 10 Dec 2026 12:11:22 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
 
 ---
 
@@ -193,7 +194,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -285,7 +286,7 @@
 **Source:** Security Week  
 **Published:** Thu, 10 Dec 2026 15:31:31 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Ransomware, Vulnerability, APT, Supply Chain  
 
 ---
@@ -295,7 +296,7 @@
 **Source:** Security Week  
 **Published:** Thu, 10 Dec 2026 14:28:05 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144435, CVE-2026-131530, CVE-2026-142748, CVE-2026-23871, CVE-2026-52910, CVE-2026-145717  
+**CVEs:** CVE-2026-23871, CVE-2026-52910, CVE-2026-142748, CVE-2026-131530, CVE-2026-144435, CVE-2026-145717  
 **Categories:** Vulnerability  
 
 ---
@@ -370,7 +371,7 @@
 **Source:** Security Week  
 **Published:** Thu, 10 Dec 2026 07:40:54 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-131530, CVE-2026-76519, CVE-2026-76461  
+**CVEs:** CVE-2026-76461, CVE-2026-131530, CVE-2026-76519  
 **Categories:** Vulnerability  
 
 ---
@@ -400,7 +401,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -410,7 +411,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-118284, CVE-2026-122203, CVE-2026-122209, CVE-2026-122272, CVE-2026-130134, CVE-2026-125611, CVE-2026-144367, CVE-2026-139934, CVE-2026-145693, CVE-2026-116709, CVE-2026-128272, CVE-2026-122200, CVE-2026-144368  
+**CVEs:** CVE-2026-128272, CVE-2026-139934, CVE-2026-125611, CVE-2026-122200, CVE-2026-122203, CVE-2026-122272, CVE-2026-144368, CVE-2026-144367, CVE-2026-130134, CVE-2026-122209, CVE-2026-118284, CVE-2026-116709, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -639,7 +640,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---

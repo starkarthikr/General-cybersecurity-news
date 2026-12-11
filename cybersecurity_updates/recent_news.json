@@ -1,6 +1,26 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
+    "analysis": {
+      "issue": "Microsoft issues an emergency patch for actively exploited IIS flaw CVE-2026-105519, which could allow remote code execution in certain configurations",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
     "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
     "published": "Fri, 11 Dec 2026 00:14:25 +0530",
@@ -164,24 +184,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-    "published": "Thu, 10 Dec 2026 12:11:22 +0530",
-    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-    "analysis": {
-      "issue": "Attackers target Ivanti ITSM with a deserialization payload designed for remote code execution, but the specific vulnerability remains unconfirmed",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -387,8 +389,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-139934",
+        "CVE-2026-42897",
         "CVE-2026-145693"
       ],
       "threat_categories": [
@@ -578,8 +580,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
+        "CVE-2026-145705",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Ransomware",
@@ -602,11 +604,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-144435",
-        "CVE-2026-131530",
-        "CVE-2026-142748",
         "CVE-2026-23871",
         "CVE-2026-52910",
+        "CVE-2026-142748",
+        "CVE-2026-131530",
+        "CVE-2026-144435",
         "CVE-2026-145717"
       ],
       "threat_categories": [
@@ -766,9 +768,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-76461",
         "CVE-2026-131530",
-        "CVE-2026-76519",
-        "CVE-2026-76461"
+        "CVE-2026-76519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -830,8 +832,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
+        "CVE-2026-145705",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Data Breach",
@@ -853,19 +855,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-118284",
-        "CVE-2026-122203",
-        "CVE-2026-122209",
-        "CVE-2026-122272",
-        "CVE-2026-130134",
-        "CVE-2026-125611",
-        "CVE-2026-144367",
-        "CVE-2026-139934",
-        "CVE-2026-145693",
-        "CVE-2026-116709",
         "CVE-2026-128272",
+        "CVE-2026-139934",
+        "CVE-2026-125611",
         "CVE-2026-122200",
-        "CVE-2026-144368"
+        "CVE-2026-122203",
+        "CVE-2026-122272",
+        "CVE-2026-144368",
+        "CVE-2026-144367",
+        "CVE-2026-130134",
+        "CVE-2026-122209",
+        "CVE-2026-118284",
+        "CVE-2026-116709",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1330,8 +1332,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
