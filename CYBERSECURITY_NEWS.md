@@ -1,192 +1,190 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-10 06:21:12 UTC
+**Last Updated:** 2026-12-11 01:49:54 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
+### 1. [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
 
 **Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 22:58:54 +0530  
+**Published:** Fri, 11 Dec 2026 00:14:25 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 10 Dec 2026 23:48:28 +0530  
+**Severity:** Low  
+**CVEs:** CVE-2026-0342  
+**Categories:** Vulnerability  
+
+---
+
+### 3. [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 10 Dec 2026 23:37:02 +0530  
+**Severity:** Critical  
+**Categories:** Ransomware, Malware, Phishing, Supply Chain  
+
+---
+
+### 4. [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 10 Dec 2026 23:13:18 +0530  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 2. [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
+### 5. [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
 
 **Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 20:24:01 +0530  
+**Published:** Thu, 10 Dec 2026 21:53:21 +0530  
 **Severity:** Low  
-**CVEs:** CVE-2026-136270  
 **Categories:** Vulnerability  
 
 ---
 
-### 3. [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
+### 6. [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
 
 **Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 19:57:04 +0530  
-**Severity:** Low  
+**Published:** Thu, 10 Dec 2026 19:30:57 +0530  
+**Severity:** Critical  
 **Categories:** Vulnerability, Malware  
 
 ---
 
-### 4. [Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
+### 7. [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
 
 **Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 18:10:00 +0530  
+**Published:** Thu, 10 Dec 2026 16:49:29 +0530  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 5. [The Top 5 Predictions for AI Penetration Testing in 2027](https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html)
+### 8. [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
 
 **Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 17:00:00 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 6. [Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 16:56:24 +0530  
-**Severity:** Critical  
-**CVEs:** CVE-2026-142748  
-**Categories:** Vulnerability  
-
----
-
-### 7. [Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 16:37:42 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 8. [IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 12:34:21 +0530  
-**Severity:** Low  
-**CVEs:** CVE-2026-145705  
-**Categories:** Vulnerability  
-
----
-
-### 9. [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 12:12:54 +0530  
-**Severity:** Critical  
-**Categories:** Vulnerability  
-
----
-
-### 10. [Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them](https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 09 Dec 2026 11:52:36 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 11. [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 18:05:10 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 12. [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 15:57:15 -0500  
-**Severity:** High  
-**Categories:** General Security  
-
----
-
-### 13. [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 15:11:08 -0500  
+**Published:** Thu, 10 Dec 2026 16:15:54 +0530  
 **Severity:** Low  
 **Categories:** APT  
 
 ---
 
-### 14. [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
+### 9. [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
 
-**Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 10:52:58 -0500  
-**Severity:** Low  
-**CVEs:** CVE-2026-145705  
-**Categories:** Vulnerability  
-
----
-
-### 15. [What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 10:01:11 -0500  
-**Severity:** Low  
-**Categories:** Vulnerability, Phishing  
-
----
-
-### 16. [Microsoft resolves SQL Server issues caused by Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 06:56:28 -0500  
-**Severity:** Low  
+**Source:** The Hacker News  
+**Published:** Thu, 10 Dec 2026 12:57:01 +0530  
+**Severity:** Critical  
 **Categories:** General Security  
 
 ---
 
-### 17. [Emperador ransomware uses new SystemKiller tool to disable security](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
+### 10. [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 10 Dec 2026 12:11:22 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 11. [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
 
 **Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 06:00:00 -0500  
-**Severity:** High  
+**Published:** Thu, 10 Dec 2026 18:15:51 -0500  
+**Severity:** Low  
 **Categories:** Ransomware  
 
 ---
 
-### 18. [Ivanti warns of max-severity ITSM remote code execution flaw](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/)
+### 12. [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/)
 
 **Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 05:50:25 -0500  
+**Published:** Thu, 10 Dec 2026 17:37:40 -0500  
 **Severity:** High  
-**CVEs:** CVE-2026-126126, CVE-2026-126124, CVE-2026-126127, CVE-2026-126125  
+**CVEs:** CVE-2026-0342  
+**Categories:** Vulnerability, DDoS  
+
+---
+
+### 13. [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 10 Dec 2026 16:38:10 -0500  
+**Severity:** Low  
+**Categories:** Vulnerability, Malware  
+
+---
+
+### 14. [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 10 Dec 2026 15:18:19 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
 
-### 19. [Microsoft fixes boot issues caused by recent Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/)
+### 15. [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
 
 **Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 04:44:22 -0500  
+**Published:** Thu, 10 Dec 2026 14:39:59 -0500  
 **Severity:** High  
 **Categories:** General Security  
 
 ---
 
-### 20. [NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
+### 16. [Threat hunting with Wazuh: Finding threats that evade detection](https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/)
 
 **Source:** Bleeping Computer  
-**Published:** Wed, 09 Dec 2026 04:00:37 -0500  
+**Published:** Thu, 10 Dec 2026 12:28:06 -0500  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748  
+**Categories:** General Security  
+
+---
+
+### 17. [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 10 Dec 2026 12:14:11 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-147577  
 **Categories:** Vulnerability  
+
+---
+
+### 18. [Nestlé confirms cyberattack impacting customer, partner data](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 10 Dec 2026 09:04:41 -0500  
+**Severity:** Low  
+**Categories:** Ransomware  
+
+---
+
+### 19. [ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 10 Dec 2026 07:15:11 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 20. [Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 10 Dec 2026 05:52:26 -0500  
+**Severity:** Low  
+**Categories:** General Security  
 
 ---
 
@@ -195,7 +193,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
+**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -282,100 +280,122 @@
 
 ---
 
-### 31. [The Hidden Cost of Bias in Cybersecurity](https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/)
+### 31. [Exploitation of NemesIIS .NET Framework Flaw Surges](https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 23:00:00 +0000  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 32. [Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/)
-
-**Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 14:23:45 +0000  
+**Published:** Thu, 10 Dec 2026 15:31:31 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-12745, CVE-2026-126124, CVE-2026-12744  
-**Categories:** Vulnerability, APT  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**Categories:** Ransomware, Vulnerability, APT, Supply Chain  
 
 ---
 
-### 33. [Australia Post Data Breach Impacts 5.3 Million People](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
+### 32. [Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 13:59:31 +0000  
-**Severity:** Low  
-**Categories:** Data Breach  
-
----
-
-### 34. [ICS Patch Tuesday: Siemens, Schneider Close Out the Year](https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/)
-
-**Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 13:39:14 +0000  
+**Published:** Thu, 10 Dec 2026 14:28:05 +0000  
 **Severity:** Critical  
+**CVEs:** CVE-2026-144435, CVE-2026-131530, CVE-2026-142748, CVE-2026-23871, CVE-2026-52910, CVE-2026-145717  
 **Categories:** Vulnerability  
 
 ---
 
-### 35. [Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident](https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/)
+### 33. [Nestle Confirms Hackers Accessed Employee and Consumer Data](https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 12:41:11 +0000  
+**Published:** Thu, 10 Dec 2026 13:25:16 +0000  
 **Severity:** Low  
 **Categories:** Ransomware  
 
 ---
 
-### 36. [Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure](https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/)
+### 34. [AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 11:41:47 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-142748  
-**Categories:** Vulnerability, Supply Chain  
+**Published:** Thu, 10 Dec 2026 12:29:25 +0000  
+**Severity:** High  
+**Categories:** Data Breach  
 
 ---
 
-### 37. [Chrome, Firefox Updates Patch 387 Vulnerabilities](https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/)
+### 35. [10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 11:30:21 +0000  
+**Published:** Thu, 10 Dec 2026 12:14:25 +0000  
+**Severity:** Low  
+**Categories:** Data Breach, Vulnerability, Malware  
+
+---
+
+### 36. [Fortinet Warns of Exploited FortiManager Vulnerability](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)
+
+**Source:** Security Week  
+**Published:** Thu, 10 Dec 2026 11:32:54 +0000  
 **Severity:** Critical  
+**CVEs:** CVE-2026-149138, CVE-2026-142383, CVE-2026-49975, CVE-2026-147577, CVE-2026-149137  
 **Categories:** Vulnerability  
 
 ---
 
-### 38. [Cyberattacks Hit Several Munich Re Group Companies](https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/)
+### 37. [2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control](https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 10:54:02 +0000  
+**Published:** Thu, 10 Dec 2026 11:00:00 +0000  
+**Severity:** Low  
+**Categories:** Vulnerability, APT, Supply Chain  
+
+---
+
+### 38. [F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)
+
+**Source:** Security Week  
+**Published:** Thu, 10 Dec 2026 10:47:11 +0000  
+**Severity:** High  
+**CVEs:** CVE-2026-144435, CVE-2026-145717  
+**Categories:** Vulnerability  
+
+---
+
+### 39. [Xage Security Raises $65 Million to Expand Zero Trust Platform](https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/)
+
+**Source:** Security Week  
+**Published:** Thu, 10 Dec 2026 10:00:00 +0000  
 **Severity:** Critical  
 **Categories:** General Security  
 
 ---
 
-### 39. [Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities](https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/)
+### 40. [Cisco Warns of Another Exploited Secure Email Gateway Vulnerability](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/)
 
 **Source:** Security Week  
-**Published:** Wed, 09 Dec 2026 09:11:10 +0000  
+**Published:** Thu, 10 Dec 2026 07:40:54 +0000  
 **Severity:** Critical  
+**CVEs:** CVE-2026-131530, CVE-2026-76519, CVE-2026-76461  
 **Categories:** Vulnerability  
 
 ---
 
-### 40. [Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/)
+### 41. [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/)
 
-**Source:** Security Week  
-**Published:** Tue, 08 Dec 2026 18:58:50 +0000  
+**Source:** Talos Blog  
+**Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-135312, CVE-2026-20961, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
 
-### 41. [CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)](https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/)
+### 42. [Planning for the holidays, and your next cybersecurity event](https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/)
+
+**Source:** Talos Blog  
+**Published:** Thu, 10 Dec 2026 19:00:00 GMT  
+**Severity:** Critical  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**Categories:** Vulnerability  
+
+---
+
+### 43. [CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)](https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
@@ -385,17 +405,17 @@
 
 ---
 
-### 42. [Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/)
+### 44. [Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/)
 
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144367, CVE-2026-118284, CVE-2026-122203, CVE-2026-145693, CVE-2026-125611, CVE-2026-116709, CVE-2026-130134, CVE-2026-122200, CVE-2026-122209, CVE-2026-139934, CVE-2026-144368, CVE-2026-122272, CVE-2026-128272  
+**CVEs:** CVE-2026-118284, CVE-2026-122203, CVE-2026-122209, CVE-2026-122272, CVE-2026-130134, CVE-2026-125611, CVE-2026-144367, CVE-2026-139934, CVE-2026-145693, CVE-2026-116709, CVE-2026-128272, CVE-2026-122200, CVE-2026-144368  
 **Categories:** Vulnerability  
 
 ---
 
-### 43. [The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
+### 45. [The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 03 Dec 2026 19:00:00 GMT  
@@ -404,7 +424,7 @@
 
 ---
 
-### 44. [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
+### 46. [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
 
 **Source:** Talos Blog  
 **Published:** Thu, 03 Dec 2026 11:00:00 GMT  
@@ -413,7 +433,7 @@
 
 ---
 
-### 45. [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
+### 47. [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
 
 **Source:** Talos Blog  
 **Published:** Tue, 01 Dec 2026 11:00:00 GMT  
@@ -422,7 +442,7 @@
 
 ---
 
-### 46. [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
+### 48. [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 19:00:00 GMT  
@@ -431,7 +451,7 @@
 
 ---
 
-### 47. [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
+### 49. [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 11:00:00 GMT  
@@ -440,30 +460,12 @@
 
 ---
 
-### 48. [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
+### 50. [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
 
 **Source:** Talos Blog  
 **Published:** Wed, 25 Nov 2026 11:00:00 GMT  
 **Severity:** Low  
 **Categories:** Vulnerability  
-
----
-
-### 49. [The internet needs a nap (and you do, too)](https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/)
-
-**Source:** Talos Blog  
-**Published:** Thu, 19 Nov 2026 19:00:00 GMT  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 50. [The challenge of defending against bulletproof dead drops on public blockchains](https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/)
-
-**Source:** Talos Blog  
-**Published:** Wed, 18 Nov 2026 11:00:00 GMT  
-**Severity:** High  
-**Categories:** Vulnerability, Malware, Supply Chain  
 
 ---
 
@@ -652,7 +654,61 @@
 
 ---
 
-### 71. [Chrome update fixes six critical vulnerabilities](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities)
+### 71. [Cyberattacks hit unemployment systems in at least 17 US states](https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 10 Dec 2026 19:17:17 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 72. [Malicious Chrome extension secretly redirects your bank transfer](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 10 Dec 2026 18:34:17 GMT  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 73. [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 10 Dec 2026 17:04:55 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 74. [Lattice loader uses Deno to deliver RATs to Windows PCs](https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 10 Dec 2026 15:27:55 GMT  
+**Severity:** Low  
+**Categories:** Malware, APT  
+
+---
+
+### 75. [Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 10 Dec 2026 14:00:00 GMT  
+**Severity:** High  
+**Categories:** Malware, Phishing  
+
+---
+
+### 76. [New Mac malware hides your browser from you while hackers use it](https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 10 Dec 2026 13:00:54 GMT  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 77. [Update Chrome to fix six critical vulnerabilities](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 09 Dec 2026 16:33:04 GMT  
@@ -661,7 +717,7 @@
 
 ---
 
-### 72. [Check this setting to stop your Hisense TV from sharing viewing data](https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data)
+### 78. [Check this setting to stop your Hisense TV from sharing viewing data](https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 09 Dec 2026 12:47:57 GMT  
@@ -670,17 +726,17 @@
 
 ---
 
-### 73. [Update Windows now to fix a flaw that lets attackers bypass sign-in](https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in)
+### 79. [Windows flaw could let attackers bypass sign-in. Update now](https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 09 Dec 2026 11:24:56 GMT  
 **Severity:** Low  
-**CVEs:** CVE-2026-145693, CVE-2026-135312, CVE-2026-139934  
+**CVEs:** CVE-2026-135312, CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
 
-### 74. [Update TeamViewer now to fix a 10-out-of-10 security flaw](https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw)
+### 80. [Update TeamViewer now to fix a 10-out-of-10 security flaw](https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 08 Dec 2026 15:37:20 GMT  
@@ -690,61 +746,25 @@
 
 ---
 
-### 75. [UK’s under-16 social media ban: Which sites will it cover and will kids be safer?](https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer)
+### 81. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
-**Source:** Malwarebytes  
-**Published:** Tue, 08 Dec 2026 12:31:16 GMT  
+**Source:** Crowdstrike Blog  
+**Published:** Dec 10, 2026 00:00:00-0600  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 82. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 10, 2026 00:00:00-0600  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 76. [DoorDash customer and driver details stolen in AI-assisted attack](https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack)
-
-**Source:** Malwarebytes  
-**Published:** Tue, 08 Dec 2026 11:30:11 GMT  
-**Severity:** Low  
-**Categories:** Vulnerability, Malware  
-
----
-
-### 77. [Your bank may have sent your SSN to Reddit and X](https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x)
-
-**Source:** Malwarebytes  
-**Published:** Mon, 07 Dec 2026 14:22:58 GMT  
-**Severity:** Low  
-**Categories:** Supply Chain  
-
----
-
-### 78. [Hackers claim they leaked Liberty Mutual customers’ home photos](https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos)
-
-**Source:** Malwarebytes  
-**Published:** Mon, 07 Dec 2026 12:36:16 GMT  
-**Severity:** Low  
-**Categories:** Data Breach, Supply Chain  
-
----
-
-### 79. [A week in security (November 30 – December 6)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6)
-
-**Source:** Malwarebytes  
-**Published:** Mon, 07 Dec 2026 08:01:00 GMT  
-**Severity:** Low  
-**Categories:** Malware, Phishing  
-
----
-
-### 80. [Extortion gang emails LifeStance patients a link to leaked data](https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data)
-
-**Source:** Malwarebytes  
-**Published:** Fri, 04 Dec 2026 15:52:15 GMT  
-**Severity:** Low  
-**Categories:** Data Breach, Phishing, Supply Chain  
-
----
-
-### 81. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+### 83. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -753,7 +773,7 @@
 
 ---
 
-### 82. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+### 84. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -762,7 +782,7 @@
 
 ---
 
-### 83. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+### 85. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -772,7 +792,7 @@
 
 ---
 
-### 84. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+### 86. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  
@@ -781,7 +801,7 @@
 
 ---
 
-### 85. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+### 87. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  
@@ -790,7 +810,7 @@
 
 ---
 
-### 86. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+### 88. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  
@@ -799,7 +819,7 @@
 
 ---
 
-### 87. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
+### 89. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 07, 2026 00:00:00-0600  
@@ -808,7 +828,7 @@
 
 ---
 
-### 88. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
+### 90. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 07, 2026 00:00:00-0600  
@@ -817,91 +837,73 @@
 
 ---
 
-### 89. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
+### 91. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
-**Source:** Crowdstrike Blog  
-**Published:** Dec 04, 2026 00:00:00-0600  
-**Severity:** Critical  
-**Categories:** Vulnerability  
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
 
 ---
 
-### 90. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
+### 92. [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
 
-**Source:** Crowdstrike Blog  
-**Published:** Dec 03, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
 
 ---
 
-### 91. [CISA Adds Six Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
+### 93. [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 94. [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 95. [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 96. [Sungrow Logger1000A](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 97. [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 98. [Mindray TE5, TE7, TE7 Max Ultrasound Machines](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 99. [Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+
+---
+
+### 100. [CISA Adds Six Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 09 Dec 26 12:00:00 +0000  
-
----
-
-### 92. [Siemens Industrial Edge Management Pro/Virtual](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 93. [Siemens Mendix OIDC Provider](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 94. [CEFALY Connected](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 95. [Siemens Mendix Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 96. [Siemens Industrial Edge](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 97. [Schneider Electric Oracle Java SE and OpenJDK](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 98. [Siemens Desigo CC, Siveillance Control](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 99. [Hitachi Energy RTU500 series CMU](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
-
----
-
-### 100. [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 08 Dec 26 12:00:00 +0000  
 
 ---
 
