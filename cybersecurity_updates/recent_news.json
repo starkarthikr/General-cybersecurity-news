@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "analysis": {
+      "issue": "StormBamboo sent flood-themed phishing emails to more than 200 targets, mostly Tibetan and Nepalese organizations, to deliver Sliver",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Phishing"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "published": "Sat, 12 Dec 2026 17:18:35 +0530",
@@ -160,24 +178,6 @@
       "cves": [],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-    "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-    "published": "Fri, 11 Dec 2026 13:43:21 +0530",
-    "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-    "analysis": {
-      "issue": "GitLab embeds hidden instructions in work items that direct AI coding agents to external content, creating a potential prompt injection channel",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -396,9 +396,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -768,8 +768,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -833,18 +833,18 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-130134",
         "CVE-2026-139934",
-        "CVE-2026-144367",
-        "CVE-2026-122272",
-        "CVE-2026-125611",
-        "CVE-2026-128272",
-        "CVE-2026-122203",
-        "CVE-2026-145693",
-        "CVE-2026-122209",
-        "CVE-2026-144368",
         "CVE-2026-118284",
         "CVE-2026-122200",
+        "CVE-2026-144367",
+        "CVE-2026-144368",
+        "CVE-2026-145693",
+        "CVE-2026-125611",
+        "CVE-2026-122209",
+        "CVE-2026-128272",
+        "CVE-2026-130134",
+        "CVE-2026-122203",
+        "CVE-2026-122272",
         "CVE-2026-116709"
       ],
       "threat_categories": [

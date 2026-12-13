@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-13 04:09:12 UTC
+**Last Updated:** 2026-12-13 13:44:33 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+### 1. [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
+
+**Source:** The Hacker News  
+**Published:** Sun, 13 Dec 2026 11:44:43 +0530  
+**Severity:** Low  
+**Categories:** Phishing  
+
+---
+
+### 2. [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 12 Dec 2026 17:18:35 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+### 3. [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 12 Dec 2026 16:23:27 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
+### 4. [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 12 Dec 2026 15:40:06 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
+### 5. [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 12 Dec 2026 15:14:28 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
+### 6. [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 22:11:37 +0530  
@@ -50,7 +59,7 @@
 
 ---
 
-### 6. [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
+### 7. [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 19:07:18 +0530  
@@ -59,7 +68,7 @@
 
 ---
 
-### 7. [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
+### 8. [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 18:10:00 +0530  
@@ -68,7 +77,7 @@
 
 ---
 
-### 8. [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
+### 9. [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 17:30:03 +0530  
@@ -77,21 +86,12 @@
 
 ---
 
-### 9. [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
+### 10. [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 14:49:37 +0530  
 **Severity:** Critical  
 **Categories:** Vulnerability  
-
----
-
-### 10. [GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 11 Dec 2026 13:43:21 +0530  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -199,7 +199,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -376,7 +376,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -406,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-130134, CVE-2026-139934, CVE-2026-144367, CVE-2026-122272, CVE-2026-125611, CVE-2026-128272, CVE-2026-122203, CVE-2026-145693, CVE-2026-122209, CVE-2026-144368, CVE-2026-118284, CVE-2026-122200, CVE-2026-116709  
+**CVEs:** CVE-2026-139934, CVE-2026-118284, CVE-2026-122200, CVE-2026-144367, CVE-2026-144368, CVE-2026-145693, CVE-2026-125611, CVE-2026-122209, CVE-2026-128272, CVE-2026-130134, CVE-2026-122203, CVE-2026-122272, CVE-2026-116709  
 **Categories:** Vulnerability  
 
 ---
