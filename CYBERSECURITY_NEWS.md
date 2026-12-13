@@ -1,10 +1,46 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-12 05:35:52 UTC
+**Last Updated:** 2026-12-13 00:25:12 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
+### 1. [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 12 Dec 2026 17:18:35 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 12 Dec 2026 16:23:27 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 12 Dec 2026 15:40:06 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 4. [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 12 Dec 2026 15:14:28 +0530  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 5. [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 22:11:37 +0530  
@@ -14,7 +50,7 @@
 
 ---
 
-### 2. [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
+### 6. [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 19:07:18 +0530  
@@ -23,7 +59,7 @@
 
 ---
 
-### 3. [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
+### 7. [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 18:10:00 +0530  
@@ -32,7 +68,7 @@
 
 ---
 
-### 4. [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
+### 8. [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 17:30:03 +0530  
@@ -41,7 +77,7 @@
 
 ---
 
-### 5. [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
+### 9. [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 14:49:37 +0530  
@@ -50,7 +86,7 @@
 
 ---
 
-### 6. [GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
+### 10. [GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 11 Dec 2026 13:43:21 +0530  
@@ -59,44 +95,34 @@
 
 ---
 
-### 7. [Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
+### 11. [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 
-**Source:** The Hacker News  
-**Published:** Fri, 11 Dec 2026 12:49:57 +0530  
+**Source:** Bleeping Computer  
+**Published:** Sat, 12 Dec 2026 12:50:56 -0500  
 **Severity:** Low  
-**Categories:** General Security  
+**Categories:** Data Breach  
 
 ---
 
-### 8. [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
+### 12. [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
 
-**Source:** The Hacker News  
-**Published:** Fri, 11 Dec 2026 12:36:30 +0530  
-**Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 9. [Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 11 Dec 2026 12:05:13 +0530  
+**Source:** Bleeping Computer  
+**Published:** Sat, 12 Dec 2026 10:16:54 -0500  
 **Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 11 Dec 2026 10:33:54 +0530  
-**Severity:** Low  
-**CVEs:** CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
 
-### 11. [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
+### 13. [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)
+
+**Source:** Bleeping Computer  
+**Published:** Sat, 12 Dec 2026 09:10:19 -0500  
+**Severity:** High  
+**Categories:** General Security  
+
+---
+
+### 14. [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 15:16:48 -0500  
@@ -105,7 +131,7 @@
 
 ---
 
-### 12. [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
+### 15. [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 14:28:28 -0500  
@@ -114,7 +140,7 @@
 
 ---
 
-### 13. [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
+### 16. [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 13:20:25 -0500  
@@ -123,7 +149,7 @@
 
 ---
 
-### 14. [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
+### 17. [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 12:48:35 -0500  
@@ -132,7 +158,7 @@
 
 ---
 
-### 15. [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
+### 18. [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 12:30:58 -0500  
@@ -141,7 +167,7 @@
 
 ---
 
-### 16. [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
+### 19. [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 12:09:20 -0500  
@@ -150,40 +176,12 @@
 
 ---
 
-### 17. [Telecom is a Production System: Closing the Enterprise Security Blind Spot](https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/)
+### 20. [Telecom is a Production System: Closing the Enterprise Security Blind Spot](https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 10:01:11 -0500  
 **Severity:** Critical  
 **Categories:** Vulnerability  
-
----
-
-### 18. [GitHub says hackers breached 4,300 internal repos in May incident](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 11 Dec 2026 05:58:58 -0500  
-**Severity:** Low  
-**Categories:** APT, Supply Chain  
-
----
-
-### 19. [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 11 Dec 2026 04:34:17 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-144435, CVE-2026-145717  
-**Categories:** Vulnerability  
-
----
-
-### 20. [Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 11 Dec 2026 03:23:15 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -201,7 +199,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
+**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -279,7 +277,17 @@
 
 ---
 
-### 31. [In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban](https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/)
+### 31. [AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million](https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/)
+
+**Source:** Security Week  
+**Published:** Sat, 12 Dec 2026 10:06:50 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-3854  
+**Categories:** Vulnerability  
+
+---
+
+### 32. [In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban](https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 15:25:18 +0000  
@@ -288,7 +296,7 @@
 
 ---
 
-### 32. [Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?](https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/)
+### 33. [Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?](https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 14:15:00 +0000  
@@ -297,7 +305,7 @@
 
 ---
 
-### 33. [IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption](https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/)
+### 34. [IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption](https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 14:00:00 +0000  
@@ -306,7 +314,7 @@
 
 ---
 
-### 34. [GitHub Confirms Customer Data Stolen in May Cyberattack](https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/)
+### 35. [GitHub Confirms Customer Data Stolen in May Cyberattack](https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 13:32:50 +0000  
@@ -315,7 +323,7 @@
 
 ---
 
-### 35. [Authorities Dismantle Chaos Ransomware Infrastructure](https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/)
+### 36. [Authorities Dismantle Chaos Ransomware Infrastructure](https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 12:15:28 +0000  
@@ -324,7 +332,7 @@
 
 ---
 
-### 36. [Avant Data Breach Impacts Close to 11 Million People](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
+### 37. [Avant Data Breach Impacts Close to 11 Million People](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 11:54:55 +0000  
@@ -333,7 +341,7 @@
 
 ---
 
-### 37. [Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/)
+### 38. [Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 10:42:05 +0000  
@@ -343,7 +351,7 @@
 
 ---
 
-### 38. [Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route](https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/)
+### 39. [Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route](https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 09:33:14 +0000  
@@ -353,22 +361,13 @@
 
 ---
 
-### 39. [Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw](https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/)
+### 40. [Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw](https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/)
 
 **Source:** Security Week  
 **Published:** Fri, 11 Dec 2026 08:56:38 +0000  
 **Severity:** Critical  
 **CVEs:** CVE-2026-105519  
 **Categories:** Vulnerability  
-
----
-
-### 40. [Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says](https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/)
-
-**Source:** Security Week  
-**Published:** Fri, 11 Dec 2026 08:15:39 +0000  
-**Severity:** High  
-**Categories:** Ransomware, Data Breach, Vulnerability  
 
 ---
 
@@ -397,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -407,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-118284, CVE-2026-116709, CVE-2026-130134, CVE-2026-122209, CVE-2026-144368, CVE-2026-122203, CVE-2026-128272, CVE-2026-122200, CVE-2026-125611, CVE-2026-144367, CVE-2026-122272, CVE-2026-139934  
+**CVEs:** CVE-2026-122209, CVE-2026-139934, CVE-2026-144368, CVE-2026-122200, CVE-2026-116709, CVE-2026-122272, CVE-2026-128272, CVE-2026-118284, CVE-2026-130134, CVE-2026-144367, CVE-2026-122203, CVE-2026-125611, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -636,7 +635,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---

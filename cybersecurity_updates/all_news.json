@@ -1,6 +1,78 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+    "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+    "analysis": {
+      "issue": "Ledger says a signing flaw can expose keys for Taproot accounts that sent bitcoin with older apps; affected users should update and move funds",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "published": "Sat, 12 Dec 2026 16:23:27 +0530",
+    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+    "analysis": {
+      "issue": "HashiCorp says unauthorized access to HCP Terraform affected a small subset of customers and the hosted service remains offline",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "published": "Sat, 12 Dec 2026 15:40:06 +0530",
+    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+    "analysis": {
+      "issue": "Microsoft observed attackers using ARTEX AI agents to search for machine keys and database credentials on IIS servers compromised via NemesIIS",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+    "analysis": {
+      "issue": "Microsoft says suspected Turla operators use ShadowWraith to run C# code in memory on infected Windows machines",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "published": "Fri, 11 Dec 2026 22:11:37 +0530",
@@ -110,76 +182,56 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-    "published": "Fri, 11 Dec 2026 12:49:57 +0530",
-    "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+    "source": "Bleeping Computer",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "published": "Sat, 12 Dec 2026 12:50:56 -0500",
+    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
     "analysis": {
-      "issue": "Citizen Lab links five hacks of a Thai opposition leader’s iPhone to Paragon spyware with capabilities designed to survive iOS updates",
+      "issue": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "Data Breach"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-    "published": "Fri, 11 Dec 2026 12:36:30 +0530",
-    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+    "source": "Bleeping Computer",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "published": "Sat, 12 Dec 2026 10:16:54 -0500",
+    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
     "analysis": {
-      "issue": "Citrix patches six critical NetScaler flaws involving authentication bypass, potential remote code execution, and privilege escalation",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-    "published": "Fri, 11 Dec 2026 12:05:13 +0530",
-    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.\n\nIt is also",
-    "analysis": {
-      "issue": "WalletLink targets users of 14 banking apps in Italy and Germany, using a malicious browser extension to alter payment details during transfers",
+      "issue": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "published": "Fri, 11 Dec 2026 10:33:54 +0530",
-    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
-    "analysis": {
-      "issue": "Microsoft issues an emergency patch for actively exploited IIS flaw CVE-2026-105519, which could allow remote code execution in certain configurations",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2026-105519"
-      ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "published": "Sat, 12 Dec 2026 09:10:19 -0500",
+    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "analysis": {
+      "issue": "Written by Daniel Shugrue, Product Marketing at Digital",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
       ]
     }
   },
@@ -312,64 +364,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-    "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-    "published": "Fri, 11 Dec 2026 05:58:58 -0500",
-    "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-    "analysis": {
-      "issue": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "APT",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-    "published": "Fri, 11 Dec 2026 04:34:17 -0500",
-    "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-    "analysis": {
-      "issue": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-144435",
-        "CVE-2026-145717"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft confirms Windows Hello issues after December updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-    "published": "Fri, 11 Dec 2026 03:23:15 -0500",
-    "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-    "analysis": {
-      "issue": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -402,9 +396,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-42897",
         "CVE-2026-139934",
-        "CVE-2026-145693",
-        "CVE-2026-42897"
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -558,6 +552,26 @@
       "threat_categories": [
         "Vulnerability",
         "DDoS"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "published": "Sat, 12 Dec 2026 10:06:50 +0000",
+    "summary": "<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p>\n<p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-3854"
+      ],
+      "threat_categories": [
+        "Vulnerability"
       ]
     }
   },
@@ -742,26 +756,6 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-    "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-    "published": "Fri, 11 Dec 2026 08:15:39 +0000",
-    "summary": "<p>The information of White House personnel, federal judges and congressional staff was compromised.</p>\n<p>The post <a href=\"https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/\">Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The information of White House personnel, federal judges and congressional staff was compromised",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Data Breach",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Talos Blog",
     "title": "Microsoft Releases Update to Address CVE-2026-105519",
     "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
@@ -816,8 +810,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -839,19 +833,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-118284",
-        "CVE-2026-116709",
-        "CVE-2026-130134",
         "CVE-2026-122209",
+        "CVE-2026-139934",
         "CVE-2026-144368",
-        "CVE-2026-122203",
-        "CVE-2026-128272",
         "CVE-2026-122200",
-        "CVE-2026-125611",
-        "CVE-2026-144367",
+        "CVE-2026-116709",
         "CVE-2026-122272",
-        "CVE-2026-139934"
+        "CVE-2026-128272",
+        "CVE-2026-118284",
+        "CVE-2026-130134",
+        "CVE-2026-144367",
+        "CVE-2026-122203",
+        "CVE-2026-125611",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1316,8 +1310,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
