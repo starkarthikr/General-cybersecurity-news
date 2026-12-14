@@ -183,6 +183,24 @@
   },
   {
     "source": "Bleeping Computer",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "published": "Sun, 13 Dec 2026 10:26:13 -0500",
+    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+    "analysis": {
+      "issue": "1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "EVE Online data breach exposes players' real-world identities",
     "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
     "published": "Sat, 12 Dec 2026 12:50:56 -0500",
@@ -346,24 +364,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-    "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-    "published": "Fri, 11 Dec 2026 10:01:11 -0500",
-    "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-    "analysis": {
-      "issue": "Your CFO approves a wire transfer from an airport lounge",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -396,9 +396,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-139934",
-        "CVE-2026-42897"
+        "CVE-2026-42897",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -789,8 +789,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -810,8 +810,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -833,19 +833,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-118284",
+        "CVE-2026-145693",
+        "CVE-2026-116709",
+        "CVE-2026-128272",
+        "CVE-2026-144368",
+        "CVE-2026-122209",
+        "CVE-2026-122272",
         "CVE-2026-122200",
         "CVE-2026-144367",
-        "CVE-2026-144368",
-        "CVE-2026-145693",
-        "CVE-2026-125611",
-        "CVE-2026-122209",
-        "CVE-2026-128272",
         "CVE-2026-130134",
         "CVE-2026-122203",
-        "CVE-2026-122272",
-        "CVE-2026-116709"
+        "CVE-2026-139934",
+        "CVE-2026-125611",
+        "CVE-2026-118284"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1310,8 +1310,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",

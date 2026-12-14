@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-13 13:44:33 UTC
+**Last Updated:** 2026-12-14 03:34:53 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -95,7 +95,16 @@
 
 ---
 
-### 11. [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
+### 11. [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 13 Dec 2026 10:26:13 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 12. [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 12 Dec 2026 12:50:56 -0500  
@@ -104,7 +113,7 @@
 
 ---
 
-### 12. [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
+### 13. [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 12 Dec 2026 10:16:54 -0500  
@@ -113,7 +122,7 @@
 
 ---
 
-### 13. [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)
+### 14. [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 12 Dec 2026 09:10:19 -0500  
@@ -122,7 +131,7 @@
 
 ---
 
-### 14. [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
+### 15. [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 15:16:48 -0500  
@@ -131,7 +140,7 @@
 
 ---
 
-### 15. [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
+### 16. [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 14:28:28 -0500  
@@ -140,7 +149,7 @@
 
 ---
 
-### 16. [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
+### 17. [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 13:20:25 -0500  
@@ -149,7 +158,7 @@
 
 ---
 
-### 17. [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
+### 18. [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 12:48:35 -0500  
@@ -158,7 +167,7 @@
 
 ---
 
-### 18. [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
+### 19. [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 12:30:58 -0500  
@@ -167,21 +176,12 @@
 
 ---
 
-### 19. [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
+### 20. [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 11 Dec 2026 12:09:20 -0500  
 **Severity:** Low  
 **Categories:** Ransomware  
-
----
-
-### 20. [Telecom is a Production System: Closing the Enterprise Security Blind Spot](https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 11 Dec 2026 10:01:11 -0500  
-**Severity:** Critical  
-**Categories:** Vulnerability  
 
 ---
 
@@ -199,7 +199,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -386,7 +386,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -396,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -406,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-118284, CVE-2026-122200, CVE-2026-144367, CVE-2026-144368, CVE-2026-145693, CVE-2026-125611, CVE-2026-122209, CVE-2026-128272, CVE-2026-130134, CVE-2026-122203, CVE-2026-122272, CVE-2026-116709  
+**CVEs:** CVE-2026-145693, CVE-2026-116709, CVE-2026-128272, CVE-2026-144368, CVE-2026-122209, CVE-2026-122272, CVE-2026-122200, CVE-2026-144367, CVE-2026-130134, CVE-2026-122203, CVE-2026-139934, CVE-2026-125611, CVE-2026-118284  
 **Categories:** Vulnerability  
 
 ---
@@ -635,7 +635,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
