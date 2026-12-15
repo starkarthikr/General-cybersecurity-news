@@ -1,10 +1,29 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-15 05:29:54 UTC
+**Last Updated:** 2026-12-15 09:52:30 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
+### 1. [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 14:57:30 +0530  
+**Severity:** Low  
+**CVEs:** CVE-2026-142748  
+**Categories:** Vulnerability, Malware  
+
+---
+
+### 2. [19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes](https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 14:16:42 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 22:31:55 +0530  
@@ -13,7 +32,7 @@
 
 ---
 
-### 2. [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+### 4. [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 22:22:05 +0530  
@@ -22,7 +41,7 @@
 
 ---
 
-### 3. [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
+### 5. [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 21:07:39 +0530  
@@ -31,7 +50,7 @@
 
 ---
 
-### 4. [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
+### 6. [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 18:46:33 +0530  
@@ -40,7 +59,7 @@
 
 ---
 
-### 5. [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
+### 7. [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 18:46:08 +0530  
@@ -49,7 +68,7 @@
 
 ---
 
-### 6. [Your CI/CD Pipeline Has Production Access. Who Controls It?](https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html)
+### 8. [Your CI/CD Pipeline Has Production Access. Who Controls It?](https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 17:10:03 +0530  
@@ -58,7 +77,7 @@
 
 ---
 
-### 7. [Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
+### 9. [Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 16:29:08 +0530  
@@ -67,7 +86,7 @@
 
 ---
 
-### 8. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+### 10. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 15:33:00 +0530  
@@ -76,26 +95,35 @@
 
 ---
 
-### 9. [India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027](https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html)
+### 11. [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 14:58:23 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 13:27:25 +0530  
-**Severity:** Low  
-**CVEs:** CVE-2026-140097  
-**Categories:** Vulnerability, Malware  
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 03:55:30 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-142748  
+**Categories:** Ransomware, Vulnerability, Malware  
 
 ---
 
-### 11. [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
+### 12. [Microsoft pushes emergency hotpatch for Windows startup issues](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 03:47:51 -0500  
+**Severity:** Low  
+**Categories:** Supply Chain  
+
+---
+
+### 13. [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 02:29:12 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Phishing  
+
+---
+
+### 14. [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 16:56:54 -0500  
@@ -104,7 +132,7 @@
 
 ---
 
-### 12. [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
+### 15. [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 15:59:49 -0500  
@@ -113,7 +141,7 @@
 
 ---
 
-### 13. [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
+### 16. [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 14:32:22 -0500  
@@ -123,7 +151,7 @@
 
 ---
 
-### 14. [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+### 17. [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 11:36:17 -0500  
@@ -132,7 +160,7 @@
 
 ---
 
-### 15. [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
+### 18. [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 10:01:11 -0500  
@@ -141,7 +169,7 @@
 
 ---
 
-### 16. [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/)
+### 19. [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 09:04:56 -0500  
@@ -150,37 +178,10 @@
 
 ---
 
-### 17. [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)
+### 20. [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 14 Dec 2026 07:53:26 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 18. [Microsoft says December security updates may fail on some PCs](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 06:46:23 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 19. [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 05:40:07 -0500  
-**Severity:** Low  
-**Categories:** Ransomware, Data Breach  
-
----
-
-### 20. [Microsoft releases emergency fix for Windows Bluetooth issues](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 03:44:29 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -278,7 +279,16 @@
 
 ---
 
-### 31. [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
+### 31. [Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel](https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 07:56:38 +0000  
+**Severity:** High  
+**Categories:** Vulnerability, APT  
+
+---
+
+### 32. [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 14:27:10 +0000  
@@ -287,7 +297,7 @@
 
 ---
 
-### 32. [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)
+### 33. [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 14:20:20 +0000  
@@ -296,7 +306,7 @@
 
 ---
 
-### 33. [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)
+### 34. [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 13:30:05 +0000  
@@ -306,7 +316,7 @@
 
 ---
 
-### 34. [Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
+### 35. [Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 12:53:15 +0000  
@@ -315,7 +325,7 @@
 
 ---
 
-### 35. [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
+### 36. [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 12:19:01 +0000  
@@ -324,7 +334,7 @@
 
 ---
 
-### 36. [Deloitte Notifies US Employees of Payroll Data Breach](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
+### 37. [Deloitte Notifies US Employees of Payroll Data Breach](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 12:06:52 +0000  
@@ -333,7 +343,7 @@
 
 ---
 
-### 37. [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
+### 38. [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 11:03:06 +0000  
@@ -343,7 +353,7 @@
 
 ---
 
-### 38. [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/)
+### 39. [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 11:00:00 +0000  
@@ -352,21 +362,12 @@
 
 ---
 
-### 39. [Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States](https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/)
+### 40. [Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States](https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/)
 
 **Source:** Security Week  
 **Published:** Mon, 14 Dec 2026 09:26:25 +0000  
 **Severity:** Critical  
 **Categories:** Vulnerability  
-
----
-
-### 40. [Five European Airlines Disclose Customer Data Breaches](https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 09:02:47 +0000  
-**Severity:** Low  
-**Categories:** Ransomware, Data Breach, Supply Chain  
 
 ---
 
@@ -395,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -405,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122200, CVE-2026-118284, CVE-2026-122203, CVE-2026-122209, CVE-2026-125611, CVE-2026-116709, CVE-2026-122272, CVE-2026-145693, CVE-2026-144367, CVE-2026-144368, CVE-2026-130134, CVE-2026-139934, CVE-2026-128272  
+**CVEs:** CVE-2026-130134, CVE-2026-116709, CVE-2026-139934, CVE-2026-122200, CVE-2026-128272, CVE-2026-122209, CVE-2026-144368, CVE-2026-145693, CVE-2026-118284, CVE-2026-125611, CVE-2026-122272, CVE-2026-144367, CVE-2026-122203  
 **Categories:** Vulnerability  
 
 ---
@@ -634,7 +635,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
