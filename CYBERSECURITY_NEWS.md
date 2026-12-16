@@ -1,10 +1,64 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-15 09:52:30 UTC
+**Last Updated:** 2026-12-16 03:52:06 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+### 1. [Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 21:52:43 +0530  
+**Severity:** Low  
+**Categories:** Supply Chain  
+
+---
+
+### 2. [Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 21:40:25 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses](https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 19:57:17 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 4. [2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027](https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 18:10:00 +0530  
+**Severity:** Low  
+**Categories:** Phishing  
+
+---
+
+### 5. [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 18:05:00 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 6. [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 15 Dec 2026 16:30:00 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 7. [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 15 Dec 2026 14:57:30 +0530  
@@ -14,7 +68,7 @@
 
 ---
 
-### 2. [19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes](https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html)
+### 8. [19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes](https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 15 Dec 2026 14:16:42 +0530  
@@ -23,7 +77,7 @@
 
 ---
 
-### 3. [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
+### 9. [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 22:31:55 +0530  
@@ -32,7 +86,7 @@
 
 ---
 
-### 4. [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+### 10. [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 14 Dec 2026 22:22:05 +0530  
@@ -41,61 +95,71 @@
 
 ---
 
-### 5. [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
+### 11. [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 21:07:39 +0530  
-**Severity:** Critical  
-**Categories:** Vulnerability, Supply Chain  
-
----
-
-### 6. [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 18:46:33 +0530  
-**Severity:** Critical  
-**Categories:** Vulnerability  
-
----
-
-### 7. [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 18:46:08 +0530  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 8. [Your CI/CD Pipeline Has Production Access. Who Controls It?](https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 17:10:03 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 15:53:52 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 9. [Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
+### 12. [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 16:29:08 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 15:00:03 -0500  
 **Severity:** Low  
 **Categories:** Malware  
 
 ---
 
-### 10. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+### 13. [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 14 Dec 2026 15:33:00 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 11:18:25 -0500  
 **Severity:** Low  
-**Categories:** Vulnerability  
+**Categories:** Phishing  
 
 ---
 
-### 11. [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
+### 14. [Trend Micro discloses data breach after NemesIIS attacks](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 11:00:30 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-142748  
+**Categories:** Ransomware, Data Breach, Vulnerability, Malware  
+
+---
+
+### 15. [Cloud security: Credentials can be rotated, but trust can't](https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 10:01:11 -0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 16. [Woolworths reports $180 million sales loss after cyberattacks](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 06:14:19 -0500  
+**Severity:** Low  
+**Categories:** Ransomware  
+
+---
+
+### 17. [Microsoft warns of freezes, performance issues on PCs without TPM](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 15 Dec 2026 04:54:27 -0500  
+**Severity:** High  
+**Categories:** Supply Chain  
+
+---
+
+### 18. [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 15 Dec 2026 03:55:30 -0500  
@@ -105,7 +169,7 @@
 
 ---
 
-### 12. [Microsoft pushes emergency hotpatch for Windows startup issues](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/)
+### 19. [Microsoft pushes emergency hotpatch for Windows startup issues](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 15 Dec 2026 03:47:51 -0500  
@@ -114,7 +178,7 @@
 
 ---
 
-### 13. [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
+### 20. [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 15 Dec 2026 02:29:12 -0500  
@@ -123,71 +187,16 @@
 
 ---
 
-### 14. [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
+### 21. [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 16:56:54 -0500  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 15. [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 15:59:49 -0500  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 16. [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 14:32:22 -0500  
+**Source:** Krebs On Security  
+**Published:** Wed, 16 Dec 2026 03:00:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-65320  
-**Categories:** Vulnerability, DDoS  
+**Categories:** Data Breach, Vulnerability, APT  
 
 ---
 
-### 17. [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 11:36:17 -0500  
-**Severity:** Low  
-**Categories:** Ransomware  
-
----
-
-### 18. [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 10:01:11 -0500  
-**Severity:** Critical  
-**Categories:** Data Breach, Vulnerability, Phishing, Supply Chain  
-
----
-
-### 19. [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 09:04:56 -0500  
-**Severity:** Low  
-**Categories:** Vulnerability, Phishing  
-
----
-
-### 20. [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 14 Dec 2026 07:53:26 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 21. [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
+### 22. [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
 
 **Source:** Krebs On Security  
 **Published:** Fri, 11 Dec 2026 13:07:34 +0000  
@@ -196,17 +205,17 @@
 
 ---
 
-### 22. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+### 23. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
 
-### 23. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+### 24. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 02 Dec 2026 15:17:48 +0000  
@@ -215,7 +224,7 @@
 
 ---
 
-### 24. [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
+### 25. [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
 
 **Source:** Krebs On Security  
 **Published:** Sat, 21 Nov 2026 00:36:39 +0000  
@@ -224,7 +233,7 @@
 
 ---
 
-### 25. [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
+### 26. [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 18 Nov 2026 02:52:04 +0000  
@@ -233,7 +242,7 @@
 
 ---
 
-### 26. [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
+### 27. [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 11 Nov 2026 18:06:01 +0000  
@@ -242,7 +251,7 @@
 
 ---
 
-### 27. [Microsoft Fixes Nearly 1,100 Security Vulnerabilities](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
+### 28. [Microsoft Fixes Nearly 1,100 Security Vulnerabilities](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
 
 **Source:** Krebs On Security  
 **Published:** Tue, 10 Nov 2026 21:55:03 +0000  
@@ -252,7 +261,7 @@
 
 ---
 
-### 28. [Want to Rent an Internet Address at the White House?](https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/)
+### 29. [Want to Rent an Internet Address at the White House?](https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/)
 
 **Source:** Krebs On Security  
 **Published:** Thu, 05 Nov 2026 04:36:17 +0000  
@@ -261,7 +270,7 @@
 
 ---
 
-### 29. [Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies](https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/)
+### 30. [Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies](https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/)
 
 **Source:** Krebs On Security  
 **Published:** Tue, 03 Nov 2026 02:24:31 +0000  
@@ -270,104 +279,95 @@
 
 ---
 
-### 30. [Widespread PHP Flaw May Cause Many Site Outages Today](https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/)
+### 31. [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/)
 
-**Source:** Krebs On Security  
-**Published:** Wed, 21 Oct 2026 15:26:07 +0000  
-**Severity:** Critical  
-**Categories:** Vulnerability, DDoS  
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 17:26:33 +0000  
+**Severity:** Low  
+**Categories:** Phishing, Supply Chain  
 
 ---
 
-### 31. [Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel](https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/)
+### 32. [Aurascape Raises $55 Million in Series B Funding](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 16:32:56 +0000  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 33. [Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores](https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 13:24:51 +0000  
+**Severity:** High  
+**Categories:** Data Breach  
+
+---
+
+### 34. [EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks](https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 13:19:29 +0000  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 35. [Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations](https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 12:54:33 +0000  
+**Severity:** Low  
+**Categories:** Malware, Supply Chain  
+
+---
+
+### 36. [Vulnerability Exploited in Chrome Among 347 Fixed by Apple](https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 12:28:46 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-125350  
+**Categories:** Vulnerability  
+
+---
+
+### 37. [Webinar Today: Testing and Verifying AI Agents](https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 12:00:00 +0000  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 38. [US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days](https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 11:37:57 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2023-41991, CVE-2023-41993, CVE-2023-41992, CVE-2023-4762  
+**Categories:** Ransomware, Vulnerability, Malware  
+
+---
+
+### 39. [Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested](https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/)
+
+**Source:** Security Week  
+**Published:** Tue, 15 Dec 2026 11:29:22 +0000  
+**Severity:** Critical  
+**Categories:** Ransomware, Vulnerability, Malware, Phishing, APT  
+
+---
+
+### 40. [Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel](https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/)
 
 **Source:** Security Week  
 **Published:** Tue, 15 Dec 2026 07:56:38 +0000  
 **Severity:** High  
 **Categories:** Vulnerability, APT  
-
----
-
-### 32. [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 14:27:10 +0000  
-**Severity:** High  
-**Categories:** Ransomware, Data Breach, Vulnerability  
-
----
-
-### 33. [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 14:20:20 +0000  
-**Severity:** Low  
-**Categories:** Data Breach, Vulnerability, Supply Chain  
-
----
-
-### 34. [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 13:30:05 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-140097  
-**Categories:** Vulnerability, Malware  
-
----
-
-### 35. [Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 12:53:15 +0000  
-**Severity:** High  
-**Categories:** General Security  
-
----
-
-### 36. [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 12:19:01 +0000  
-**Severity:** Low  
-**Categories:** Data Breach, APT, Supply Chain  
-
----
-
-### 37. [Deloitte Notifies US Employees of Payroll Data Breach](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 12:06:52 +0000  
-**Severity:** Low  
-**Categories:** Ransomware, Data Breach  
-
----
-
-### 38. [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 11:03:06 +0000  
-**Severity:** Low  
-**CVEs:** CVE-2026-142748  
-**Categories:** Ransomware, Vulnerability, Malware  
-
----
-
-### 39. [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 11:00:00 +0000  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 40. [Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States](https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/)
-
-**Source:** Security Week  
-**Published:** Mon, 14 Dec 2026 09:26:25 +0000  
-**Severity:** Critical  
-**Categories:** Vulnerability  
 
 ---
 
@@ -406,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-130134, CVE-2026-116709, CVE-2026-139934, CVE-2026-122200, CVE-2026-128272, CVE-2026-122209, CVE-2026-144368, CVE-2026-145693, CVE-2026-118284, CVE-2026-125611, CVE-2026-122272, CVE-2026-144367, CVE-2026-122203  
+**CVEs:** CVE-2026-122272, CVE-2026-118284, CVE-2026-122203, CVE-2026-128272, CVE-2026-139934, CVE-2026-144368, CVE-2026-125611, CVE-2026-116709, CVE-2026-144367, CVE-2026-145693, CVE-2026-130134, CVE-2026-122209, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -465,7 +465,25 @@
 
 ---
 
-### 51. [November 2026 CVE Landscape](https://www.recordedfuture.com/blog/november-2026-cve-landscape)
+### 51. [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
+
+**Source:** Recorded Future  
+**Published:** Wed, 16 Dec 2026 00:00:00 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 52. [How AI Complicates Pattern-Based Detection](https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection)
+
+**Source:** Recorded Future  
+**Published:** Tue, 15 Dec 2026 00:00:00 GMT  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 53. [November 2026 CVE Landscape](https://www.recordedfuture.com/blog/november-2026-cve-landscape)
 
 **Source:** Recorded Future  
 **Published:** Wed, 09 Dec 2026 00:00:00 GMT  
@@ -474,7 +492,7 @@
 
 ---
 
-### 52. [AI-Enabled Cybercrime: The Race to Autonomy](https://www.recordedfuture.com/blog/ai-enabled-cybercrime)
+### 54. [AI-Enabled Cybercrime: The Race to Autonomy](https://www.recordedfuture.com/blog/ai-enabled-cybercrime)
 
 **Source:** Recorded Future  
 **Published:** Wed, 09 Dec 2026 00:00:00 GMT  
@@ -483,7 +501,7 @@
 
 ---
 
-### 53. [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
+### 55. [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 
 **Source:** Recorded Future  
 **Published:** Tue, 08 Dec 2026 00:00:00 GMT  
@@ -492,7 +510,7 @@
 
 ---
 
-### 54. [Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools](https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists)
+### 56. [Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools](https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists)
 
 **Source:** Recorded Future  
 **Published:** Tue, 08 Dec 2026 00:00:00 GMT  
@@ -501,7 +519,7 @@
 
 ---
 
-### 55. [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
+### 57. [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
 
 **Source:** Recorded Future  
 **Published:** Mon, 07 Dec 2026 00:00:00 GMT  
@@ -510,7 +528,7 @@
 
 ---
 
-### 56. [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
+### 58. [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
 
 **Source:** Recorded Future  
 **Published:** Thu, 03 Dec 2026 00:00:00 GMT  
@@ -519,7 +537,7 @@
 
 ---
 
-### 57. [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
+### 59. [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
 
 **Source:** Recorded Future  
 **Published:** Wed, 02 Dec 2026 00:00:00 GMT  
@@ -528,29 +546,11 @@
 
 ---
 
-### 58. [Tracking the Evolving Infrastructure Behind AI-Assisted Attacks](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure)
+### 60. [Tracking the Evolving Infrastructure Behind AI-Assisted Attacks](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure)
 
 **Source:** Recorded Future  
 **Published:** Tue, 01 Dec 2026 00:00:00 GMT  
 **Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 59. [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
-
-**Source:** Recorded Future  
-**Published:** Mon, 30 Nov 2026 00:00:00 GMT  
-**Severity:** Low  
-**Categories:** Ransomware  
-
----
-
-### 60. [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
-
-**Source:** Recorded Future  
-**Published:** Thu, 26 Nov 2026 00:00:00 GMT  
-**Severity:** High  
 **Categories:** General Security  
 
 ---
@@ -635,7 +635,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -650,7 +650,43 @@
 
 ---
 
-### 71. [Gift card outages leave some families unable to pay for groceries](https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries)
+### 71. [Why you shouldn’t leave kids alone with AI chatbots](https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots)
+
+**Source:** Malwarebytes  
+**Published:** Tue, 15 Dec 2026 16:08:53 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 72. [Out There: See what a scammer can do with your exposed information](https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information)
+
+**Source:** Malwarebytes  
+**Published:** Tue, 15 Dec 2026 13:45:00 GMT  
+**Severity:** Low  
+**Categories:** Data Breach, Malware  
+
+---
+
+### 73. [Apple fixes flaw that could expose passwords as you type](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type)
+
+**Source:** Malwarebytes  
+**Published:** Tue, 15 Dec 2026 12:21:42 GMT  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 74. [EVE Online breach exposes players’ real names](https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names)
+
+**Source:** Malwarebytes  
+**Published:** Tue, 15 Dec 2026 10:32:54 GMT  
+**Severity:** Low  
+**Categories:** Phishing  
+
+---
+
+### 75. [Gift card outages leave some families unable to pay for groceries](https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 14 Dec 2026 14:55:24 GMT  
@@ -659,7 +695,7 @@
 
 ---
 
-### 72. [Ledger flaw could let attackers spend your bitcoin remotely](https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely)
+### 76. [Ledger flaw could let attackers spend your bitcoin remotely](https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 14 Dec 2026 12:28:52 GMT  
@@ -668,7 +704,7 @@
 
 ---
 
-### 73. [A week in security (December 7 – December 13)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2)
+### 77. [A week in security (December 7 – December 13)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 14 Dec 2026 08:01:00 GMT  
@@ -677,7 +713,7 @@
 
 ---
 
-### 74. [Nestlé confirms hackers accessed employee, consumer, and partner data](https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data)
+### 78. [Nestlé confirms hackers accessed employee, consumer, and partner data](https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 11 Dec 2026 16:07:06 GMT  
@@ -686,7 +722,7 @@
 
 ---
 
-### 75. [Hackers reportedly breached two Pentagon networks](https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks)
+### 79. [Hackers reportedly breached two Pentagon networks](https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 11 Dec 2026 14:30:18 GMT  
@@ -695,48 +731,12 @@
 
 ---
 
-### 76. [Cyberattacks hit unemployment systems in at least 17 US states](https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states)
+### 80. [Cyberattacks hit unemployment systems in at least 17 US states](https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 10 Dec 2026 19:17:17 GMT  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 77. [Malicious Chrome extension secretly redirects your bank transfer](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers)
-
-**Source:** Malwarebytes  
-**Published:** Thu, 10 Dec 2026 18:34:17 GMT  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 78. [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday)
-
-**Source:** Malwarebytes  
-**Published:** Thu, 10 Dec 2026 17:04:55 GMT  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 79. [Lattice loader uses Deno to deliver RATs to Windows PCs](https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs)
-
-**Source:** Malwarebytes  
-**Published:** Thu, 10 Dec 2026 15:27:55 GMT  
-**Severity:** Low  
-**Categories:** Malware, APT  
-
----
-
-### 80. [Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score)
-
-**Source:** Malwarebytes  
-**Published:** Thu, 10 Dec 2026 14:00:00 GMT  
-**Severity:** High  
-**Categories:** Malware, Phishing  
 
 ---
 
@@ -832,73 +832,73 @@
 
 ---
 
-### 91. [G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
+### 91. [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
 
 **Source:** Cisa Alerts  
-**Published:** Mon, 14 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 92. [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
+### 92. [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
 
 **Source:** Cisa Alerts  
-**Published:** Fri, 11 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 93. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 93. [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 94. [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
+### 94. [Schneider Electric PowerLogic Engineering Suite](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 95. [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
+### 95. [Siemens SENTRON 7KT PAC1261 Data Manager](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 96. [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
+### 96. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
+### 97. [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [Sungrow Logger1000A](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
+### 98. [Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
+### 99. [Schneider Electric Google Brotli Decoder](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 100. [Mindray TE5, TE7, TE7 Max Ultrasound Machines](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
+### 100. [Siemens SCALANCE LPE9403 and LPE9423](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10)
 
 **Source:** Cisa Alerts  
-**Published:** Thu, 10 Dec 26 12:00:00 +0000  
+**Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
