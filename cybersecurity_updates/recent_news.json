@@ -1,6 +1,46 @@
 [
   {
     "source": "The Hacker News",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+    "analysis": {
+      "issue": "Linux Dirty Wrap flaw (CVE-2026-145930) lets local users gain root across major distributions and escape Docker containers under certain conditions",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
+    "analysis": {
+      "issue": "Cisco confirms active exploitation of CVE-2026-131524, a critical ASA and FTD VPN flaw allowing unauthenticated root-level code execution",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
     "published": "Wed, 16 Dec 2026 22:30:55 +0530",
@@ -58,7 +98,7 @@
     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
     "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "published": "Wed, 16 Dec 2026 18:24:08 +0530",
-    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
+    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
     "analysis": {
       "issue": "An attacker used two Redis engineers' GitHub accounts to target secrets across nine repositories, including a Linux package signing key",
       "solution": null,
@@ -148,17 +188,17 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-    "published": "Wed, 16 Dec 2026 11:56:32 +0530",
-    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\n\nOracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".\n\nIt lives in XML DB, a built-in part of the database that handles web requests and",
+    "source": "Bleeping Computer",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "published": "Wed, 16 Dec 2026 15:46:03 -0500",
+    "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
     "analysis": {
-      "issue": "Oracle patches Oracle24Shell, a 24-year-old critical database flaw that allows attackers to execute server commands without authentication",
+      "issue": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Critical",
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -166,20 +206,45 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "published": "Wed, 16 Dec 2026 11:16:48 +0530",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+    "source": "Bleeping Computer",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "published": "Wed, 16 Dec 2026 15:42:34 -0500",
+    "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
     "analysis": {
-      "issue": "CISA flags actively exploited VMware vCenter and ONLYOFFICE Workspace flaws that can enable SSO takeover and remote code execution, respectively",
+      "issue": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "threat_categories": [
+        "Vulnerability",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+    "analysis": {
+      "issue": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
-      "cves": [],
+      "cves": [
+        "CVE-2026-131524"
+      ],
       "threat_categories": [
-        "Vulnerability"
+        "Vulnerability",
+        "APT",
+        "DDoS"
       ]
     }
   },
@@ -316,65 +381,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "published": "Wed, 16 Dec 2026 03:29:14 -0500",
-    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "analysis": {
-      "issue": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2023-34048",
-        "CVE-2023-20867"
-      ],
-      "threat_categories": [
-        "Ransomware",
-        "Vulnerability",
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-    "published": "Wed, 16 Dec 2026 02:19:18 -0500",
-    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-    "analysis": {
-      "issue": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "published": "Tue, 15 Dec 2026 15:53:52 -0500",
-    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-    "analysis": {
-      "issue": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, potentially exposing data for 500,000 payment cards",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -427,9 +433,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
+        "CVE-2026-145693",
         "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -800,8 +806,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -821,8 +827,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -865,19 +871,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-144368",
-        "CVE-2026-118284",
+        "CVE-2026-125611",
         "CVE-2026-122272",
         "CVE-2026-116709",
-        "CVE-2026-145693",
+        "CVE-2026-122209",
         "CVE-2026-144367",
-        "CVE-2026-125611",
         "CVE-2026-122200",
+        "CVE-2026-130134",
         "CVE-2026-122203",
         "CVE-2026-128272",
+        "CVE-2026-144368",
         "CVE-2026-139934",
-        "CVE-2026-122209",
-        "CVE-2026-130134"
+        "CVE-2026-145693",
+        "CVE-2026-118284"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1313,8 +1319,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",

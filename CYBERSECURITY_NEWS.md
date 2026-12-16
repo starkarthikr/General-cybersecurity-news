@@ -1,10 +1,30 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-16 19:04:08 UTC
+**Last Updated:** 2026-12-16 20:56:08 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
+### 1. [New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 17 Dec 2026 00:56:51 +0530  
+**Severity:** High  
+**CVEs:** CVE-2026-145930  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 17 Dec 2026 00:19:03 +0530  
+**Severity:** Critical  
+**CVEs:** CVE-2026-131524  
+**Categories:** Vulnerability  
+
+---
+
+### 3. [Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 22:30:55 +0530  
@@ -13,7 +33,7 @@
 
 ---
 
-### 2. [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+### 4. [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 22:26:17 +0530  
@@ -22,7 +42,7 @@
 
 ---
 
-### 3. [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
+### 5. [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 20:46:11 +0530  
@@ -31,7 +51,7 @@
 
 ---
 
-### 4. [Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
+### 6. [Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 18:24:08 +0530  
@@ -40,7 +60,7 @@
 
 ---
 
-### 5. [Rebuild the planet](https://thehackernews.com/2026/12/rebuild-planet.html)
+### 7. [Rebuild the planet](https://thehackernews.com/2026/12/rebuild-planet.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 17:16:04 +0530  
@@ -49,7 +69,7 @@
 
 ---
 
-### 6. [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
+### 8. [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 16:54:34 +0530  
@@ -59,7 +79,7 @@
 
 ---
 
-### 7. [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+### 9. [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 15:54:02 +0530  
@@ -69,7 +89,7 @@
 
 ---
 
-### 8. [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
+### 10. [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 12:44:09 +0530  
@@ -78,25 +98,36 @@
 
 ---
 
-### 9. [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html)
+### 11. [Resy dining reservation service taken offline after security incident](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 16 Dec 2026 11:56:32 +0530  
-**Severity:** Critical  
+**Source:** Bleeping Computer  
+**Published:** Wed, 16 Dec 2026 15:46:03 -0500  
+**Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 10. [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
+### 12. [Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 16 Dec 2026 11:16:48 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
+**Source:** Bleeping Computer  
+**Published:** Wed, 16 Dec 2026 15:42:34 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-142383  
+**Categories:** Vulnerability, Malware  
 
 ---
 
-### 11. [24-year-old Oracle24Shell database flaw lets remote hackers run commands](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/)
+### 13. [Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Wed, 16 Dec 2026 14:04:36 -0500  
+**Severity:** Low  
+**CVEs:** CVE-2026-131524  
+**Categories:** Vulnerability, APT, DDoS  
+
+---
+
+### 14. [24-year-old Oracle24Shell database flaw lets remote hackers run commands](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 13:15:05 -0500  
@@ -106,7 +137,7 @@
 
 ---
 
-### 12. [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/)
+### 15. [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 11:46:07 -0500  
@@ -115,7 +146,7 @@
 
 ---
 
-### 13. [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
+### 16. [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 10:28:51 -0500  
@@ -125,7 +156,7 @@
 
 ---
 
-### 14. [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)
+### 17. [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 10:00:10 -0500  
@@ -134,7 +165,7 @@
 
 ---
 
-### 15. [Webinar: How browser-based attacks bypass traditional security defenses](https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/)
+### 18. [Webinar: How browser-based attacks bypass traditional security defenses](https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 08:01:09 -0500  
@@ -143,7 +174,7 @@
 
 ---
 
-### 16. [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/)
+### 19. [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 05:54:04 -0500  
@@ -152,38 +183,10 @@
 
 ---
 
-### 17. [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
+### 20. [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 04:34:00 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 18. [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 16 Dec 2026 03:29:14 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2023-34048, CVE-2023-20867  
-**Categories:** Ransomware, Vulnerability, Malware  
-
----
-
-### 19. [Insurance giant MetLife discloses breach of groups benefits portals](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 16 Dec 2026 02:19:18 -0500  
-**Severity:** Low  
-**Categories:** Ransomware  
-
----
-
-### 20. [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 15 Dec 2026 15:53:52 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -212,7 +215,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -391,7 +394,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -401,7 +404,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -421,7 +424,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144368, CVE-2026-118284, CVE-2026-122272, CVE-2026-116709, CVE-2026-145693, CVE-2026-144367, CVE-2026-125611, CVE-2026-122200, CVE-2026-122203, CVE-2026-128272, CVE-2026-139934, CVE-2026-122209, CVE-2026-130134  
+**CVEs:** CVE-2026-125611, CVE-2026-122272, CVE-2026-116709, CVE-2026-122209, CVE-2026-144367, CVE-2026-122200, CVE-2026-130134, CVE-2026-122203, CVE-2026-128272, CVE-2026-144368, CVE-2026-139934, CVE-2026-145693, CVE-2026-118284  
 **Categories:** Vulnerability  
 
 ---
@@ -639,7 +642,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
