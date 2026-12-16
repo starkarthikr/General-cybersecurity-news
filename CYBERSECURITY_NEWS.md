@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-16 03:52:06 UTC
+**Last Updated:** 2026-12-16 05:46:32 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -113,7 +113,7 @@
 
 ---
 
-### 13. [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/)
+### 13. [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 15 Dec 2026 11:18:25 -0500  
@@ -348,7 +348,7 @@
 **Source:** Security Week  
 **Published:** Tue, 15 Dec 2026 11:37:57 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2023-41991, CVE-2023-41993, CVE-2023-41992, CVE-2023-4762  
+**CVEs:** CVE-2023-41992, CVE-2023-41993, CVE-2023-41991, CVE-2023-4762  
 **Categories:** Ransomware, Vulnerability, Malware  
 
 ---
@@ -406,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122272, CVE-2026-118284, CVE-2026-122203, CVE-2026-128272, CVE-2026-139934, CVE-2026-144368, CVE-2026-125611, CVE-2026-116709, CVE-2026-144367, CVE-2026-145693, CVE-2026-130134, CVE-2026-122209, CVE-2026-122200  
+**CVEs:** CVE-2026-122200, CVE-2026-139934, CVE-2026-125611, CVE-2026-116709, CVE-2026-144368, CVE-2026-122203, CVE-2026-128272, CVE-2026-144367, CVE-2026-118284, CVE-2026-145693, CVE-2026-122272, CVE-2026-122209, CVE-2026-130134  
 **Categories:** Vulnerability  
 
 ---
@@ -740,7 +740,16 @@
 
 ---
 
-### 81. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+### 81. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 15, 2026 00:00:00-0600  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 82. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 14, 2026 00:00:00-0800  
@@ -750,7 +759,7 @@
 
 ---
 
-### 82. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+### 83. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -759,7 +768,7 @@
 
 ---
 
-### 83. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+### 84. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -768,7 +777,7 @@
 
 ---
 
-### 84. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+### 85. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -777,7 +786,7 @@
 
 ---
 
-### 85. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+### 86. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -786,7 +795,7 @@
 
 ---
 
-### 86. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+### 87. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -796,7 +805,7 @@
 
 ---
 
-### 87. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+### 88. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  
@@ -805,7 +814,7 @@
 
 ---
 
-### 88. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+### 89. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  
@@ -814,21 +823,12 @@
 
 ---
 
-### 89. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+### 90. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  
 **Severity:** Critical  
 **Categories:** Vulnerability  
-
----
-
-### 90. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
-
-**Source:** Crowdstrike Blog  
-**Published:** Dec 07, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
