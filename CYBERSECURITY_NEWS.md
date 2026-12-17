@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-16 20:56:08 UTC
+**Last Updated:** 2026-12-17 05:22:09 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -98,7 +98,35 @@
 
 ---
 
-### 11. [Resy dining reservation service taken offline after security incident](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)
+### 11. [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+
+**Source:** Bleeping Computer  
+**Published:** Wed, 16 Dec 2026 20:34:34 -0500  
+**Severity:** Critical  
+**CVEs:** CVE-2026-142748  
+**Categories:** Data Breach, Vulnerability  
+
+---
+
+### 12. [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+
+**Source:** Bleeping Computer  
+**Published:** Wed, 16 Dec 2026 17:32:21 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Vulnerability, Phishing, Supply Chain  
+
+---
+
+### 13. [Hostelworld data breach exposes guest bookings, contact details](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)
+
+**Source:** Bleeping Computer  
+**Published:** Wed, 16 Dec 2026 16:37:40 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Vulnerability, Phishing  
+
+---
+
+### 14. [Resy dining reservation service taken offline after security incident](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 15:46:03 -0500  
@@ -107,7 +135,7 @@
 
 ---
 
-### 12. [Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)
+### 15. [Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 15:42:34 -0500  
@@ -117,7 +145,7 @@
 
 ---
 
-### 13. [Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/)
+### 16. [Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 14:04:36 -0500  
@@ -127,7 +155,7 @@
 
 ---
 
-### 14. [24-year-old Oracle24Shell database flaw lets remote hackers run commands](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/)
+### 17. [24-year-old Oracle24Shell database flaw lets remote hackers run commands](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 13:15:05 -0500  
@@ -137,7 +165,7 @@
 
 ---
 
-### 15. [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/)
+### 18. [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 11:46:07 -0500  
@@ -146,7 +174,7 @@
 
 ---
 
-### 16. [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
+### 19. [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 10:28:51 -0500  
@@ -156,39 +184,12 @@
 
 ---
 
-### 17. [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)
+### 20. [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 16 Dec 2026 10:00:10 -0500  
 **Severity:** Critical  
 **Categories:** Vulnerability  
-
----
-
-### 18. [Webinar: How browser-based attacks bypass traditional security defenses](https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 16 Dec 2026 08:01:09 -0500  
-**Severity:** Critical  
-**Categories:** Vulnerability, Phishing  
-
----
-
-### 19. [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 16 Dec 2026 05:54:04 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 20. [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 16 Dec 2026 04:34:00 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -289,7 +290,7 @@
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 14:22:28 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2025-64446, CVE-2026-142383  
+**CVEs:** CVE-2026-142383, CVE-2025-64446  
 **Categories:** Vulnerability  
 
 ---
@@ -394,7 +395,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -424,7 +425,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-125611, CVE-2026-122272, CVE-2026-116709, CVE-2026-122209, CVE-2026-144367, CVE-2026-122200, CVE-2026-130134, CVE-2026-122203, CVE-2026-128272, CVE-2026-144368, CVE-2026-139934, CVE-2026-145693, CVE-2026-118284  
+**CVEs:** CVE-2026-122272, CVE-2026-118284, CVE-2026-122200, CVE-2026-130134, CVE-2026-139934, CVE-2026-116709, CVE-2026-122203, CVE-2026-144367, CVE-2026-122209, CVE-2026-145693, CVE-2026-128272, CVE-2026-144368, CVE-2026-125611  
 **Categories:** Vulnerability  
 
 ---
@@ -483,14 +484,24 @@
 
 ---
 
-### 52. [HashWhisker: A New Windows RAT with 22 Commands](https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis)
+### 52. [Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability](https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix)
+
+**Source:** Recorded Future  
+**Published:** Wed, 16 Dec 2026 00:00:00 GMT  
+**Severity:** Low  
+**CVEs:** CVE-2026-142748  
+**Categories:** Vulnerability  
+
+---
+
+### 53. [HashWhisker: A New Windows RAT with 22 Commands](https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis)
 
 **Source:** Recorded Future  
 **Published:** Wed, 16 Dec 2026 00:00:00 GMT  
 
 ---
 
-### 53. [How AI Complicates Pattern-Based Detection](https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection)
+### 54. [How AI Complicates Pattern-Based Detection](https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection)
 
 **Source:** Recorded Future  
 **Published:** Tue, 15 Dec 2026 00:00:00 GMT  
@@ -499,7 +510,7 @@
 
 ---
 
-### 54. [November 2026 CVE Landscape](https://www.recordedfuture.com/blog/november-2026-cve-landscape)
+### 55. [November 2026 CVE Landscape](https://www.recordedfuture.com/blog/november-2026-cve-landscape)
 
 **Source:** Recorded Future  
 **Published:** Wed, 09 Dec 2026 00:00:00 GMT  
@@ -508,7 +519,7 @@
 
 ---
 
-### 55. [AI-Enabled Cybercrime: The Race to Autonomy](https://www.recordedfuture.com/blog/ai-enabled-cybercrime)
+### 56. [AI-Enabled Cybercrime: The Race to Autonomy](https://www.recordedfuture.com/blog/ai-enabled-cybercrime)
 
 **Source:** Recorded Future  
 **Published:** Wed, 09 Dec 2026 00:00:00 GMT  
@@ -517,7 +528,7 @@
 
 ---
 
-### 56. [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
+### 57. [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 
 **Source:** Recorded Future  
 **Published:** Tue, 08 Dec 2026 00:00:00 GMT  
@@ -526,7 +537,7 @@
 
 ---
 
-### 57. [Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools](https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists)
+### 58. [Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools](https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists)
 
 **Source:** Recorded Future  
 **Published:** Tue, 08 Dec 2026 00:00:00 GMT  
@@ -535,7 +546,7 @@
 
 ---
 
-### 58. [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
+### 59. [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
 
 **Source:** Recorded Future  
 **Published:** Mon, 07 Dec 2026 00:00:00 GMT  
@@ -544,19 +555,10 @@
 
 ---
 
-### 59. [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
+### 60. [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
 
 **Source:** Recorded Future  
 **Published:** Thu, 03 Dec 2026 00:00:00 GMT  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 60. [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
-
-**Source:** Recorded Future  
-**Published:** Wed, 02 Dec 2026 00:00:00 GMT  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -839,70 +841,70 @@
 
 ---
 
-### 91. [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
+### 91. [CISA Adds 22 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
+
+**Source:** Cisa Alerts  
+**Published:** Wed, 16 Dec 26 12:00:00 +0000  
+
+---
+
+### 92. [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 92. [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
+### 93. [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 93. [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
+### 94. [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 94. [Schneider Electric PowerLogic Engineering Suite](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05)
+### 95. [Schneider Electric PowerLogic Engineering Suite](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 95. [Siemens SENTRON 7KT PAC1261 Data Manager](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
+### 96. [Siemens SENTRON 7KT PAC1261 Data Manager](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 96. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 97. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13)
+### 98. [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04)
+### 99. [Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [Schneider Electric Google Brotli Decoder](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03)
-
-**Source:** Cisa Alerts  
-**Published:** Tue, 15 Dec 26 12:00:00 +0000  
-
----
-
-### 100. [Siemens SCALANCE LPE9403 and LPE9423](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10)
+### 100. [Schneider Electric Google Brotli Decoder](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 15 Dec 26 12:00:00 +0000  
