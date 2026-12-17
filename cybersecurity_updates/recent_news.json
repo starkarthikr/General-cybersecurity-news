@@ -1,6 +1,25 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "published": "Thu, 17 Dec 2026 10:46:22 +0530",
+    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability",
+    "analysis": {
+      "issue": "Lava Security observed attackers exploiting a critical FortiWeb flaw to plant admin backdoors, steal passwords, and access an internal app",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
     "published": "Thu, 17 Dec 2026 00:56:51 +0530",
@@ -166,24 +185,6 @@
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-    "published": "Wed, 16 Dec 2026 12:44:09 +0530",
-    "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-    "analysis": {
-      "issue": "Iran-aligned hackers targeted an Israeli defense-linked firm with RandReaper, a Rust-based UEFI wiper designed to render systems inoperable",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -441,8 +442,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-145693",
-        "CVE-2026-139934",
-        "CVE-2026-42897"
+        "CVE-2026-42897",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -582,6 +583,24 @@
   },
   {
     "source": "Security Week",
+    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+    "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "published": "Thu, 17 Dec 2026 05:31:30 +0000",
+    "summary": "<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>\n<p>The post <a href=\"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/\">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
     "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
     "published": "Wed, 16 Dec 2026 14:22:28 +0000",
@@ -593,8 +612,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142383",
-        "CVE-2025-64446"
+        "CVE-2025-64446",
+        "CVE-2026-142383"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -614,8 +633,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127507",
-        "CVE-2026-98432"
+        "CVE-2026-98432",
+        "CVE-2026-127507"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -755,30 +774,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-123890",
-        "CVE-2026-123903"
+        "CVE-2026-123903",
+        "CVE-2026-123890"
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-    "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-    "published": "Tue, 15 Dec 2026 17:26:33 +0000",
-    "summary": "<p>Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.</p>\n<p>The post <a href=\"https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/\">Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Phishing",
-        "Supply Chain"
       ]
     }
   },
@@ -813,8 +813,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -878,19 +878,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122272",
-        "CVE-2026-118284",
         "CVE-2026-122200",
-        "CVE-2026-130134",
-        "CVE-2026-139934",
-        "CVE-2026-116709",
         "CVE-2026-122203",
-        "CVE-2026-144367",
-        "CVE-2026-122209",
-        "CVE-2026-145693",
-        "CVE-2026-128272",
+        "CVE-2026-125611",
         "CVE-2026-144368",
-        "CVE-2026-125611"
+        "CVE-2026-122209",
+        "CVE-2026-130134",
+        "CVE-2026-122272",
+        "CVE-2026-128272",
+        "CVE-2026-118284",
+        "CVE-2026-145693",
+        "CVE-2026-144367",
+        "CVE-2026-116709",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1328,8 +1328,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",

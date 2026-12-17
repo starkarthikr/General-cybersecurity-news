@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-17 05:22:09 UTC
+**Last Updated:** 2026-12-17 06:23:35 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
+### 1. [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 17 Dec 2026 10:46:22 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability, Malware  
+
+---
+
+### 2. [New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 00:56:51 +0530  
@@ -14,7 +23,7 @@
 
 ---
 
-### 2. [Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+### 3. [Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 00:19:03 +0530  
@@ -24,7 +33,7 @@
 
 ---
 
-### 3. [Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
+### 4. [Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 22:30:55 +0530  
@@ -33,7 +42,7 @@
 
 ---
 
-### 4. [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+### 5. [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 22:26:17 +0530  
@@ -42,7 +51,7 @@
 
 ---
 
-### 5. [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
+### 6. [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 20:46:11 +0530  
@@ -51,7 +60,7 @@
 
 ---
 
-### 6. [Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
+### 7. [Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 18:24:08 +0530  
@@ -60,7 +69,7 @@
 
 ---
 
-### 7. [Rebuild the planet](https://thehackernews.com/2026/12/rebuild-planet.html)
+### 8. [Rebuild the planet](https://thehackernews.com/2026/12/rebuild-planet.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 17:16:04 +0530  
@@ -69,7 +78,7 @@
 
 ---
 
-### 8. [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
+### 9. [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 16:54:34 +0530  
@@ -79,22 +88,13 @@
 
 ---
 
-### 9. [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+### 10. [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 16 Dec 2026 15:54:02 +0530  
 **Severity:** Low  
 **CVEs:** CVE-2026-120017  
 **Categories:** Vulnerability  
-
----
-
-### 10. [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 16 Dec 2026 12:44:09 +0530  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -216,7 +216,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -285,27 +285,36 @@
 
 ---
 
-### 31. [Recently Patched FortiWeb Vulnerability Comes Under Attack](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/)
+### 31. [Irregular Bags $200 Million at $1.5 Billion Valuation](https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/)
+
+**Source:** Security Week  
+**Published:** Thu, 17 Dec 2026 05:31:30 +0000  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 32. [Recently Patched FortiWeb Vulnerability Comes Under Attack](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 14:22:28 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142383, CVE-2025-64446  
+**CVEs:** CVE-2025-64446, CVE-2026-142383  
 **Categories:** Vulnerability  
 
 ---
 
-### 32. [Oracle Patches 797 Vulnerabilities With December 2026 CSPU](https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/)
+### 33. [Oracle Patches 797 Vulnerabilities With December 2026 CSPU](https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 13:05:45 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127507, CVE-2026-98432  
+**CVEs:** CVE-2026-98432, CVE-2026-127507  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
 
-### 33. [$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion](https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/)
+### 34. [$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion](https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 13:00:23 +0000  
@@ -314,7 +323,7 @@
 
 ---
 
-### 34. [Trend Micro Hacked via NemesIIS Vulnerability](https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/)
+### 35. [Trend Micro Hacked via NemesIIS Vulnerability](https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 12:30:20 +0000  
@@ -324,7 +333,7 @@
 
 ---
 
-### 35. [Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents](https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/)
+### 36. [Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents](https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 11:31:30 +0000  
@@ -333,7 +342,7 @@
 
 ---
 
-### 36. [Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks](https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/)
+### 37. [Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks](https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 11:18:31 +0000  
@@ -343,7 +352,7 @@
 
 ---
 
-### 37. [Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems](https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/)
+### 38. [Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems](https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 11:08:31 +0000  
@@ -352,7 +361,7 @@
 
 ---
 
-### 38. [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/)
+### 39. [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 09:30:43 +0000  
@@ -362,22 +371,13 @@
 
 ---
 
-### 39. [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/)
+### 40. [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/)
 
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 08:18:44 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-123890, CVE-2026-123903  
+**CVEs:** CVE-2026-123903, CVE-2026-123890  
 **Categories:** Vulnerability  
-
----
-
-### 40. [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/)
-
-**Source:** Security Week  
-**Published:** Tue, 15 Dec 2026 17:26:33 +0000  
-**Severity:** Low  
-**Categories:** Phishing, Supply Chain  
 
 ---
 
@@ -395,7 +395,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -425,7 +425,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122272, CVE-2026-118284, CVE-2026-122200, CVE-2026-130134, CVE-2026-139934, CVE-2026-116709, CVE-2026-122203, CVE-2026-144367, CVE-2026-122209, CVE-2026-145693, CVE-2026-128272, CVE-2026-144368, CVE-2026-125611  
+**CVEs:** CVE-2026-122200, CVE-2026-122203, CVE-2026-125611, CVE-2026-144368, CVE-2026-122209, CVE-2026-130134, CVE-2026-122272, CVE-2026-128272, CVE-2026-118284, CVE-2026-145693, CVE-2026-144367, CVE-2026-116709, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -644,7 +644,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
