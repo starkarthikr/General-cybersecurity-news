@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+    "analysis": {
+      "issue": "Explore more cybersecurity threats, emerging attack techniques, critical vulnerabilities, malware campaigns, AI-driven hacking and research",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
     "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "published": "Thu, 17 Dec 2026 20:25:00 +0530",
@@ -164,20 +182,39 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-    "published": "Thu, 17 Dec 2026 14:00:11 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+    "source": "Bleeping Computer",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
     "analysis": {
-      "issue": "TA393 targets UAE and Saudi organizations with credential phishing campaigns aimed at Microsoft and Apple accounts for suspected espionage",
+      "issue": "com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Phishing"
+        "Data Breach",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "analysis": {
+      "issue": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Supply Chain"
       ]
     }
   },
@@ -327,50 +364,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-    "published": "Thu, 17 Dec 2026 05:00:00 -0500",
-    "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-    "analysis": {
-      "issue": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "published": "Wed, 16 Dec 2026 20:34:34 -0500",
-    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-    "analysis": {
-      "issue": "Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "threat_categories": [
-        "Data Breach",
         "Vulnerability"
       ]
     }
@@ -428,8 +425,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-139934",
+        "CVE-2026-145693",
         "CVE-2026-42897"
       ],
       "threat_categories": [
@@ -570,6 +567,30 @@
   },
   {
     "source": "Security Week",
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+    "published": "Thu, 17 Dec 2026 18:35:51 +0000",
+    "summary": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The post <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">PHP Security Updates Resolve Critical Code Execution Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-150630",
+        "CVE-2026-150691",
+        "CVE-2026-151113",
+        "CVE-2026-151070",
+        "CVE-2026-128988"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "Redis Development Systems Hacked, Customer Data Exposed",
     "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
     "published": "Thu, 17 Dec 2026 14:41:17 +0000",
@@ -624,8 +645,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-105519",
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -667,10 +688,10 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-131527",
-        "CVE-2026-131525",
         "CVE-2026-131529",
         "CVE-2026-131524",
+        "CVE-2026-131525",
+        "CVE-2026-131527",
         "CVE-2026-131526"
       ],
       "threat_categories": [
@@ -710,8 +731,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142383",
-        "CVE-2025-64446"
+        "CVE-2025-64446",
+        "CVE-2026-142383"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -759,25 +780,22 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-    "published": "Wed, 16 Dec 2026 12:30:20 +0000",
-    "summary": "<p>Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.</p>\n<p>The post <a href=\"https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/\">Trend Micro Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "source": "Talos Blog",
+    "title": "Pour one out for our incident response friends",
+    "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+    "published": "Thu, 17 Dec 2026 19:00:00 GMT",
+    "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
     "analysis": {
-      "issue": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details",
+      "issue": "I can’t keep them straight anymore, even the joke websites, and odds are most you can’t either",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Critical",
-      "cves": [
-        "CVE-2026-142748"
-      ],
+      "cves": [],
       "threat_categories": [
         "Ransomware",
-        "Data Breach",
         "Vulnerability",
-        "Supply Chain"
+        "APT"
       ]
     }
   },
@@ -833,8 +851,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -854,8 +872,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -877,19 +895,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-144367",
+        "CVE-2026-122209",
         "CVE-2026-139934",
+        "CVE-2026-130134",
         "CVE-2026-122272",
         "CVE-2026-128272",
+        "CVE-2026-125611",
         "CVE-2026-122203",
-        "CVE-2026-144368",
-        "CVE-2026-144367",
-        "CVE-2026-116709",
-        "CVE-2026-145693",
-        "CVE-2026-122209",
-        "CVE-2026-130134",
-        "CVE-2026-122200",
         "CVE-2026-118284",
-        "CVE-2026-125611"
+        "CVE-2026-122200",
+        "CVE-2026-144368",
+        "CVE-2026-145693",
+        "CVE-2026-116709"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -965,24 +983,6 @@
       "cause": null,
       "timeline": null,
       "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "Talos Blog",
-    "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-    "link": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-    "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-    "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
-    "analysis": {
-      "issue": "Beginning in June 2026 and extending for several months, a collection of OpenAI models conducting internal training and evaluation tasks broke out of their containerized environments and accessed websites and databases via the public internet in ways",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
       "cves": [],
       "threat_categories": [
         "APT"
