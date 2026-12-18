@@ -1,6 +1,132 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+    "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+    "analysis": {
+      "issue": "Critical LiteLLM proxy flaws could let callers with any valid key gain full admin access and expose AI provider keys and other secrets",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
+    "analysis": {
+      "issue": "Suspected Iranian hackers use fake Atlantic Council and CBS News sites to host macOS and Windows backdoors capable of remote command execution",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+    "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+    "analysis": {
+      "issue": "Picus Attacker AI bypassed a guardrail and model defenses in three rounds, eliciting SQL injection instructions without executing the attack",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "published": "Fri, 18 Dec 2026 16:43:35 +0530",
+    "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
+    "analysis": {
+      "issue": "Apache Traffic Server fixes 39 vulnerabilities, including flaws that enable HTTP request smuggling and access control bypass",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+    "analysis": {
+      "issue": "CISA adds exploited PingAM, Barracuda ESG, and Drupal flaws to KEV as Barracuda confirms root access and persistence in attacks",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "published": "Fri, 18 Dec 2026 11:34:58 +0530",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
+    "analysis": {
+      "issue": "1Password reveals how a fake job interview and stolen GitHub token enabled an attacker to bypass code review and steal customer account records",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "published": "Fri, 18 Dec 2026 11:30:54 +0530",
+    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+    "analysis": {
+      "issue": "Acronis confirms targeted attacks exploiting two cPanel Backup plugin flaws that let local attackers with low privileges escalate access",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
     "published": "Fri, 18 Dec 2026 10:51:43 +0530",
@@ -39,10 +165,10 @@
   },
   {
     "source": "The Hacker News",
-    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
     "published": "Fri, 18 Dec 2026 10:48:19 +0530",
-    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
     "analysis": {
       "issue": "Broadcom releases updates for 13 VMware vulnerabilities, including four critical flaws that could allow attackers to execute code on the host",
       "solution": null,
@@ -56,19 +182,76 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "published": "Fri, 18 Dec 2026 01:18:21 +0530",
-    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+    "source": "Bleeping Computer",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
     "analysis": {
-      "issue": "js fixes CVE-2026-143945, a critical JSON",
+      "issue": "AI chatbots are the newest company spokespeople",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "published": "Fri, 18 Dec 2026 06:24:48 -0500",
+    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "analysis": {
+      "issue": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "threat_categories": [
+        "Vulnerability",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "published": "Fri, 18 Dec 2026 05:20:40 -0500",
+    "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+    "analysis": {
+      "issue": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "published": "Fri, 18 Dec 2026 04:16:32 -0500",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "analysis": {
+      "issue": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-143945"
+        "CVE-2026-152654"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -76,110 +259,22 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "published": "Fri, 18 Dec 2026 00:25:47 +0530",
-    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+    "source": "Bleeping Computer",
+    "title": "1Password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "published": "Fri, 18 Dec 2026 03:13:51 -0500",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
     "analysis": {
-      "issue": "Explore more cybersecurity threats, emerging attack techniques, critical vulnerabilities, malware campaigns, AI-driven hacking and research",
+      "issue": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Critical",
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
         "Malware"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-    "published": "Thu, 17 Dec 2026 20:25:00 +0530",
-    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-    "analysis": {
-      "issue": "PHP releases security updates for six vulnerabilities, including four potential remote code execution flaws and a privilege escalation bug",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "published": "Thu, 17 Dec 2026 20:19:19 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,",
-    "analysis": {
-      "issue": "Skill rotsquatting research shows AI agents at Fortune 500 firms downloaded placeholder packages, exposing a potential supply chain attack vector",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-    "published": "Thu, 17 Dec 2026 19:54:20 +0530",
-    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.\n\nEthereum's developers are",
-    "analysis": {
-      "issue": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-    "published": "Thu, 17 Dec 2026 19:21:19 +0530",
-    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.\n\nCandiru is an Israeli company that sells",
-    "analysis": {
-      "issue": "Citizen Lab linked a six-flaw WeChat Android exploit to Candiru and demonstrated code execution without the target accepting a friend request",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-    "published": "Thu, 17 Dec 2026 18:27:41 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-    "analysis": {
-      "issue": "Researchers uncover WebRTC payment card skimmers on Lowe's and eight other sites, with the number of affected shoppers unknown",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -273,104 +368,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "published": "Thu, 17 Dec 2026 10:01:11 -0500",
-    "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-    "analysis": {
-      "issue": "Roughly 22 hours passed between the first signs of NemesIIS exploitation on an IIS server and an attempt to encrypt it",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "threat_categories": [
-        "Ransomware",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-    "published": "Thu, 17 Dec 2026 09:27:54 -0500",
-    "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-    "analysis": {
-      "issue": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2026-120017"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "TikTok fined $2 bilion in Europe over addictive design",
-    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-    "published": "Thu, 17 Dec 2026 08:24:48 -0500",
-    "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-    "analysis": {
-      "issue": "The European Commission has fined TikTok a record €1",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-    "published": "Thu, 17 Dec 2026 07:21:42 -0500",
-    "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-    "analysis": {
-      "issue": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-    "published": "Thu, 17 Dec 2026 06:19:46 -0500",
-    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-    "analysis": {
-      "issue": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity vulnerability recently patched in the Windows HTTP",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
-      ],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -569,6 +566,173 @@
   },
   {
     "source": "Security Week",
+    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+    "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+    "published": "Fri, 18 Dec 2026 14:36:17 +0000",
+    "summary": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/\">In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-126533",
+        "CVE-2026-142748",
+        "CVE-2026-123007"
+      ],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "Malware",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Fake Job Interview Led to 1Password Data Breach",
+    "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "published": "Fri, 18 Dec 2026 14:31:09 +0000",
+    "summary": "<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p>\n<p>The post <a href=\"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/\">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Microsoft Security Scan Triggered Major Azure Outage",
+    "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+    "published": "Fri, 18 Dec 2026 12:53:57 +0000",
+    "summary": "<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/\">Microsoft Security Scan Triggered Major Azure Outage</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability",
+        "Phishing",
+        "DDoS"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+    "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+    "published": "Fri, 18 Dec 2026 12:20:42 +0000",
+    "summary": "<p>Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.</p>\n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/\">Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "published": "Fri, 18 Dec 2026 11:41:57 +0000",
+    "summary": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/\">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-80325",
+        "CVE-2026-133146",
+        "CVE-2026-80326"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "published": "Fri, 18 Dec 2026 11:04:15 +0000",
+    "summary": "<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.</p>\n<p>The post <a href=\"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/\">Second Anthropic-Found Drupal Flaw Comes Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-132165",
+        "CVE-2026-154269"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "published": "Fri, 18 Dec 2026 09:12:30 +0000",
+    "summary": "<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>\n<p>The post <a href=\"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-111560",
+        "CVE-2026-151754",
+        "CVE-2026-116606"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "published": "Fri, 18 Dec 2026 09:06:31 +0000",
+    "summary": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
     "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
     "published": "Thu, 17 Dec 2026 18:35:51 +0000",
@@ -581,8 +745,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-151113",
-        "CVE-2026-151070",
         "CVE-2026-150630",
+        "CVE-2026-151070",
         "CVE-2026-150691",
         "CVE-2026-128988"
       ],
@@ -609,175 +773,6 @@
         "Vulnerability",
         "APT",
         "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-    "published": "Thu, 17 Dec 2026 12:34:51 +0000",
-    "summary": "<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>\n<p>The post <a href=\"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/\">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-    "published": "Thu, 17 Dec 2026 11:53:15 +0000",
-    "summary": "<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/\">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Tracked as CVE-2026-145705, the HTTP",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748",
-        "CVE-2026-105519"
-      ],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-    "published": "Thu, 17 Dec 2026 10:54:33 +0000",
-    "summary": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability",
-        "Malware",
-        "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-    "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-    "published": "Thu, 17 Dec 2026 10:37:49 +0000",
-    "summary": "<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>\n<p>The post <a href=\"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-131525",
-        "CVE-2026-131526",
-        "CVE-2026-131524",
-        "CVE-2026-131529",
-        "CVE-2026-131527"
-      ],
-      "threat_categories": [
-        "Vulnerability",
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-    "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-    "published": "Thu, 17 Dec 2026 05:31:30 +0000",
-    "summary": "<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>\n<p>The post <a href=\"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/\">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-    "published": "Wed, 16 Dec 2026 14:22:28 +0000",
-    "summary": "<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>\n<p>The post <a href=\"https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/\">Recently Patched FortiWeb Vulnerability Comes Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2025-64446",
-        "CVE-2026-142383"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-    "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-    "published": "Wed, 16 Dec 2026 13:05:45 +0000",
-    "summary": "<p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p>\n<p>The post <a href=\"https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/\">Oracle Patches 797 Vulnerabilities With December 2026 CSPU</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-98432",
-        "CVE-2026-127507"
-      ],
-      "threat_categories": [
-        "Vulnerability",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-    "published": "Wed, 16 Dec 2026 13:00:23 +0000",
-    "summary": "<p>The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.</p>\n<p>The post <a href=\"https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/\">$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The data security company has raised $2",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "APT"
       ]
     }
   },
@@ -832,8 +827,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -874,8 +869,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -897,19 +892,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122200",
-        "CVE-2026-122272",
-        "CVE-2026-145693",
-        "CVE-2026-118284",
-        "CVE-2026-139934",
-        "CVE-2026-144368",
-        "CVE-2026-130134",
-        "CVE-2026-122209",
         "CVE-2026-144367",
-        "CVE-2026-122203",
+        "CVE-2026-130134",
+        "CVE-2026-145693",
         "CVE-2026-116709",
+        "CVE-2026-122203",
+        "CVE-2026-128272",
+        "CVE-2026-139934",
         "CVE-2026-125611",
-        "CVE-2026-128272"
+        "CVE-2026-122272",
+        "CVE-2026-122200",
+        "CVE-2026-144368",
+        "CVE-2026-122209",
+        "CVE-2026-118284"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -988,6 +983,24 @@
       "cves": [],
       "threat_categories": [
         "APT"
+      ]
+    }
+  },
+  {
+    "source": "Recorded Future",
+    "title": "How to Build a Threat Actor Profile for Your Organization",
+    "link": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "summary": "Learn how to build a threat actor profile for your organization, from data collection to tracking, attribution signals, and operational use cases.",
+    "analysis": {
+      "issue": "Learn how to build a threat actor profile for your organization, from data collection to tracking, attribution signals, and operational use cases",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
       ]
     }
   },
@@ -1134,24 +1147,6 @@
     "summary": "Learn what a threat intelligence analyst does, the skills needed, salary considerations, and common career paths for security professionals.",
     "analysis": {
       "issue": "Learn what a threat intelligence analyst does, the skills needed, salary considerations, and common career paths for security professionals",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Recorded Future",
-    "title": "Quantum Risk: What Security Leaders Need to Know",
-    "link": "https://www.recordedfuture.com/research/post-quantum-cryptography-migration",
-    "published": "Thu, 03 Dec 2026 00:00:00 GMT",
-    "summary": "Discover essential quantum risk insights for security leaders, including PQC migration timelines, key cryptographic threats, and strategic mitigations.",
-    "analysis": {
-      "issue": "Discover essential quantum risk insights for security leaders, including PQC migration timelines, key cryptographic threats, and strategic mitigations",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -1360,6 +1355,25 @@
   },
   {
     "source": "Malwarebytes",
+    "title": "Booking.com data breach puts customers’ passports and IDs at risk",
+    "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+    "published": "Fri, 18 Dec 2026 15:02:26 GMT",
+    "summary": "A breach at an identity verification provider used by Booking.com may have exposed customers’ identity documents and photos.",
+    "analysis": {
+      "issue": "In notifications sent to affected customers, Booking",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
     "title": "US states sue AI giants to force stronger safety measures",
     "link": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
     "published": "Thu, 17 Dec 2026 15:38:00 GMT",
@@ -1521,25 +1535,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Out There: See what a scammer can do with your exposed information",
-    "link": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
-    "published": "Tue, 15 Dec 2026 13:45:00 GMT",
-    "summary": "Scammers use personal data found online to make their messages feel real. Try Malwarebytes Out There to see what it could look like for you.",
-    "analysis": {
-      "issue": "Your personal information can wind up in all sorts of places",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Malware"
       ]
     }
   },
