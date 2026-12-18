@@ -1,10 +1,38 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-18 04:48:30 UTC
+**Last Updated:** 2026-12-18 05:46:06 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
+### 1. [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 18 Dec 2026 10:51:43 +0530  
+**Severity:** Critical  
+**CVEs:** CVE-2026-138442  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 18 Dec 2026 10:51:26 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 3. [Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 18 Dec 2026 10:48:19 +0530  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 4. [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 01:18:21 +0530  
@@ -14,7 +42,7 @@
 
 ---
 
-### 2. [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
+### 5. [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 00:25:47 +0530  
@@ -23,7 +51,7 @@
 
 ---
 
-### 3. [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)
+### 6. [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 20:25:00 +0530  
@@ -32,7 +60,7 @@
 
 ---
 
-### 4. [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
+### 7. [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 20:19:19 +0530  
@@ -41,7 +69,7 @@
 
 ---
 
-### 5. [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
+### 8. [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 19:54:20 +0530  
@@ -50,7 +78,7 @@
 
 ---
 
-### 6. [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
+### 9. [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 19:21:19 +0530  
@@ -59,38 +87,11 @@
 
 ---
 
-### 7. [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
+### 10. [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 18:27:41 +0530  
 **Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 8. [When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 17 Dec 2026 18:10:00 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 9. [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 17 Dec 2026 17:00:39 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 17 Dec 2026 14:17:35 +0530  
-**Severity:** Critical  
 **Categories:** General Security  
 
 ---
@@ -212,7 +213,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -286,7 +287,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 18:35:51 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-151113, CVE-2026-150691, CVE-2026-151070, CVE-2026-128988, CVE-2026-150630  
+**CVEs:** CVE-2026-151113, CVE-2026-151070, CVE-2026-150630, CVE-2026-150691, CVE-2026-128988  
 **Categories:** Vulnerability  
 
 ---
@@ -315,7 +316,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 11:53:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-145705, CVE-2026-142748, CVE-2026-105519  
 **Categories:** Data Breach, Vulnerability  
 
 ---
@@ -334,7 +335,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 10:37:49 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-131524, CVE-2026-131527, CVE-2026-131526, CVE-2026-131525, CVE-2026-131529  
+**CVEs:** CVE-2026-131525, CVE-2026-131526, CVE-2026-131524, CVE-2026-131529, CVE-2026-131527  
 **Categories:** Vulnerability, APT  
 
 ---
@@ -363,7 +364,7 @@
 **Source:** Security Week  
 **Published:** Wed, 16 Dec 2026 13:05:45 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127507, CVE-2026-98432  
+**CVEs:** CVE-2026-98432, CVE-2026-127507  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -400,7 +401,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -410,7 +411,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -430,7 +431,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-118284, CVE-2026-145693, CVE-2026-122209, CVE-2026-144367, CVE-2026-116709, CVE-2026-122200, CVE-2026-128272, CVE-2026-125611, CVE-2026-122203, CVE-2026-144368, CVE-2026-122272, CVE-2026-130134  
+**CVEs:** CVE-2026-122200, CVE-2026-122272, CVE-2026-145693, CVE-2026-118284, CVE-2026-139934, CVE-2026-144368, CVE-2026-130134, CVE-2026-122209, CVE-2026-144367, CVE-2026-122203, CVE-2026-116709, CVE-2026-125611, CVE-2026-128272  
 **Categories:** Vulnerability  
 
 ---
