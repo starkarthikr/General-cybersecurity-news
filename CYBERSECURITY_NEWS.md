@@ -1,10 +1,20 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-17 20:42:12 UTC
+**Last Updated:** 2026-12-18 04:48:30 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
+### 1. [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 18 Dec 2026 01:18:21 +0530  
+**Severity:** Critical  
+**CVEs:** CVE-2026-143945  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 00:25:47 +0530  
@@ -13,7 +23,7 @@
 
 ---
 
-### 2. [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)
+### 3. [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 20:25:00 +0530  
@@ -22,7 +32,7 @@
 
 ---
 
-### 3. [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
+### 4. [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 20:19:19 +0530  
@@ -31,7 +41,7 @@
 
 ---
 
-### 4. [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
+### 5. [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 19:54:20 +0530  
@@ -40,7 +50,7 @@
 
 ---
 
-### 5. [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
+### 6. [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 19:21:19 +0530  
@@ -49,7 +59,7 @@
 
 ---
 
-### 6. [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
+### 7. [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 18:27:41 +0530  
@@ -58,7 +68,7 @@
 
 ---
 
-### 7. [When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
+### 8. [When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 18:10:00 +0530  
@@ -67,7 +77,7 @@
 
 ---
 
-### 8. [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
+### 9. [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 17:00:39 +0530  
@@ -76,22 +86,12 @@
 
 ---
 
-### 9. [To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
+### 10. [To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 17 Dec 2026 14:17:35 +0530  
 **Severity:** Critical  
 **Categories:** General Security  
-
----
-
-### 10. [Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 17 Dec 2026 14:06:28 +0530  
-**Severity:** Critical  
-**CVEs:** CVE-2026-151754  
-**Categories:** Vulnerability  
 
 ---
 
@@ -184,7 +184,7 @@
 **Source:** Bleeping Computer  
 **Published:** Thu, 17 Dec 2026 06:19:46 -0500  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -212,7 +212,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -286,7 +286,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 18:35:51 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-150630, CVE-2026-150691, CVE-2026-151113, CVE-2026-151070, CVE-2026-128988  
+**CVEs:** CVE-2026-151113, CVE-2026-150691, CVE-2026-151070, CVE-2026-128988, CVE-2026-150630  
 **Categories:** Vulnerability  
 
 ---
@@ -315,7 +315,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 11:53:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-105519, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability  
 
 ---
@@ -334,7 +334,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 10:37:49 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-131529, CVE-2026-131524, CVE-2026-131525, CVE-2026-131527, CVE-2026-131526  
+**CVEs:** CVE-2026-131524, CVE-2026-131527, CVE-2026-131526, CVE-2026-131525, CVE-2026-131529  
 **Categories:** Vulnerability, APT  
 
 ---
@@ -420,7 +420,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -430,7 +430,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144367, CVE-2026-122209, CVE-2026-139934, CVE-2026-130134, CVE-2026-122272, CVE-2026-128272, CVE-2026-125611, CVE-2026-122203, CVE-2026-118284, CVE-2026-122200, CVE-2026-144368, CVE-2026-145693, CVE-2026-116709  
+**CVEs:** CVE-2026-139934, CVE-2026-118284, CVE-2026-145693, CVE-2026-122209, CVE-2026-144367, CVE-2026-116709, CVE-2026-122200, CVE-2026-128272, CVE-2026-125611, CVE-2026-122203, CVE-2026-144368, CVE-2026-122272, CVE-2026-130134  
 **Categories:** Vulnerability  
 
 ---
@@ -872,35 +872,35 @@
 
 ---
 
-### 96. [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
+### 96. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Tycon Systems TPDIN-SC48-20](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09)
+### 97. [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [OFFIS DCMTK](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01)
+### 98. [Tycon Systems TPDIN-SC48-20](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [Netis Systems MW5360](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06)
+### 99. [OFFIS DCMTK](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 100. [Oxford Instruments Imaris Viewer](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02)
+### 100. [Netis Systems MW5360](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
