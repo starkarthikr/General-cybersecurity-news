@@ -424,8 +424,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-145693",
+        "CVE-2026-42897",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -577,8 +577,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-126533",
         "CVE-2026-142748",
+        "CVE-2026-126533",
         "CVE-2026-123007"
       ],
       "threat_categories": [
@@ -660,8 +660,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-80325",
-        "CVE-2026-133146",
-        "CVE-2026-80326"
+        "CVE-2026-80326",
+        "CVE-2026-133146"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -681,8 +681,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-154269"
+        "CVE-2026-154269",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -702,9 +702,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-111560",
+        "CVE-2026-116606",
         "CVE-2026-151754",
-        "CVE-2026-116606"
+        "CVE-2026-111560"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -744,11 +744,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-151113",
-        "CVE-2026-150630",
-        "CVE-2026-151070",
         "CVE-2026-150691",
-        "CVE-2026-128988"
+        "CVE-2026-151113",
+        "CVE-2026-128988",
+        "CVE-2026-150630",
+        "CVE-2026-151070"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -827,8 +827,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -892,19 +892,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-122272",
+        "CVE-2026-118284",
+        "CVE-2026-116709",
         "CVE-2026-144367",
         "CVE-2026-130134",
-        "CVE-2026-145693",
-        "CVE-2026-116709",
-        "CVE-2026-122203",
         "CVE-2026-128272",
-        "CVE-2026-139934",
         "CVE-2026-125611",
-        "CVE-2026-122272",
-        "CVE-2026-122200",
-        "CVE-2026-144368",
+        "CVE-2026-122203",
+        "CVE-2026-145693",
         "CVE-2026-122209",
-        "CVE-2026-118284"
+        "CVE-2026-144368",
+        "CVE-2026-139934",
+        "CVE-2026-122200"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1355,6 +1355,27 @@
   },
   {
     "source": "Malwarebytes",
+    "title": "A not-so-secret key exposed every Govee smart device on the planet",
+    "link": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+    "published": "Fri, 18 Dec 2026 17:10:47 GMT",
+    "summary": "From smart lights to kettles and water timers, 37.6 million Govee devices were vulnerable to remote takeover.",
+    "analysis": {
+      "issue": "A security researcher says he could have taken over every Govee smart device in the world",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-127226",
+        "CVE-2026-127225"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
     "title": "Booking.com data breach puts customers’ passports and IDs at risk",
     "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
     "published": "Fri, 18 Dec 2026 15:02:26 GMT",
@@ -1514,24 +1535,6 @@
       "cause": null,
       "timeline": null,
       "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Why you shouldn’t leave kids alone with AI chatbots",
-    "link": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
-    "published": "Tue, 15 Dec 2026 16:08:53 GMT",
-    "summary": "A family says their 9-year-old followed a YouTube ad to a chatbot, asked it to play Candy Land, and got sexually explicit replies.",
-    "analysis": {
-      "issue": "A lawsuit filed this week in Los Angeles shows how fast a child’s chat with an AI can go wrong",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
       "cves": [],
       "threat_categories": [
         "General Security"

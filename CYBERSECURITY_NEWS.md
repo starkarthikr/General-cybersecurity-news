@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-18 15:13:00 UTC
+**Last Updated:** 2026-12-18 17:34:28 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -211,7 +211,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -285,7 +285,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 14:36:17 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-126533, CVE-2026-142748, CVE-2026-123007  
+**CVEs:** CVE-2026-142748, CVE-2026-126533, CVE-2026-123007  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
@@ -322,7 +322,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 11:41:57 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-80325, CVE-2026-133146, CVE-2026-80326  
+**CVEs:** CVE-2026-80325, CVE-2026-80326, CVE-2026-133146  
 **Categories:** Vulnerability  
 
 ---
@@ -332,7 +332,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 11:04:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-154269  
+**CVEs:** CVE-2026-154269, CVE-2026-132165  
 **Categories:** Vulnerability  
 
 ---
@@ -342,7 +342,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 09:12:30 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-111560, CVE-2026-151754, CVE-2026-116606  
+**CVEs:** CVE-2026-116606, CVE-2026-151754, CVE-2026-111560  
 **Categories:** Vulnerability  
 
 ---
@@ -362,7 +362,7 @@
 **Source:** Security Week  
 **Published:** Thu, 17 Dec 2026 18:35:51 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-151113, CVE-2026-150630, CVE-2026-151070, CVE-2026-150691, CVE-2026-128988  
+**CVEs:** CVE-2026-150691, CVE-2026-151113, CVE-2026-128988, CVE-2026-150630, CVE-2026-151070  
 **Categories:** Vulnerability  
 
 ---
@@ -399,7 +399,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -429,7 +429,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144367, CVE-2026-130134, CVE-2026-145693, CVE-2026-116709, CVE-2026-122203, CVE-2026-128272, CVE-2026-139934, CVE-2026-125611, CVE-2026-122272, CVE-2026-122200, CVE-2026-144368, CVE-2026-122209, CVE-2026-118284  
+**CVEs:** CVE-2026-122272, CVE-2026-118284, CVE-2026-116709, CVE-2026-144367, CVE-2026-130134, CVE-2026-128272, CVE-2026-125611, CVE-2026-122203, CVE-2026-145693, CVE-2026-122209, CVE-2026-144368, CVE-2026-139934, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -654,7 +654,17 @@
 
 ---
 
-### 71. [Booking.com data breach puts customers’ passports and IDs at risk](https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk)
+### 71. [A not-so-secret key exposed every Govee smart device on the planet](https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet)
+
+**Source:** Malwarebytes  
+**Published:** Fri, 18 Dec 2026 17:10:47 GMT  
+**Severity:** Critical  
+**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**Categories:** Vulnerability  
+
+---
+
+### 72. [Booking.com data breach puts customers’ passports and IDs at risk](https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk)
 
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 15:02:26 GMT  
@@ -663,7 +673,7 @@
 
 ---
 
-### 72. [US states sue AI giants to force stronger safety measures](https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures)
+### 73. [US states sue AI giants to force stronger safety measures](https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 17 Dec 2026 15:38:00 GMT  
@@ -672,7 +682,7 @@
 
 ---
 
-### 73. [Holiday shopping? Don’t let scammers spoil the fun](https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun)
+### 74. [Holiday shopping? Don’t let scammers spoil the fun](https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 17 Dec 2026 13:45:00 GMT  
@@ -681,7 +691,7 @@
 
 ---
 
-### 74. [Warning: Scammers plan a wave of fake bank calls this Christmas](https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas)
+### 75. [Warning: Scammers plan a wave of fake bank calls this Christmas](https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 17 Dec 2026 12:40:14 GMT  
@@ -690,7 +700,7 @@
 
 ---
 
-### 75. [WhatsApp scammers exploit stolen Hostelworld booking details](https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details)
+### 76. [WhatsApp scammers exploit stolen Hostelworld booking details](https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 17 Dec 2026 11:51:00 GMT  
@@ -699,7 +709,7 @@
 
 ---
 
-### 76. [Your private conversation could end up on someone else’s Apple Watch](https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch)
+### 77. [Your private conversation could end up on someone else’s Apple Watch](https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 17 Dec 2026 11:21:02 GMT  
@@ -708,7 +718,7 @@
 
 ---
 
-### 77. [Inside the AI deepfake tool that turns your photos into nudes](https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes)
+### 78. [Inside the AI deepfake tool that turns your photos into nudes](https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 17 Dec 2026 09:25:03 GMT  
@@ -717,7 +727,7 @@
 
 ---
 
-### 78. [Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps](https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps)
+### 79. [Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps](https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 16 Dec 2026 15:20:08 GMT  
@@ -726,20 +736,11 @@
 
 ---
 
-### 79. [Chrome update fixes 236 security flaws, 22 of them critical](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical)
+### 80. [Chrome update fixes 236 security flaws, 22 of them critical](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 16 Dec 2026 11:53:19 GMT  
 **Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 80. [Why you shouldn’t leave kids alone with AI chatbots](https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots)
-
-**Source:** Malwarebytes  
-**Published:** Tue, 15 Dec 2026 16:08:53 GMT  
-**Severity:** Low  
 **Categories:** General Security  
 
 ---
