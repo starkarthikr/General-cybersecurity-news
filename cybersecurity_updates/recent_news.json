@@ -1,6 +1,60 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+    "analysis": {
+      "issue": "Google Project Zero triggered a critical Linux TCP flaw on a modified kernel without MPTCP, showing that disabling MPTCP is not a complete defense",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "published": "Sat, 19 Dec 2026 12:27:04 +0530",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as",
+    "analysis": {
+      "issue": "Five fake Meta Muse iOS apps evade Apple’s app review and steal Facebook sessions, enabling account takeovers despite two-factor authentication",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+    "analysis": {
+      "issue": "CISA flags two actively exploited Acronis Backup plugin flaws that allow local privilege escalation on Linux systems running cPanel and WHM",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
     "published": "Fri, 18 Dec 2026 23:15:31 +0530",
@@ -120,62 +174,6 @@
       "timeline": null,
       "severity": "Low",
       "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-    "published": "Fri, 18 Dec 2026 11:34:58 +0530",
-    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
-    "analysis": {
-      "issue": "1Password reveals how a fake job interview and stolen GitHub token enabled an attacker to bypass code review and steal customer account records",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-    "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-    "analysis": {
-      "issue": "Acronis confirms targeted attacks exploiting two cPanel Backup plugin flaws that let local attackers with low privileges escalate access",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "published": "Fri, 18 Dec 2026 10:51:43 +0530",
-    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
-    "analysis": {
-      "issue": "ServiceNow patches CVE-2026-138442, a critical sandbox escape flaw enabling unauthenticated code execution, after detecting limited exploitation",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-138442"
-      ],
       "threat_categories": [
         "Vulnerability"
       ]
@@ -423,9 +421,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-139934",
-        "CVE-2026-42897"
+        "CVE-2026-42897",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -565,6 +563,46 @@
   },
   {
     "source": "Security Week",
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "published": "Sat, 19 Dec 2026 12:58:06 +0000",
+    "summary": "<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/\">Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-152070",
+        "CVE-2026-87887",
+        "CVE-2026-152079"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "published": "Sat, 19 Dec 2026 12:24:27 +0000",
+    "summary": "<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/\">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
     "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
     "published": "Fri, 18 Dec 2026 14:36:17 +0000",
@@ -576,9 +614,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-123007",
+        "CVE-2026-142748",
         "CVE-2026-126533",
-        "CVE-2026-142748"
+        "CVE-2026-123007"
       ],
       "threat_categories": [
         "Data Breach",
@@ -658,9 +696,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-80325",
         "CVE-2026-133146",
-        "CVE-2026-80326",
-        "CVE-2026-80325"
+        "CVE-2026-80326"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -731,51 +769,6 @@
     }
   },
   {
-    "source": "Security Week",
-    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-    "published": "Thu, 17 Dec 2026 18:35:51 +0000",
-    "summary": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The post <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">PHP Security Updates Resolve Critical Code Execution Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-151070",
-        "CVE-2026-128988",
-        "CVE-2026-150691",
-        "CVE-2026-150630",
-        "CVE-2026-151113"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Redis Development Systems Hacked, Customer Data Exposed",
-    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-    "published": "Thu, 17 Dec 2026 14:41:17 +0000",
-    "summary": "<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>\n<p>The post <a href=\"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/\">Redis Development Systems Hacked, Customer Data Exposed</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability",
-        "APT",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
     "source": "Talos Blog",
     "title": "Pour one out for our incident response friends",
     "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
@@ -826,8 +819,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -847,8 +840,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -868,8 +861,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -891,19 +884,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-116709",
-        "CVE-2026-144367",
+        "CVE-2026-125611",
+        "CVE-2026-122272",
         "CVE-2026-122209",
         "CVE-2026-128272",
-        "CVE-2026-145693",
-        "CVE-2026-139934",
-        "CVE-2026-130134",
-        "CVE-2026-122203",
-        "CVE-2026-122272",
         "CVE-2026-144368",
-        "CVE-2026-122200",
+        "CVE-2026-145693",
         "CVE-2026-118284",
-        "CVE-2026-125611"
+        "CVE-2026-122200",
+        "CVE-2026-116709",
+        "CVE-2026-122203",
+        "CVE-2026-144367",
+        "CVE-2026-130134",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1637,7 +1630,18 @@
     "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
     "published": "Dec 09, 2026 00:00:00-0600",
-    "summary": ""
+    "summary": "",
+    "analysis": {
+      "issue": "CrowdStrike has been named a Market Shaper in the inaugural Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026, positioned in the upper-right quadrant in an assessment of 30 providers",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
   },
   {
     "source": "Crowdstrike Blog",

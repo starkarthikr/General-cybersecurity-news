@@ -1,10 +1,37 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-19 05:36:35 UTC
+**Last Updated:** 2026-12-19 14:28:52 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+### 1. [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 19 Dec 2026 12:53:54 +0530  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 2. [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 19 Dec 2026 12:27:04 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 19 Dec 2026 12:19:06 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 4. [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 23:15:31 +0530  
@@ -13,7 +40,7 @@
 
 ---
 
-### 2. [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
+### 5. [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 23:14:35 +0530  
@@ -22,7 +49,7 @@
 
 ---
 
-### 3. [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+### 6. [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 17:32:23 +0530  
@@ -31,7 +58,7 @@
 
 ---
 
-### 4. [Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
+### 7. [Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 17:07:38 +0530  
@@ -40,7 +67,7 @@
 
 ---
 
-### 5. [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
+### 8. [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 16:55:19 +0530  
@@ -49,7 +76,7 @@
 
 ---
 
-### 6. [Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
+### 9. [Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 16:43:35 +0530  
@@ -58,39 +85,11 @@
 
 ---
 
-### 7. [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+### 10. [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 18 Dec 2026 14:26:08 +0530  
 **Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 8. [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 18 Dec 2026 11:34:58 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 9. [Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 18 Dec 2026 11:30:54 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 10. [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 18 Dec 2026 10:51:43 +0530  
-**Severity:** Critical  
-**CVEs:** CVE-2026-138442  
 **Categories:** Vulnerability  
 
 ---
@@ -210,7 +209,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -279,17 +278,36 @@
 
 ---
 
-### 31. [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
+### 31. [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
+
+**Source:** Security Week  
+**Published:** Sat, 19 Dec 2026 12:58:06 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-152070, CVE-2026-87887, CVE-2026-152079  
+**Categories:** Vulnerability  
+
+---
+
+### 32. [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
+
+**Source:** Security Week  
+**Published:** Sat, 19 Dec 2026 12:24:27 +0000  
+**Severity:** Critical  
+**Categories:** Malware  
+
+---
+
+### 33. [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 14:36:17 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-123007, CVE-2026-126533, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-126533, CVE-2026-123007  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
 
-### 32. [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
+### 34. [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 14:31:09 +0000  
@@ -298,7 +316,7 @@
 
 ---
 
-### 33. [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
+### 35. [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 12:53:57 +0000  
@@ -307,7 +325,7 @@
 
 ---
 
-### 34. [Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)
+### 36. [Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 12:20:42 +0000  
@@ -316,17 +334,17 @@
 
 ---
 
-### 35. [Critical Ping Identity Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
+### 37. [Critical Ping Identity Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 11:41:57 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133146, CVE-2026-80326, CVE-2026-80325  
+**CVEs:** CVE-2026-80325, CVE-2026-133146, CVE-2026-80326  
 **Categories:** Vulnerability  
 
 ---
 
-### 36. [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/)
+### 38. [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 11:04:15 +0000  
@@ -336,7 +354,7 @@
 
 ---
 
-### 37. [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/)
+### 39. [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 09:12:30 +0000  
@@ -346,32 +364,13 @@
 
 ---
 
-### 38. [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)
+### 40. [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)
 
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 09:06:31 +0000  
 **Severity:** Critical  
 **CVEs:** CVE-2026-152654  
 **Categories:** Vulnerability  
-
----
-
-### 39. [PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/)
-
-**Source:** Security Week  
-**Published:** Thu, 17 Dec 2026 18:35:51 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-151070, CVE-2026-128988, CVE-2026-150691, CVE-2026-150630, CVE-2026-151113  
-**Categories:** Vulnerability  
-
----
-
-### 40. [Redis Development Systems Hacked, Customer Data Exposed](https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/)
-
-**Source:** Security Week  
-**Published:** Thu, 17 Dec 2026 14:41:17 +0000  
-**Severity:** Low  
-**Categories:** Data Breach, Vulnerability, APT, Supply Chain  
 
 ---
 
@@ -398,7 +397,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -408,7 +407,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -418,7 +417,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -428,7 +427,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-116709, CVE-2026-144367, CVE-2026-122209, CVE-2026-128272, CVE-2026-145693, CVE-2026-139934, CVE-2026-130134, CVE-2026-122203, CVE-2026-122272, CVE-2026-144368, CVE-2026-122200, CVE-2026-118284, CVE-2026-125611  
+**CVEs:** CVE-2026-125611, CVE-2026-122272, CVE-2026-122209, CVE-2026-128272, CVE-2026-144368, CVE-2026-145693, CVE-2026-118284, CVE-2026-122200, CVE-2026-116709, CVE-2026-122203, CVE-2026-144367, CVE-2026-130134, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -794,6 +793,8 @@
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
+**Severity:** Low  
+**Categories:** General Security  
 
 ---
 
