@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-19 16:49:19 UTC
+**Last Updated:** 2026-12-19 19:56:09 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,7 +94,7 @@
 
 ---
 
-### 11. [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)
+### 11. [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 19 Dec 2026 10:26:32 -0500  
@@ -209,7 +209,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -283,7 +283,7 @@
 **Source:** Security Week  
 **Published:** Sat, 19 Dec 2026 12:58:06 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-87887, CVE-2026-152079, CVE-2026-152070  
+**CVEs:** CVE-2026-87887, CVE-2026-152070, CVE-2026-152079  
 **Categories:** Vulnerability  
 
 ---
@@ -302,7 +302,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 14:36:17 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-126533, CVE-2026-142748, CVE-2026-123007  
+**CVEs:** CVE-2026-123007, CVE-2026-142748, CVE-2026-126533  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
@@ -359,7 +359,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 09:12:30 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-111560, CVE-2026-151754, CVE-2026-116606  
+**CVEs:** CVE-2026-111560, CVE-2026-116606, CVE-2026-151754  
 **Categories:** Vulnerability  
 
 ---
@@ -427,7 +427,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122272, CVE-2026-122209, CVE-2026-118284, CVE-2026-144367, CVE-2026-122200, CVE-2026-125611, CVE-2026-128272, CVE-2026-116709, CVE-2026-145693, CVE-2026-122203, CVE-2026-130134, CVE-2026-139934, CVE-2026-144368  
+**CVEs:** CVE-2026-122203, CVE-2026-118284, CVE-2026-144368, CVE-2026-128272, CVE-2026-122200, CVE-2026-116709, CVE-2026-130134, CVE-2026-122272, CVE-2026-145693, CVE-2026-125611, CVE-2026-144367, CVE-2026-139934, CVE-2026-122209  
 **Categories:** Vulnerability  
 
 ---
@@ -657,7 +657,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**CVEs:** CVE-2026-127225, CVE-2026-127226  
 **Categories:** Vulnerability  
 
 ---
