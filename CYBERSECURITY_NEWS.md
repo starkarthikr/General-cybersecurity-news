@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-20 04:28:51 UTC
+**Last Updated:** 2026-12-20 05:30:03 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -283,7 +283,7 @@
 **Source:** Security Week  
 **Published:** Sat, 19 Dec 2026 12:58:06 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-152070, CVE-2026-87887, CVE-2026-152079  
+**CVEs:** CVE-2026-87887, CVE-2026-152070, CVE-2026-152079  
 **Categories:** Vulnerability  
 
 ---
@@ -339,7 +339,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 11:41:57 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-80325, CVE-2026-80326, CVE-2026-133146  
+**CVEs:** CVE-2026-80326, CVE-2026-80325, CVE-2026-133146  
 **Categories:** Vulnerability  
 
 ---
@@ -397,7 +397,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -427,7 +427,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144368, CVE-2026-128272, CVE-2026-125611, CVE-2026-122203, CVE-2026-145693, CVE-2026-139934, CVE-2026-130134, CVE-2026-144367, CVE-2026-122200, CVE-2026-118284, CVE-2026-122209, CVE-2026-122272, CVE-2026-116709  
+**CVEs:** CVE-2026-130134, CVE-2026-122209, CVE-2026-122200, CVE-2026-122272, CVE-2026-128272, CVE-2026-125611, CVE-2026-145693, CVE-2026-144368, CVE-2026-116709, CVE-2026-144367, CVE-2026-122203, CVE-2026-118284, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -657,7 +657,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**CVEs:** CVE-2026-127225, CVE-2026-127226  
 **Categories:** Vulnerability  
 
 ---
