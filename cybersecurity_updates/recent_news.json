@@ -181,6 +181,24 @@
   },
   {
     "source": "Bleeping Computer",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "published": "Sun, 20 Dec 2026 10:26:44 -0500",
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+    "analysis": {
+      "issue": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "published": "Sat, 19 Dec 2026 10:26:32 -0500",
@@ -346,26 +364,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "published": "Fri, 18 Dec 2026 04:16:32 -0500",
-    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-    "analysis": {
-      "issue": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-152654"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -418,9 +416,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
         "CVE-2026-145693",
-        "CVE-2026-42897"
+        "CVE-2026-42897",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -571,16 +569,16 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-155121",
-        "CVE-2026-146859",
-        "CVE-2026-146857",
-        "CVE-2026-155120",
+        "CVE-2026-155111",
         "CVE-2026-146879",
-        "CVE-2026-146868",
         "CVE-2026-155117",
-        "CVE-2026-146888",
+        "CVE-2026-155120",
+        "CVE-2026-146868",
         "CVE-2026-155112",
-        "CVE-2026-155111"
+        "CVE-2026-146888",
+        "CVE-2026-146857",
+        "CVE-2026-155121",
+        "CVE-2026-146859"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -640,9 +638,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-123007",
         "CVE-2026-142748",
-        "CVE-2026-126533",
-        "CVE-2026-123007"
+        "CVE-2026-126533"
       ],
       "threat_categories": [
         "Data Breach",
@@ -722,9 +720,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-133146",
         "CVE-2026-80326",
-        "CVE-2026-80325",
-        "CVE-2026-133146"
+        "CVE-2026-80325"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -765,8 +763,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-111560",
         "CVE-2026-151754",
+        "CVE-2026-111560",
         "CVE-2026-116606"
       ],
       "threat_categories": [
@@ -825,8 +823,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -890,19 +888,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-145693",
+        "CVE-2026-125611",
         "CVE-2026-122203",
         "CVE-2026-144367",
+        "CVE-2026-122272",
+        "CVE-2026-122209",
         "CVE-2026-128272",
         "CVE-2026-144368",
-        "CVE-2026-122209",
-        "CVE-2026-125611",
+        "CVE-2026-139934",
         "CVE-2026-116709",
-        "CVE-2026-145693",
-        "CVE-2026-122272",
-        "CVE-2026-130134",
-        "CVE-2026-122200",
         "CVE-2026-118284",
-        "CVE-2026-139934"
+        "CVE-2026-130134",
+        "CVE-2026-122200"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1322,8 +1320,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",

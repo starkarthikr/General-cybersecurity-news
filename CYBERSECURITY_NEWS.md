@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-20 14:44:13 UTC
+**Last Updated:** 2026-12-20 17:04:58 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,7 +94,16 @@
 
 ---
 
-### 11. [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+### 11. [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 20 Dec 2026 10:26:44 -0500  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 12. [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 19 Dec 2026 10:26:32 -0500  
@@ -103,7 +112,7 @@
 
 ---
 
-### 12. [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+### 13. [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 19 Dec 2026 10:17:34 -0500  
@@ -112,7 +121,7 @@
 
 ---
 
-### 13. [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+### 14. [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 17:41:27 -0500  
@@ -121,7 +130,7 @@
 
 ---
 
-### 14. [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
+### 15. [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 16:11:31 -0500  
@@ -130,7 +139,7 @@
 
 ---
 
-### 15. [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)
+### 16. [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 15:12:09 -0500  
@@ -139,7 +148,7 @@
 
 ---
 
-### 16. [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
+### 17. [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 14:54:51 -0500  
@@ -148,7 +157,7 @@
 
 ---
 
-### 17. [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)
+### 18. [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 10:00:10 -0500  
@@ -157,7 +166,7 @@
 
 ---
 
-### 18. [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
+### 19. [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 06:24:48 -0500  
@@ -167,22 +176,12 @@
 
 ---
 
-### 19. [Deloitte data breach exposed info of nearly 390,000 employees](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+### 20. [Deloitte data breach exposed info of nearly 390,000 employees](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 18 Dec 2026 05:20:40 -0500  
 **Severity:** Low  
 **Categories:** Data Breach  
-
----
-
-### 20. [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 18 Dec 2026 04:16:32 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-152654  
-**Categories:** Vulnerability  
 
 ---
 
@@ -209,7 +208,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
+**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -283,7 +282,7 @@
 **Source:** Security Week  
 **Published:** Sun, 20 Dec 2026 11:00:00 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-155121, CVE-2026-146859, CVE-2026-146857, CVE-2026-155120, CVE-2026-146879, CVE-2026-146868, CVE-2026-155117, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111  
+**CVEs:** CVE-2026-155111, CVE-2026-146879, CVE-2026-155117, CVE-2026-155120, CVE-2026-146868, CVE-2026-155112, CVE-2026-146888, CVE-2026-146857, CVE-2026-155121, CVE-2026-146859  
 **Categories:** Vulnerability  
 
 ---
@@ -312,7 +311,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 14:36:17 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-126533, CVE-2026-123007  
+**CVEs:** CVE-2026-123007, CVE-2026-142748, CVE-2026-126533  
 **Categories:** Data Breach, Vulnerability, Malware, APT  
 
 ---
@@ -349,7 +348,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 11:41:57 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-80326, CVE-2026-80325, CVE-2026-133146  
+**CVEs:** CVE-2026-133146, CVE-2026-80326, CVE-2026-80325  
 **Categories:** Vulnerability  
 
 ---
@@ -369,7 +368,7 @@
 **Source:** Security Week  
 **Published:** Fri, 18 Dec 2026 09:12:30 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-111560, CVE-2026-151754, CVE-2026-116606  
+**CVEs:** CVE-2026-151754, CVE-2026-111560, CVE-2026-116606  
 **Categories:** Vulnerability  
 
 ---
@@ -397,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -427,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122203, CVE-2026-144367, CVE-2026-128272, CVE-2026-144368, CVE-2026-122209, CVE-2026-125611, CVE-2026-116709, CVE-2026-145693, CVE-2026-122272, CVE-2026-130134, CVE-2026-122200, CVE-2026-118284, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-125611, CVE-2026-122203, CVE-2026-144367, CVE-2026-122272, CVE-2026-122209, CVE-2026-128272, CVE-2026-144368, CVE-2026-139934, CVE-2026-116709, CVE-2026-118284, CVE-2026-130134, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -637,7 +636,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
