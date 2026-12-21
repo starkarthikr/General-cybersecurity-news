@@ -418,9 +418,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
+        "CVE-2026-145693",
         "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -571,16 +571,16 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-146888",
-        "CVE-2026-155112",
-        "CVE-2026-155120",
-        "CVE-2026-155111",
-        "CVE-2026-146879",
-        "CVE-2026-155117",
-        "CVE-2026-155121",
-        "CVE-2026-146857",
         "CVE-2026-146859",
-        "CVE-2026-146868"
+        "CVE-2026-155121",
+        "CVE-2026-155112",
+        "CVE-2026-155117",
+        "CVE-2026-146857",
+        "CVE-2026-155111",
+        "CVE-2026-146888",
+        "CVE-2026-146868",
+        "CVE-2026-146879",
+        "CVE-2026-155120"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -640,9 +640,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-142748",
         "CVE-2026-123007",
-        "CVE-2026-126533",
-        "CVE-2026-142748"
+        "CVE-2026-126533"
       ],
       "threat_categories": [
         "Data Breach",
@@ -723,8 +723,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-80326",
-        "CVE-2026-80325",
-        "CVE-2026-133146"
+        "CVE-2026-133146",
+        "CVE-2026-80325"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -744,8 +744,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-154269",
-        "CVE-2026-132165"
+        "CVE-2026-132165",
+        "CVE-2026-154269"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -765,9 +765,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-111560",
         "CVE-2026-151754",
-        "CVE-2026-116606",
-        "CVE-2026-111560"
+        "CVE-2026-116606"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -825,8 +825,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -846,8 +846,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -867,8 +867,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -890,19 +890,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122209",
-        "CVE-2026-144368",
-        "CVE-2026-122203",
-        "CVE-2026-118284",
-        "CVE-2026-122200",
         "CVE-2026-145693",
+        "CVE-2026-122209",
+        "CVE-2026-125611",
+        "CVE-2026-130134",
         "CVE-2026-144367",
+        "CVE-2026-118284",
+        "CVE-2026-139934",
+        "CVE-2026-122200",
+        "CVE-2026-144368",
+        "CVE-2026-122272",
         "CVE-2026-116709",
         "CVE-2026-128272",
-        "CVE-2026-122272",
-        "CVE-2026-130134",
-        "CVE-2026-125611",
-        "CVE-2026-139934"
+        "CVE-2026-122203"
       ],
       "threat_categories": [
         "Vulnerability"
