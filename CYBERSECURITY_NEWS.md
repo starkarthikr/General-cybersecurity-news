@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-22 06:11:14 UTC
+**Last Updated:** 2026-12-22 06:56:44 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -218,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -310,7 +310,7 @@
 **Source:** Security Week  
 **Published:** Mon, 21 Dec 2026 13:10:55 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-150543, CVE-2026-150536, CVE-2026-150577, CVE-2026-150582, CVE-2026-150534  
+**CVEs:** CVE-2026-150582, CVE-2026-150534, CVE-2026-150577, CVE-2026-150536, CVE-2026-150543  
 **Categories:** Vulnerability  
 
 ---
@@ -366,7 +366,7 @@
 **Source:** Security Week  
 **Published:** Sun, 20 Dec 2026 11:00:00 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-155121, CVE-2026-155117, CVE-2026-155120, CVE-2026-155112, CVE-2026-146857, CVE-2026-146888, CVE-2026-146879, CVE-2026-155111, CVE-2026-146868, CVE-2026-146859  
+**CVEs:** CVE-2026-146859, CVE-2026-155112, CVE-2026-146879, CVE-2026-146868, CVE-2026-155111, CVE-2026-155120, CVE-2026-155121, CVE-2026-155117, CVE-2026-146888, CVE-2026-146857  
 **Categories:** Vulnerability  
 
 ---
@@ -414,7 +414,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -424,7 +424,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-118284, CVE-2026-144368, CVE-2026-122209, CVE-2026-128272, CVE-2026-125611, CVE-2026-130134, CVE-2026-122203, CVE-2026-116709, CVE-2026-122200, CVE-2026-122272, CVE-2026-139934, CVE-2026-144367  
+**CVEs:** CVE-2026-145693, CVE-2026-116709, CVE-2026-122203, CVE-2026-122272, CVE-2026-139934, CVE-2026-144367, CVE-2026-144368, CVE-2026-122209, CVE-2026-130134, CVE-2026-125611, CVE-2026-118284, CVE-2026-128272, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -634,7 +634,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -681,7 +681,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**CVEs:** CVE-2026-127225, CVE-2026-127226  
 **Categories:** Vulnerability  
 
 ---
