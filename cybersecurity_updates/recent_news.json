@@ -1,6 +1,62 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\n\nThe iPhone maker said the issue was addressed by restricting",
+    "analysis": {
+      "issue": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "published": "Tue, 22 Dec 2026 07:58:11 +0530",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\n\"The activity involved unauthorized access and use of application credentials used to access",
+    "analysis": {
+      "issue": "Ivanti takes cloud ITSM offline after an AI-assisted attack in which stolen credentials were used to access a limited number of customer environments",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "published": "Tue, 22 Dec 2026 07:56:28 +0530",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.\n\n\"We are treating this matter as a high priority and are working",
+    "analysis": {
+      "issue": "Click takes its platform offline after Huntress detects customer application secret abuse across 18 tenants to obtain Microsoft service tokens",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
     "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
     "published": "Tue, 22 Dec 2026 00:23:31 +0530",
@@ -126,50 +182,31 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "published": "Mon, 21 Dec 2026 17:00:25 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+    "source": "Bleeping Computer",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "published": "Mon, 21 Dec 2026 18:00:16 -0500",
+    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
     "analysis": {
-      "issue": "AuroraEx distributes GhostBroker with 133 Android exploit profiles and DarkSwordBroker targeting data from over 150 iOS crypto wallet apps",
+      "issue": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Vulnerability",
-        "Malware"
+        "Data Breach"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Your Post-Quantum Migration Needs Five Deadlines",
-    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "published": "Mon, 21 Dec 2026 17:00:00 +0530",
-    "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+    "source": "Bleeping Computer",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "published": "Mon, 21 Dec 2026 16:02:55 -0500",
+    "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
     "analysis": {
-      "issue": "NIST plans to accelerate the phaseout of quantum-vulnerable cryptography, prompting five recommended enterprise migration milestones for 2027",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-    "published": "Mon, 21 Dec 2026 12:57:23 +0530",
-    "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.\n\n\"TraderTraitor actors operated a fictitious company, 'CITA",
-    "analysis": {
-      "issue": "The FBI warns that North Korea-linked TraderTraitor used fake job interviews and coding tests to infect crypto employees and enable asset theft",
+      "issue": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their ‘daughter’ and building a virtual world for a group wedding",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -332,38 +369,22 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "published": "Sat, 19 Dec 2026 10:26:32 -0500",
-    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+    "source": "Krebs On Security",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
     "analysis": {
-      "issue": "Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware",
+      "issue": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "published": "Sat, 19 Dec 2026 10:17:34 -0500",
-    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-    "analysis": {
-      "issue": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
+        "Data Breach",
+        "Vulnerability",
+        "APT"
       ]
     }
   },
@@ -420,8 +441,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-42897",
+        "CVE-2026-145693",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -543,24 +564,6 @@
     }
   },
   {
-    "source": "Krebs On Security",
-    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-    "published": "Tue, 03 Nov 2026 02:24:31 +0000",
-    "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
-    "analysis": {
-      "issue": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
     "source": "Security Week",
     "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
     "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
@@ -633,11 +636,11 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-150534",
         "CVE-2026-150543",
         "CVE-2026-150536",
+        "CVE-2026-150577",
         "CVE-2026-150582",
-        "CVE-2026-150577"
+        "CVE-2026-150534"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -675,8 +678,8 @@
       "timeline": null,
       "severity": "High",
       "cves": [
-        "CVE-2020-2555",
-        "CVE-2017-10271"
+        "CVE-2017-10271",
+        "CVE-2020-2555"
       ],
       "threat_categories": [
         "Data Breach",
@@ -751,16 +754,16 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-146868",
-        "CVE-2026-155117",
-        "CVE-2026-146879",
-        "CVE-2026-146859",
-        "CVE-2026-155111",
-        "CVE-2026-155112",
-        "CVE-2026-146888",
-        "CVE-2026-146857",
         "CVE-2026-155121",
-        "CVE-2026-155120"
+        "CVE-2026-155117",
+        "CVE-2026-155120",
+        "CVE-2026-155112",
+        "CVE-2026-146857",
+        "CVE-2026-146888",
+        "CVE-2026-146879",
+        "CVE-2026-155111",
+        "CVE-2026-146868",
+        "CVE-2026-146859"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -883,19 +886,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122200",
+        "CVE-2026-145693",
+        "CVE-2026-118284",
+        "CVE-2026-144368",
+        "CVE-2026-122209",
+        "CVE-2026-128272",
         "CVE-2026-125611",
         "CVE-2026-130134",
-        "CVE-2026-122209",
-        "CVE-2026-139934",
         "CVE-2026-122203",
-        "CVE-2026-145693",
-        "CVE-2026-144367",
-        "CVE-2026-144368",
-        "CVE-2026-118284",
-        "CVE-2026-128272",
+        "CVE-2026-116709",
+        "CVE-2026-122200",
         "CVE-2026-122272",
-        "CVE-2026-116709"
+        "CVE-2026-139934",
+        "CVE-2026-144367"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1315,8 +1318,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1411,8 +1414,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127225",
-        "CVE-2026-127226"
+        "CVE-2026-127226",
+        "CVE-2026-127225"
       ],
       "threat_categories": [
         "Vulnerability"

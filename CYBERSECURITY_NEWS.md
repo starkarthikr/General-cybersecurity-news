@@ -1,10 +1,38 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-21 20:57:50 UTC
+**Last Updated:** 2026-12-22 06:11:14 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+### 1. [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 22 Dec 2026 08:09:40 +0530  
+**Severity:** Low  
+**CVEs:** CVE-2026-145459  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 22 Dec 2026 07:58:11 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 22 Dec 2026 07:56:28 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 4. [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 00:23:31 +0530  
@@ -13,7 +41,7 @@
 
 ---
 
-### 2. [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
+### 5. [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 00:03:29 +0530  
@@ -22,7 +50,7 @@
 
 ---
 
-### 3. [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html)
+### 6. [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 21 Dec 2026 23:39:44 +0530  
@@ -31,7 +59,7 @@
 
 ---
 
-### 4. [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
+### 7. [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 21 Dec 2026 23:26:57 +0530  
@@ -40,7 +68,7 @@
 
 ---
 
-### 5. [⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
+### 8. [⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 21 Dec 2026 20:40:41 +0530  
@@ -49,7 +77,7 @@
 
 ---
 
-### 6. [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
+### 9. [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 21 Dec 2026 17:59:54 +0530  
@@ -58,7 +86,7 @@
 
 ---
 
-### 7. [Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+### 10. [Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 21 Dec 2026 17:51:36 +0530  
@@ -67,34 +95,25 @@
 
 ---
 
-### 8. [Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
+### 11. [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 21 Dec 2026 17:00:25 +0530  
+**Source:** Bleeping Computer  
+**Published:** Mon, 21 Dec 2026 18:00:16 -0500  
 **Severity:** Low  
-**Categories:** Vulnerability, Malware  
+**Categories:** Data Breach  
 
 ---
 
-### 9. [Your Post-Quantum Migration Needs Five Deadlines](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
+### 12. [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 21 Dec 2026 17:00:00 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 21 Dec 2026 12:57:23 +0530  
+**Source:** Bleeping Computer  
+**Published:** Mon, 21 Dec 2026 16:02:55 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 11. [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
+### 13. [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 14:02:59 -0500  
@@ -103,7 +122,7 @@
 
 ---
 
-### 12. [LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)
+### 14. [LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 11:01:21 -0500  
@@ -112,7 +131,7 @@
 
 ---
 
-### 13. [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
+### 15. [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 10:26:55 -0500  
@@ -121,7 +140,7 @@
 
 ---
 
-### 14. [Why Infostealer-Stolen Passwords Outlive the Infection](https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/)
+### 16. [Why Infostealer-Stolen Passwords Outlive the Infection](https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 10:01:11 -0500  
@@ -130,7 +149,7 @@
 
 ---
 
-### 15. [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+### 17. [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 07:56:24 -0500  
@@ -139,7 +158,7 @@
 
 ---
 
-### 16. [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+### 18. [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 06:38:02 -0500  
@@ -148,7 +167,7 @@
 
 ---
 
-### 17. [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
+### 19. [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 20 Dec 2026 22:53:54 -0500  
@@ -158,7 +177,7 @@
 
 ---
 
-### 18. [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+### 20. [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 20 Dec 2026 10:26:44 -0500  
@@ -167,25 +186,16 @@
 
 ---
 
-### 19. [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+### 21. [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 
-**Source:** Bleeping Computer  
-**Published:** Sat, 19 Dec 2026 10:26:32 -0500  
+**Source:** Krebs On Security  
+**Published:** Mon, 21 Dec 2026 23:05:56 +0000  
 **Severity:** Low  
-**Categories:** Malware  
+**Categories:** Data Breach, Vulnerability, APT  
 
 ---
 
-### 20. [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 19 Dec 2026 10:17:34 -0500  
-**Severity:** High  
-**Categories:** Data Breach  
-
----
-
-### 21. [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+### 22. [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 16 Dec 2026 03:00:29 +0000  
@@ -194,7 +204,7 @@
 
 ---
 
-### 22. [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
+### 23. [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
 
 **Source:** Krebs On Security  
 **Published:** Fri, 11 Dec 2026 13:07:34 +0000  
@@ -203,17 +213,17 @@
 
 ---
 
-### 23. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+### 24. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
 
-### 24. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+### 25. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 02 Dec 2026 15:17:48 +0000  
@@ -222,7 +232,7 @@
 
 ---
 
-### 25. [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
+### 26. [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
 
 **Source:** Krebs On Security  
 **Published:** Sat, 21 Nov 2026 00:36:39 +0000  
@@ -231,7 +241,7 @@
 
 ---
 
-### 26. [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
+### 27. [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 18 Nov 2026 02:52:04 +0000  
@@ -240,7 +250,7 @@
 
 ---
 
-### 27. [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
+### 28. [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 11 Nov 2026 18:06:01 +0000  
@@ -249,7 +259,7 @@
 
 ---
 
-### 28. [Microsoft Fixes Nearly 1,100 Security Vulnerabilities](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
+### 29. [Microsoft Fixes Nearly 1,100 Security Vulnerabilities](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
 
 **Source:** Krebs On Security  
 **Published:** Tue, 10 Nov 2026 21:55:03 +0000  
@@ -259,21 +269,12 @@
 
 ---
 
-### 29. [Want to Rent an Internet Address at the White House?](https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/)
+### 30. [Want to Rent an Internet Address at the White House?](https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/)
 
 **Source:** Krebs On Security  
 **Published:** Thu, 05 Nov 2026 04:36:17 +0000  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 30. [Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies](https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/)
-
-**Source:** Krebs On Security  
-**Published:** Tue, 03 Nov 2026 02:24:31 +0000  
-**Severity:** Critical  
-**Categories:** Malware  
 
 ---
 
@@ -309,7 +310,7 @@
 **Source:** Security Week  
 **Published:** Mon, 21 Dec 2026 13:10:55 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-150534, CVE-2026-150543, CVE-2026-150536, CVE-2026-150582, CVE-2026-150577  
+**CVEs:** CVE-2026-150543, CVE-2026-150536, CVE-2026-150577, CVE-2026-150582, CVE-2026-150534  
 **Categories:** Vulnerability  
 
 ---
@@ -328,7 +329,7 @@
 **Source:** Security Week  
 **Published:** Mon, 21 Dec 2026 10:40:10 +0000  
 **Severity:** High  
-**CVEs:** CVE-2020-2555, CVE-2017-10271  
+**CVEs:** CVE-2017-10271, CVE-2020-2555  
 **Categories:** Data Breach, Vulnerability  
 
 ---
@@ -365,7 +366,7 @@
 **Source:** Security Week  
 **Published:** Sun, 20 Dec 2026 11:00:00 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-146868, CVE-2026-155117, CVE-2026-146879, CVE-2026-146859, CVE-2026-155111, CVE-2026-155112, CVE-2026-146888, CVE-2026-146857, CVE-2026-155121, CVE-2026-155120  
+**CVEs:** CVE-2026-155121, CVE-2026-155117, CVE-2026-155120, CVE-2026-155112, CVE-2026-146857, CVE-2026-146888, CVE-2026-146879, CVE-2026-155111, CVE-2026-146868, CVE-2026-146859  
 **Categories:** Vulnerability  
 
 ---
@@ -423,7 +424,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122200, CVE-2026-125611, CVE-2026-130134, CVE-2026-122209, CVE-2026-139934, CVE-2026-122203, CVE-2026-145693, CVE-2026-144367, CVE-2026-144368, CVE-2026-118284, CVE-2026-128272, CVE-2026-122272, CVE-2026-116709  
+**CVEs:** CVE-2026-145693, CVE-2026-118284, CVE-2026-144368, CVE-2026-122209, CVE-2026-128272, CVE-2026-125611, CVE-2026-130134, CVE-2026-122203, CVE-2026-116709, CVE-2026-122200, CVE-2026-122272, CVE-2026-139934, CVE-2026-144367  
 **Categories:** Vulnerability  
 
 ---
@@ -633,7 +634,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -680,7 +681,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127225, CVE-2026-127226  
+**CVEs:** CVE-2026-127226, CVE-2026-127225  
 **Categories:** Vulnerability  
 
 ---
