@@ -1,10 +1,28 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-22 16:03:20 UTC
+**Last Updated:** 2026-12-22 18:59:51 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
+### 1. [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 22 Dec 2026 23:12:41 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 22 Dec 2026 23:01:20 +0530  
+**Severity:** Low  
+**Categories:** Phishing  
+
+---
+
+### 3. [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 20:23:38 +0530  
@@ -13,7 +31,7 @@
 
 ---
 
-### 2. [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)
+### 4. [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 17:31:04 +0530  
@@ -22,7 +40,7 @@
 
 ---
 
-### 3. [Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
+### 5. [Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 17:30:00 +0530  
@@ -31,7 +49,7 @@
 
 ---
 
-### 4. [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+### 6. [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 14:21:20 +0530  
@@ -40,7 +58,7 @@
 
 ---
 
-### 5. [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
+### 7. [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 13:03:08 +0530  
@@ -49,7 +67,7 @@
 
 ---
 
-### 6. [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+### 8. [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 08:09:40 +0530  
@@ -59,7 +77,7 @@
 
 ---
 
-### 7. [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+### 9. [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 07:58:11 +0530  
@@ -68,7 +86,7 @@
 
 ---
 
-### 8. [ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
+### 10. [ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 22 Dec 2026 07:56:28 +0530  
@@ -77,25 +95,25 @@
 
 ---
 
-### 9. [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+### 11. [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
 
-**Source:** The Hacker News  
-**Published:** Tue, 22 Dec 2026 00:23:31 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 22 Dec 2026 13:50:58 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 10. [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
+### 12. [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
 
-**Source:** The Hacker News  
-**Published:** Tue, 22 Dec 2026 00:03:29 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 22 Dec 2026 11:32:08 -0500  
 **Severity:** Low  
-**Categories:** General Security  
+**Categories:** Malware, APT  
 
 ---
 
-### 11. [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
+### 13. [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 10:36:47 -0500  
@@ -104,7 +122,7 @@
 
 ---
 
-### 12. [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/)
+### 14. [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 07:17:34 -0500  
@@ -113,7 +131,7 @@
 
 ---
 
-### 13. [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
+### 15. [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 06:11:31 -0500  
@@ -122,7 +140,7 @@
 
 ---
 
-### 14. [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
+### 16. [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 05:05:05 -0500  
@@ -132,7 +150,7 @@
 
 ---
 
-### 15. [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
+### 17. [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 04:01:11 -0500  
@@ -141,7 +159,7 @@
 
 ---
 
-### 16. [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
+### 18. [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 18:00:16 -0500  
@@ -150,7 +168,7 @@
 
 ---
 
-### 17. [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/)
+### 19. [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 16:02:55 -0500  
@@ -159,30 +177,12 @@
 
 ---
 
-### 18. [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
+### 20. [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 14:02:59 -0500  
 **Severity:** High  
 **Categories:** Malware  
-
----
-
-### 19. [LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 21 Dec 2026 11:01:21 -0500  
-**Severity:** Medium  
-**Categories:** Phishing  
-
----
-
-### 20. [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 21 Dec 2026 10:26:55 -0500  
-**Severity:** Low  
-**Categories:** Data Breach, Vulnerability, Phishing  
 
 ---
 
@@ -218,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -278,7 +278,16 @@
 
 ---
 
-### 31. [Game Over: Continue?](https://www.securityweek.com/game-over-continue/)
+### 31. [Hackers Accessed Data of 26.5 Million Yazio Users](https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/)
+
+**Source:** Security Week  
+**Published:** Tue, 22 Dec 2026 16:33:51 +0000  
+**Severity:** Low  
+**Categories:** Ransomware, Data Breach  
+
+---
+
+### 32. [Game Over: Continue?](https://www.securityweek.com/game-over-continue/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 14:30:00 +0000  
@@ -287,7 +296,7 @@
 
 ---
 
-### 32. [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
+### 33. [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 13:47:29 +0000  
@@ -296,7 +305,7 @@
 
 ---
 
-### 33. [Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)
+### 34. [Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 13:33:46 +0000  
@@ -305,7 +314,7 @@
 
 ---
 
-### 34. [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
+### 35. [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 12:26:58 +0000  
@@ -314,7 +323,7 @@
 
 ---
 
-### 35. [Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/)
+### 36. [Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 12:18:55 +0000  
@@ -323,7 +332,7 @@
 
 ---
 
-### 36. [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
+### 37. [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 11:52:33 +0000  
@@ -332,7 +341,7 @@
 
 ---
 
-### 37. [Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)
+### 38. [Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 10:50:26 +0000  
@@ -341,7 +350,7 @@
 
 ---
 
-### 38. [Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/)
+### 39. [Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 09:44:41 +0000  
@@ -350,22 +359,13 @@
 
 ---
 
-### 39. [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)
+### 40. [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 07:06:58 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145459, CVE-2026-145443, CVE-2026-114015  
+**CVEs:** CVE-2026-145459, CVE-2026-114015, CVE-2026-145443  
 **Categories:** Vulnerability  
-
----
-
-### 40. [AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration](https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/)
-
-**Source:** Security Week  
-**Published:** Mon, 21 Dec 2026 16:59:49 +0000  
-**Severity:** Critical  
-**Categories:** General Security  
 
 ---
 
@@ -412,7 +412,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -422,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144368, CVE-2026-128272, CVE-2026-139934, CVE-2026-130134, CVE-2026-116709, CVE-2026-122209, CVE-2026-145693, CVE-2026-118284, CVE-2026-125611, CVE-2026-122272, CVE-2026-122203, CVE-2026-122200, CVE-2026-144367  
+**CVEs:** CVE-2026-145693, CVE-2026-125611, CVE-2026-144368, CVE-2026-130134, CVE-2026-118284, CVE-2026-144367, CVE-2026-139934, CVE-2026-116709, CVE-2026-122203, CVE-2026-122209, CVE-2026-122200, CVE-2026-128272, CVE-2026-122272  
 **Categories:** Vulnerability  
 
 ---
@@ -632,7 +632,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
