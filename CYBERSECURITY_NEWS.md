@@ -1,10 +1,28 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-23 15:56:22 UTC
+**Last Updated:** 2026-12-23 18:52:19 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
+### 1. [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+
+**Source:** The Hacker News  
+**Published:** Wed, 23 Dec 2026 22:20:51 +0530  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 2. [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+
+**Source:** The Hacker News  
+**Published:** Wed, 23 Dec 2026 21:39:00 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 21:13:25 +0530  
@@ -13,7 +31,7 @@
 
 ---
 
-### 2. [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+### 4. [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 20:59:06 +0530  
@@ -22,7 +40,7 @@
 
 ---
 
-### 3. [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+### 5. [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 18:26:04 +0530  
@@ -31,7 +49,7 @@
 
 ---
 
-### 4. [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+### 6. [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:46:48 +0530  
@@ -40,7 +58,7 @@
 
 ---
 
-### 5. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+### 7. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:39:21 +0530  
@@ -49,7 +67,7 @@
 
 ---
 
-### 6. [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
+### 8. [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:13:04 +0530  
@@ -58,7 +76,7 @@
 
 ---
 
-### 7. [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
+### 9. [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:11:17 +0530  
@@ -67,7 +85,7 @@
 
 ---
 
-### 8. [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
+### 10. [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 15:30:46 +0530  
@@ -76,25 +94,25 @@
 
 ---
 
-### 9. [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
+### 11. [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 23 Dec 2026 13:51:46 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 23 Dec 2026 13:36:55 +0530  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Bleeping Computer  
+**Published:** Wed, 23 Dec 2026 13:33:14 -0500  
+**Severity:** Critical  
+**Categories:** Vulnerability  
 
 ---
 
-### 11. [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
+### 12. [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
+
+**Source:** Bleeping Computer  
+**Published:** Wed, 23 Dec 2026 12:40:49 -0500  
+**Severity:** High  
+**Categories:** APT, Supply Chain  
+
+---
+
+### 13. [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 10:00:10 -0500  
@@ -103,7 +121,7 @@
 
 ---
 
-### 12. [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+### 14. [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 08:54:39 -0500  
@@ -112,7 +130,7 @@
 
 ---
 
-### 13. [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+### 15. [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 05:40:05 -0500  
@@ -121,7 +139,7 @@
 
 ---
 
-### 14. [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+### 16. [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 04:34:17 -0500  
@@ -131,7 +149,7 @@
 
 ---
 
-### 15. [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
+### 17. [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 03:30:49 -0500  
@@ -140,7 +158,7 @@
 
 ---
 
-### 16. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+### 18. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 17:32:06 -0500  
@@ -149,7 +167,7 @@
 
 ---
 
-### 17. [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
+### 19. [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 16:25:12 -0500  
@@ -158,28 +176,10 @@
 
 ---
 
-### 18. [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
+### 20. [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 13:50:58 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 19. [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 22 Dec 2026 11:32:08 -0500  
-**Severity:** Low  
-**Categories:** Malware, APT  
-
----
-
-### 20. [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 22 Dec 2026 10:36:47 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -217,7 +217,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -319,7 +319,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 06:47:22 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-107101, CVE-2026-13403, CVE-2026-107105  
+**CVEs:** CVE-2026-107101, CVE-2026-107105, CVE-2026-13403  
 **Categories:** Vulnerability  
 
 ---
@@ -412,7 +412,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -422,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-130134, CVE-2026-122200, CVE-2026-144368, CVE-2026-122272, CVE-2026-116709, CVE-2026-122209, CVE-2026-122203, CVE-2026-144367, CVE-2026-128272, CVE-2026-118284, CVE-2026-145693, CVE-2026-125611, CVE-2026-139934  
+**CVEs:** CVE-2026-122200, CVE-2026-130134, CVE-2026-122209, CVE-2026-144367, CVE-2026-125611, CVE-2026-118284, CVE-2026-116709, CVE-2026-122203, CVE-2026-144368, CVE-2026-122272, CVE-2026-128272, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -715,7 +715,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**CVEs:** CVE-2026-127225, CVE-2026-127226  
 **Categories:** Vulnerability  
 
 ---

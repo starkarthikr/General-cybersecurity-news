@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "published": "Wed, 23 Dec 2026 22:20:51 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+    "analysis": {
+      "issue": "Attackers steal WhatsApp Web sessions to hijack business accounts and send fake invoices to customers",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "published": "Wed, 23 Dec 2026 21:39:00 +0530",
+    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
+    "analysis": {
+      "issue": "A MongoDB Ops Manager flaw lets unauthenticated attackers reset the Global Owner's password when self-registration is enabled",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
     "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
     "published": "Wed, 23 Dec 2026 21:13:25 +0530",
@@ -145,38 +181,39 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-    "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-    "published": "Wed, 23 Dec 2026 13:51:46 +0530",
-    "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.\n\nThose chats are encrypted",
+    "source": "Bleeping Computer",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "published": "Wed, 23 Dec 2026 13:33:14 -0500",
+    "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
     "analysis": {
-      "issue": "WhatsApp is rolling out hybrid post-quantum encryption to protect one-on-one chats on mobile and web from future quantum attacks",
+      "issue": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "Critical",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "Vulnerability"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-    "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-    "published": "Wed, 23 Dec 2026 13:36:55 +0530",
-    "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stolen credentials alone can leave the attackers a way back in.\n\nThe company matched key IDs recorded in later successful sign-ins to client secrets that",
+    "source": "Bleeping Computer",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "published": "Wed, 23 Dec 2026 12:40:49 -0500",
+    "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
     "analysis": {
-      "issue": "Microsoft says Ivanti attackers signed in with app secrets they created, so rotating stolen credentials alone may not cut off access",
+      "issue": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
+      "severity": "High",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "APT",
+        "Supply Chain"
       ]
     }
   },
@@ -328,43 +365,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "published": "Tue, 22 Dec 2026 11:32:08 -0500",
-    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-    "analysis": {
-      "issue": "Threat actors flooded the top of Vercel's skills",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware",
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-    "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    "published": "Tue, 22 Dec 2026 10:36:47 -0500",
-    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-    "analysis": {
-      "issue": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -437,9 +437,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -650,8 +650,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-107101",
-        "CVE-2026-13403",
-        "CVE-2026-107105"
+        "CVE-2026-107105",
+        "CVE-2026-13403"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -843,8 +843,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
+        "CVE-2026-145705",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Data Breach",
@@ -866,18 +866,18 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-130134",
         "CVE-2026-122200",
+        "CVE-2026-130134",
+        "CVE-2026-122209",
+        "CVE-2026-144367",
+        "CVE-2026-125611",
+        "CVE-2026-118284",
+        "CVE-2026-116709",
+        "CVE-2026-122203",
         "CVE-2026-144368",
         "CVE-2026-122272",
-        "CVE-2026-116709",
-        "CVE-2026-122209",
-        "CVE-2026-122203",
-        "CVE-2026-144367",
         "CVE-2026-128272",
-        "CVE-2026-118284",
         "CVE-2026-145693",
-        "CVE-2026-125611",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -1467,8 +1467,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127226",
-        "CVE-2026-127225"
+        "CVE-2026-127225",
+        "CVE-2026-127226"
       ],
       "threat_categories": [
         "Vulnerability"
