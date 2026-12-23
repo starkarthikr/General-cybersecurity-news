@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-23 18:52:19 UTC
+**Last Updated:** 2026-12-23 21:27:22 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+### 1. [Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 24 Dec 2026 01:06:16 +0530  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 2. [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 22:20:51 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+### 3. [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 21:39:00 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
+### 4. [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 21:13:25 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+### 5. [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 20:59:06 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+### 6. [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 18:26:04 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+### 7. [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:46:48 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+### 8. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:39:21 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
+### 9. [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:13:04 +0530  
@@ -76,7 +85,7 @@
 
 ---
 
-### 9. [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
+### 10. [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:11:17 +0530  
@@ -85,16 +94,25 @@
 
 ---
 
-### 10. [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
+### 11. [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 23 Dec 2026 15:30:46 +0530  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Bleeping Computer  
+**Published:** Wed, 23 Dec 2026 15:56:29 -0500  
+**Severity:** High  
+**Categories:** Data Breach, Supply Chain  
 
 ---
 
-### 11. [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+### 12. [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
+
+**Source:** Bleeping Computer  
+**Published:** Wed, 23 Dec 2026 15:19:22 -0500  
+**Severity:** Critical  
+**Categories:** Supply Chain  
+
+---
+
+### 13. [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 13:33:14 -0500  
@@ -103,7 +121,7 @@
 
 ---
 
-### 12. [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
+### 14. [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 12:40:49 -0500  
@@ -112,7 +130,7 @@
 
 ---
 
-### 13. [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
+### 15. [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 10:00:10 -0500  
@@ -121,7 +139,7 @@
 
 ---
 
-### 14. [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+### 16. [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 08:54:39 -0500  
@@ -130,7 +148,7 @@
 
 ---
 
-### 15. [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+### 17. [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 05:40:05 -0500  
@@ -139,7 +157,7 @@
 
 ---
 
-### 16. [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+### 18. [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 04:34:17 -0500  
@@ -149,7 +167,7 @@
 
 ---
 
-### 17. [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
+### 19. [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 03:30:49 -0500  
@@ -158,30 +176,12 @@
 
 ---
 
-### 18. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+### 20. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 17:32:06 -0500  
 **Severity:** Low  
 **Categories:** Data Breach, Supply Chain  
-
----
-
-### 19. [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 22 Dec 2026 16:25:12 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 20. [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 22 Dec 2026 13:50:58 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -217,7 +217,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -300,7 +300,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133518, CVE-2026-138442, CVE-2026-129922  
+**CVEs:** CVE-2026-138442, CVE-2026-129922, CVE-2026-133518  
 **Categories:** Vulnerability  
 
 ---
@@ -319,7 +319,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 06:47:22 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-107101, CVE-2026-107105, CVE-2026-13403  
+**CVEs:** CVE-2026-107101, CVE-2026-13403, CVE-2026-107105  
 **Categories:** Vulnerability  
 
 ---
@@ -392,7 +392,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -402,7 +402,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -422,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122200, CVE-2026-130134, CVE-2026-122209, CVE-2026-144367, CVE-2026-125611, CVE-2026-118284, CVE-2026-116709, CVE-2026-122203, CVE-2026-144368, CVE-2026-122272, CVE-2026-128272, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-122209, CVE-2026-130134, CVE-2026-122203, CVE-2026-144368, CVE-2026-144367, CVE-2026-128272, CVE-2026-125611, CVE-2026-116709, CVE-2026-145693, CVE-2026-118284, CVE-2026-139934, CVE-2026-122272, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -632,7 +632,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -830,70 +830,70 @@
 
 ---
 
-### 91. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 91. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+
+**Source:** Cisa Alerts  
+**Published:** Wed, 23 Dec 26 12:00:00 +0000  
+
+---
+
+### 92. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 22 Dec 26 12:00:00 +0000  
 
 ---
 
-### 92. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+### 93. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Fri, 18 Dec 26 12:00:00 +0000  
 
 ---
 
-### 93. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+### 94. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 94. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+### 95. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 95. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
+### 96. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 96. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
+### 97. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
+### 98. [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+### 99. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
-
-**Source:** Cisa Alerts  
-**Published:** Thu, 17 Dec 26 12:00:00 +0000  
-
----
-
-### 100. [Tycon Systems TPDIN-SC48-20](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09)
+### 100. [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
