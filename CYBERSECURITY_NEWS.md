@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-22 21:39:01 UTC
+**Last Updated:** 2026-12-23 05:33:02 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -95,7 +95,16 @@
 
 ---
 
-### 11. [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
+### 11. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+
+**Source:** Bleeping Computer  
+**Published:** Tue, 22 Dec 2026 17:32:06 -0500  
+**Severity:** Low  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 12. [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 16:25:12 -0500  
@@ -104,7 +113,7 @@
 
 ---
 
-### 12. [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
+### 13. [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 13:50:58 -0500  
@@ -113,7 +122,7 @@
 
 ---
 
-### 13. [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
+### 14. [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 11:32:08 -0500  
@@ -122,7 +131,7 @@
 
 ---
 
-### 14. [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
+### 15. [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 10:36:47 -0500  
@@ -131,7 +140,7 @@
 
 ---
 
-### 15. [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/)
+### 16. [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 07:17:34 -0500  
@@ -140,7 +149,7 @@
 
 ---
 
-### 16. [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
+### 17. [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 06:11:31 -0500  
@@ -149,7 +158,7 @@
 
 ---
 
-### 17. [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
+### 18. [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 05:05:05 -0500  
@@ -159,7 +168,7 @@
 
 ---
 
-### 18. [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
+### 19. [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 22 Dec 2026 04:01:11 -0500  
@@ -168,7 +177,7 @@
 
 ---
 
-### 19. [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
+### 20. [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 21 Dec 2026 18:00:16 -0500  
@@ -177,19 +186,12 @@
 
 ---
 
-### 20. [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/)
-
-**Source:** Bleeping Computer  
-**Published:** Mon, 21 Dec 2026 16:02:55 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
 ### 21. [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 
 **Source:** Krebs On Security  
 **Published:** Mon, 21 Dec 2026 23:05:56 +0000  
+**Severity:** Low  
+**Categories:** Data Breach, Vulnerability, APT  
 
 ---
 
@@ -206,6 +208,8 @@
 
 **Source:** Krebs On Security  
 **Published:** Fri, 11 Dec 2026 13:07:34 +0000  
+**Severity:** Low  
+**Categories:** Ransomware, Vulnerability, Malware  
 
 ---
 
@@ -214,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -223,6 +227,8 @@
 
 **Source:** Krebs On Security  
 **Published:** Wed, 02 Dec 2026 15:17:48 +0000  
+**Severity:** High  
+**Categories:** Data Breach  
 
 ---
 
@@ -267,6 +273,8 @@
 
 **Source:** Krebs On Security  
 **Published:** Thu, 05 Nov 2026 04:36:17 +0000  
+**Severity:** Low  
+**Categories:** General Security  
 
 ---
 
@@ -356,7 +364,7 @@
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 07:06:58 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145443, CVE-2026-145459, CVE-2026-114015  
+**CVEs:** CVE-2026-114015, CVE-2026-145459, CVE-2026-145443  
 **Categories:** Vulnerability  
 
 ---
@@ -394,7 +402,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -404,7 +412,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -414,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122209, CVE-2026-144367, CVE-2026-122272, CVE-2026-116709, CVE-2026-128272, CVE-2026-144368, CVE-2026-130134, CVE-2026-122200, CVE-2026-118284, CVE-2026-139934, CVE-2026-125611, CVE-2026-145693, CVE-2026-122203  
+**CVEs:** CVE-2026-144367, CVE-2026-144368, CVE-2026-130134, CVE-2026-139934, CVE-2026-145693, CVE-2026-122203, CVE-2026-116709, CVE-2026-125611, CVE-2026-128272, CVE-2026-122272, CVE-2026-118284, CVE-2026-122200, CVE-2026-122209  
 **Categories:** Vulnerability  
 
 ---
@@ -624,7 +632,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
