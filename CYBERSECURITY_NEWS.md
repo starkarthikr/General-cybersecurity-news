@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-23 21:27:22 UTC
+**Last Updated:** 2026-12-24 05:37:50 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -217,7 +217,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -300,7 +300,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-138442, CVE-2026-129922, CVE-2026-133518  
+**CVEs:** CVE-2026-133518, CVE-2026-138442, CVE-2026-129922  
 **Categories:** Vulnerability  
 
 ---
@@ -392,7 +392,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -402,7 +402,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -412,7 +412,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -422,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122209, CVE-2026-130134, CVE-2026-122203, CVE-2026-144368, CVE-2026-144367, CVE-2026-128272, CVE-2026-125611, CVE-2026-116709, CVE-2026-145693, CVE-2026-118284, CVE-2026-139934, CVE-2026-122272, CVE-2026-122200  
+**CVEs:** CVE-2026-118284, CVE-2026-130134, CVE-2026-128272, CVE-2026-144367, CVE-2026-122209, CVE-2026-122200, CVE-2026-116709, CVE-2026-139934, CVE-2026-122203, CVE-2026-144368, CVE-2026-122272, CVE-2026-145693, CVE-2026-125611  
 **Categories:** Vulnerability  
 
 ---
@@ -715,7 +715,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127225, CVE-2026-127226  
+**CVEs:** CVE-2026-127226, CVE-2026-127225  
 **Categories:** Vulnerability  
 
 ---
@@ -738,7 +738,16 @@
 
 ---
 
-### 81. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+### 81. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 23, 2026 00:00:00-0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 82. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 18, 2026 00:00:00-0600  
@@ -747,7 +756,7 @@
 
 ---
 
-### 82. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+### 83. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 15, 2026 00:00:00-0600  
@@ -756,7 +765,7 @@
 
 ---
 
-### 83. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+### 84. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 14, 2026 00:00:00-0800  
@@ -766,7 +775,7 @@
 
 ---
 
-### 84. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+### 85. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -775,7 +784,7 @@
 
 ---
 
-### 85. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+### 86. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -784,7 +793,7 @@
 
 ---
 
-### 86. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+### 87. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -793,7 +802,7 @@
 
 ---
 
-### 87. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+### 88. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -802,7 +811,7 @@
 
 ---
 
-### 88. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+### 89. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -812,16 +821,7 @@
 
 ---
 
-### 89. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
-
-**Source:** Crowdstrike Blog  
-**Published:** Dec 08, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 90. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+### 90. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 08, 2026 00:00:00-0600  

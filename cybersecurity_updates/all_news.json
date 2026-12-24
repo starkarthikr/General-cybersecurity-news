@@ -438,9 +438,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
+        "CVE-2026-145693",
         "CVE-2026-42897",
-        "CVE-2026-145693"
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -610,9 +610,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-133518",
         "CVE-2026-138442",
-        "CVE-2026-129922",
-        "CVE-2026-133518"
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -802,8 +802,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -823,8 +823,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -844,8 +844,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -867,19 +867,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122209",
+        "CVE-2026-118284",
         "CVE-2026-130134",
+        "CVE-2026-128272",
+        "CVE-2026-144367",
+        "CVE-2026-122209",
+        "CVE-2026-122200",
+        "CVE-2026-116709",
+        "CVE-2026-139934",
         "CVE-2026-122203",
         "CVE-2026-144368",
-        "CVE-2026-144367",
-        "CVE-2026-128272",
-        "CVE-2026-125611",
-        "CVE-2026-116709",
-        "CVE-2026-145693",
-        "CVE-2026-118284",
-        "CVE-2026-139934",
         "CVE-2026-122272",
-        "CVE-2026-122200"
+        "CVE-2026-145693",
+        "CVE-2026-125611"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1468,8 +1468,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127225",
-        "CVE-2026-127226"
+        "CVE-2026-127226",
+        "CVE-2026-127225"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1507,6 +1507,24 @@
       "cause": null,
       "timeline": null,
       "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Crowdstrike Blog",
+    "title": "ARTEX Has Called In Your Access Debt",
+    "link": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+    "published": "Dec 23, 2026 00:00:00-0500",
+    "summary": "",
+    "analysis": {
+      "issue": "Organizations must implement zero standing privilege in order to restrict permissions across old identities so they are no longer useful to adversaries",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -1669,24 +1687,6 @@
     "summary": "",
     "analysis": {
       "issue": "CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Crowdstrike Blog",
-    "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-    "published": "Dec 08, 2026 00:00:00-0600",
-    "summary": "",
-    "analysis": {
-      "issue": "CrowdStrike spearheaded an industry-wide interoperability initiative with OpenID Foundation in partnership with Gartner",
       "solution": null,
       "cause": null,
       "timeline": null,
