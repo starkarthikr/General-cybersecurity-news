@@ -1,10 +1,10 @@
 [
   {
     "source": "The Hacker News",
-    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "published": "Thu, 24 Dec 2026 21:32:30 +0530",
-    "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+    "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
     "analysis": {
       "issue": "PaperCut warns of AI-generated attacks on internet-facing NG/MF servers, with fixes expected December 28",
       "solution": null,
@@ -13,7 +13,7 @@
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "Vulnerability"
       ]
     }
   },
@@ -177,6 +177,24 @@
       "cves": [],
       "threat_categories": [
         "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+    "analysis": {
+      "issue": "Singapore’s NHG Health has disclosed a data breach affecting approximately 1",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
       ]
     }
   },
@@ -350,24 +368,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Game marketplace itch.io discloses data breach affecting early users",
-    "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-    "published": "Wed, 23 Dec 2026 08:54:39 -0500",
-    "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-    "analysis": {
-      "issue": "io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -440,9 +440,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -596,9 +596,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139968",
         "CVE-2026-144980",
-        "CVE-2026-125615"
+        "CVE-2026-125615",
+        "CVE-2026-139968"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -657,8 +657,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-154269"
+        "CVE-2026-154269",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -715,9 +715,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-129922",
+        "CVE-2026-138442",
         "CVE-2026-133518",
-        "CVE-2026-138442"
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -755,9 +755,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-107101",
+        "CVE-2026-107105",
         "CVE-2026-13403",
-        "CVE-2026-107105"
+        "CVE-2026-107101"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -815,8 +815,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -857,8 +857,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -880,19 +880,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122272",
         "CVE-2026-125611",
-        "CVE-2026-118284",
-        "CVE-2026-128272",
         "CVE-2026-145693",
-        "CVE-2026-116709",
-        "CVE-2026-144367",
-        "CVE-2026-122200",
-        "CVE-2026-122203",
-        "CVE-2026-144368",
-        "CVE-2026-130134",
         "CVE-2026-139934",
-        "CVE-2026-122209"
+        "CVE-2026-128272",
+        "CVE-2026-144367",
+        "CVE-2026-116709",
+        "CVE-2026-130134",
+        "CVE-2026-122203",
+        "CVE-2026-122272",
+        "CVE-2026-144368",
+        "CVE-2026-122209",
+        "CVE-2026-118284",
+        "CVE-2026-122200"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1312,8 +1312,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",

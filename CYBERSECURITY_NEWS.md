@@ -1,15 +1,15 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-24 18:32:30 UTC
+**Last Updated:** 2026-12-24 21:23:50 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+### 1. [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 21:32:30 +0530  
 **Severity:** Low  
-**Categories:** General Security  
+**Categories:** Vulnerability  
 
 ---
 
@@ -94,7 +94,16 @@
 
 ---
 
-### 11. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+### 11. [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 24 Dec 2026 15:35:45 -0500  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 12. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 09:00:43 -0500  
@@ -103,7 +112,7 @@
 
 ---
 
-### 12. [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+### 13. [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 08:02:50 -0500  
@@ -112,7 +121,7 @@
 
 ---
 
-### 13. [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
+### 14. [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 05:50:25 -0500  
@@ -122,7 +131,7 @@
 
 ---
 
-### 14. [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
+### 15. [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 04:49:51 -0500  
@@ -132,7 +141,7 @@
 
 ---
 
-### 15. [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
+### 16. [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 15:56:29 -0500  
@@ -141,7 +150,7 @@
 
 ---
 
-### 16. [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
+### 17. [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 15:19:22 -0500  
@@ -150,7 +159,7 @@
 
 ---
 
-### 17. [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+### 18. [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 13:33:14 -0500  
@@ -159,7 +168,7 @@
 
 ---
 
-### 18. [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
+### 19. [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 12:40:49 -0500  
@@ -168,21 +177,12 @@
 
 ---
 
-### 19. [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
+### 20. [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 23 Dec 2026 10:00:10 -0500  
 **Severity:** Critical  
 **Categories:** Vulnerability  
-
----
-
-### 20. [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 23 Dec 2026 08:54:39 -0500  
-**Severity:** Low  
-**Categories:** Data Breach  
 
 ---
 
@@ -218,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -293,7 +293,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139968, CVE-2026-144980, CVE-2026-125615  
+**CVEs:** CVE-2026-144980, CVE-2026-125615, CVE-2026-139968  
 **Categories:** Vulnerability  
 
 ---
@@ -321,7 +321,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 06:29:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-154269  
+**CVEs:** CVE-2026-154269, CVE-2026-132165  
 **Categories:** Vulnerability  
 
 ---
@@ -349,7 +349,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-129922, CVE-2026-133518, CVE-2026-138442  
+**CVEs:** CVE-2026-138442, CVE-2026-133518, CVE-2026-129922  
 **Categories:** Vulnerability  
 
 ---
@@ -368,7 +368,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 06:47:22 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-107101, CVE-2026-13403, CVE-2026-107105  
+**CVEs:** CVE-2026-107105, CVE-2026-13403, CVE-2026-107101  
 **Categories:** Vulnerability  
 
 ---
@@ -396,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -416,7 +416,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -426,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122272, CVE-2026-125611, CVE-2026-118284, CVE-2026-128272, CVE-2026-145693, CVE-2026-116709, CVE-2026-144367, CVE-2026-122200, CVE-2026-122203, CVE-2026-144368, CVE-2026-130134, CVE-2026-139934, CVE-2026-122209  
+**CVEs:** CVE-2026-125611, CVE-2026-145693, CVE-2026-139934, CVE-2026-128272, CVE-2026-144367, CVE-2026-116709, CVE-2026-130134, CVE-2026-122203, CVE-2026-122272, CVE-2026-144368, CVE-2026-122209, CVE-2026-118284, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -636,7 +636,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
