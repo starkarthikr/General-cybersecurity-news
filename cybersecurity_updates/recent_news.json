@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "published": "Thu, 24 Dec 2026 11:18:28 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+    "analysis": {
+      "issue": "CISA flagged four actively exploited flaws in Movable Type and Quantum CatDV Server, where attackers created admin accounts and wrote files",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "published": "Thu, 24 Dec 2026 01:06:16 +0530",
@@ -158,25 +176,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-    "published": "Wed, 23 Dec 2026 17:11:17 +0530",
-    "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.\n\n\"Add the ten media brands reached by November's Optimizely supply-chain attack,",
-    "analysis": {
-      "issue": "Nine news sites served DarkSword exploits that can deliver malware designed to steal iPhone messages, passwords, and crypto wallets",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability",
-        "Malware"
       ]
     }
   },
@@ -370,20 +369,7 @@
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
     "published": "Mon, 21 Dec 2026 23:05:56 +0000",
-    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
-    "analysis": {
-      "issue": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability",
-        "APT"
-      ]
-    }
+    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google."
   },
   {
     "source": "Krebs On Security",
@@ -439,8 +425,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-145693",
-        "CVE-2026-42897",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -611,8 +597,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-133518",
-        "CVE-2026-138442",
-        "CVE-2026-129922"
+        "CVE-2026-129922",
+        "CVE-2026-138442"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -650,8 +636,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-107101",
         "CVE-2026-13403",
+        "CVE-2026-107101",
         "CVE-2026-107105"
       ],
       "threat_categories": [
@@ -683,18 +669,7 @@
     "title": "Game Over: Continue?",
     "link": "https://www.securityweek.com/game-over-continue/",
     "published": "Tue, 22 Dec 2026 14:30:00 +0000",
-    "summary": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>\n<p>The post <a href=\"https://www.securityweek.com/game-over-continue/\">Game Over: Continue?</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Vulnerability discovery got cheap",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
+    "summary": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>\n<p>The post <a href=\"https://www.securityweek.com/game-over-continue/\">Game Over: Continue?</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   },
   {
     "source": "Security Week",
@@ -802,8 +777,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -844,8 +819,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
+        "CVE-2026-145705",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Data Breach",
@@ -868,18 +843,18 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-118284",
-        "CVE-2026-130134",
-        "CVE-2026-128272",
-        "CVE-2026-144367",
-        "CVE-2026-122209",
-        "CVE-2026-122200",
         "CVE-2026-116709",
+        "CVE-2026-145693",
         "CVE-2026-139934",
         "CVE-2026-122203",
-        "CVE-2026-144368",
+        "CVE-2026-125611",
         "CVE-2026-122272",
-        "CVE-2026-145693",
-        "CVE-2026-125611"
+        "CVE-2026-122200",
+        "CVE-2026-144368",
+        "CVE-2026-128272",
+        "CVE-2026-144367",
+        "CVE-2026-130134",
+        "CVE-2026-122209"
       ],
       "threat_categories": [
         "Vulnerability"

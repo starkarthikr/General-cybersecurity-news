@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-24 05:37:50 UTC
+**Last Updated:** 2026-12-24 06:34:30 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+### 1. [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 24 Dec 2026 11:18:28 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 01:06:16 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+### 3. [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 22:20:51 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+### 4. [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 21:39:00 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
+### 5. [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 21:13:25 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+### 6. [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 20:59:06 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+### 7. [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 18:26:04 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+### 8. [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:46:48 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+### 9. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:39:21 +0530  
@@ -76,21 +85,12 @@
 
 ---
 
-### 9. [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
+### 10. [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 23 Dec 2026 17:13:04 +0530  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 10. [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 23 Dec 2026 17:11:17 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability, Malware  
 
 ---
 
@@ -189,8 +189,6 @@
 
 **Source:** Krebs On Security  
 **Published:** Mon, 21 Dec 2026 23:05:56 +0000  
-**Severity:** Low  
-**Categories:** Data Breach, Vulnerability, APT  
 
 ---
 
@@ -217,7 +215,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -300,7 +298,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133518, CVE-2026-138442, CVE-2026-129922  
+**CVEs:** CVE-2026-133518, CVE-2026-129922, CVE-2026-138442  
 **Categories:** Vulnerability  
 
 ---
@@ -319,7 +317,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 06:47:22 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-107101, CVE-2026-13403, CVE-2026-107105  
+**CVEs:** CVE-2026-13403, CVE-2026-107101, CVE-2026-107105  
 **Categories:** Vulnerability  
 
 ---
@@ -337,8 +335,6 @@
 
 **Source:** Security Week  
 **Published:** Tue, 22 Dec 2026 14:30:00 +0000  
-**Severity:** Critical  
-**Categories:** Vulnerability  
 
 ---
 
@@ -392,7 +388,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -412,7 +408,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -422,7 +418,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-118284, CVE-2026-130134, CVE-2026-128272, CVE-2026-144367, CVE-2026-122209, CVE-2026-122200, CVE-2026-116709, CVE-2026-139934, CVE-2026-122203, CVE-2026-144368, CVE-2026-122272, CVE-2026-145693, CVE-2026-125611  
+**CVEs:** CVE-2026-118284, CVE-2026-116709, CVE-2026-145693, CVE-2026-139934, CVE-2026-122203, CVE-2026-125611, CVE-2026-122272, CVE-2026-122200, CVE-2026-144368, CVE-2026-128272, CVE-2026-144367, CVE-2026-130134, CVE-2026-122209  
 **Categories:** Vulnerability  
 
 ---
