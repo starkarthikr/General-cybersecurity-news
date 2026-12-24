@@ -1,6 +1,97 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+    "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+    "analysis": {
+      "issue": "Guardio found PartyLine’s loader on over 300 payment pages in eight countries and captured card-stealing code on U",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+    "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied.\n\nThat leaves the",
+    "analysis": {
+      "issue": "This week’s ThreatsDay Bulletin covers AI-powered attacks, supply chain breaches, malware campaigns, critical vulnerabilities, data leaks, and cybercr",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Malware",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+    "analysis": {
+      "issue": "JFrog found over 40 Hugging Face repositories with probes designed to reach internal services and collect sensitive environment data",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+    "analysis": {
+      "issue": "European agencies warn that attackers are exploiting three critical Trellix HX flaws, one of which could allow unauthenticated command execution",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+    "analysis": {
+      "issue": "Microsoft warns an unpatched Windows SMB signing flaw could let attackers who intercept AES-GMAC sessions alter files the user can access",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
     "published": "Thu, 24 Dec 2026 11:18:28 +0530",
@@ -90,49 +181,32 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "published": "Wed, 23 Dec 2026 20:59:06 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.\n\nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+    "source": "Bleeping Computer",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
     "analysis": {
-      "issue": "An attacker used the AI tool PentestCode to compromise five gaming and software sites and redirect downloads to Windows malware",
+      "issue": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Malware"
+        "Data Breach",
+        "Supply Chain"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-    "published": "Wed, 23 Dec 2026 18:26:04 +0530",
-    "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+    "source": "Bleeping Computer",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
     "analysis": {
-      "issue": "In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for nonexistent parent-zone names as authenticated",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-    "published": "Wed, 23 Dec 2026 17:46:48 +0530",
-    "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.\n\nThe fix is already in the stable kernels released",
-    "analysis": {
-      "issue": "Linux announced 548 kernel CVEs in one day, including a 14-year-old TUN flaw that can expose kernel memory to local users on some systems",
+      "issue": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -144,38 +218,42 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-    "published": "Wed, 23 Dec 2026 17:39:21 +0530",
-    "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\n\nWhich systems the credentials unlocked, when the access began, and who was behind it remain",
+    "source": "Bleeping Computer",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
     "analysis": {
-      "issue": "Redis says credentials exposed in a breach of its development systems were used to gain unauthorized access and attempts to use them continue",
+      "issue": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "High",
+      "cves": [
+        "CVE-2026-126983"
+      ],
       "threat_categories": [
-        "General Security"
+        "Vulnerability"
       ]
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Why Helpdesk Verification Has to Work Both Ways",
-    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-    "published": "Wed, 23 Dec 2026 17:13:04 +0530",
-    "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+    "source": "Bleeping Computer",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
     "analysis": {
-      "issue": "Attackers impersonate IT helpdesks to gain remote access and steal credentials, exposing the need for mutual identity verification",
+      "issue": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-155101"
+      ],
       "threat_categories": [
-        "General Security"
+        "Vulnerability"
       ]
     }
   },
@@ -290,69 +368,13 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Financial services giant Voya discloses data breach affecting advisors",
-    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-    "published": "Wed, 23 Dec 2026 05:40:05 -0500",
-    "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+    "source": "Krebs On Security",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
     "analysis": {
-      "issue": "American financial services firm Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-    "published": "Wed, 23 Dec 2026 04:34:17 -0500",
-    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-    "analysis": {
-      "issue": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2026-138442"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-    "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-    "published": "Wed, 23 Dec 2026 03:30:49 -0500",
-    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-    "analysis": {
-      "issue": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "published": "Tue, 22 Dec 2026 17:32:06 -0500",
-    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-    "analysis": {
-      "issue": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27",
+      "issue": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -360,16 +382,10 @@
       "cves": [],
       "threat_categories": [
         "Data Breach",
-        "Supply Chain"
+        "Vulnerability",
+        "APT"
       ]
     }
-  },
-  {
-    "source": "Krebs On Security",
-    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-    "published": "Mon, 21 Dec 2026 23:05:56 +0000",
-    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google."
   },
   {
     "source": "Krebs On Security",
@@ -424,9 +440,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
+        "CVE-2026-42897",
         "CVE-2026-139934",
-        "CVE-2026-42897"
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -548,6 +564,109 @@
   },
   {
     "source": "Security Week",
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "published": "Thu, 24 Dec 2026 12:34:14 +0000",
+    "summary": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/\">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-156442",
+        "CVE-2026-156441"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "published": "Thu, 24 Dec 2026 12:25:47 +0000",
+    "summary": "<p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p>\n<p>The post <a href=\"https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/\">Three Movable Type Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-139968",
+        "CVE-2026-125615",
+        "CVE-2026-144980"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "published": "Thu, 24 Dec 2026 12:19:04 +0000",
+    "summary": "<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p>\n<p>The post <a href=\"https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/\">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "Malware",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "published": "Thu, 24 Dec 2026 08:59:53 +0000",
+    "summary": "<p>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>\n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/\">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "published": "Thu, 24 Dec 2026 06:29:15 +0000",
+    "summary": "<p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.</p>\n<p>The post <a href=\"https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/\">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-154269",
+        "CVE-2026-132165"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
     "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
     "published": "Wed, 23 Dec 2026 13:49:52 +0000",
@@ -597,8 +716,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-133518",
-        "CVE-2026-129922",
-        "CVE-2026-138442"
+        "CVE-2026-138442",
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -636,93 +755,12 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-107105",
         "CVE-2026-13403",
-        "CVE-2026-107101",
-        "CVE-2026-107105"
+        "CVE-2026-107101"
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-    "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-    "published": "Tue, 22 Dec 2026 16:33:51 +0000",
-    "summary": "<p>Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p>\n<p>The post <a href=\"https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/\">Hackers Accessed Data of 26.5 Million Yazio Users</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Game Over: Continue?",
-    "link": "https://www.securityweek.com/game-over-continue/",
-    "published": "Tue, 22 Dec 2026 14:30:00 +0000",
-    "summary": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>\n<p>The post <a href=\"https://www.securityweek.com/game-over-continue/\">Game Over: Continue?</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
-  },
-  {
-    "source": "Security Week",
-    "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-    "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-    "published": "Tue, 22 Dec 2026 13:47:29 +0000",
-    "summary": "<p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p>\n<p>The post <a href=\"https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/\">OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-    "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-    "published": "Tue, 22 Dec 2026 13:33:46 +0000",
-    "summary": "<p>The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.</p>\n<p>The post <a href=\"https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/\">Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-    "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-    "published": "Tue, 22 Dec 2026 12:26:58 +0000",
-    "summary": "<p>A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.</p>\n<p>The post <a href=\"https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/\">1 Million Email Addresses Exposed in Nestle Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware",
-        "Data Breach"
       ]
     }
   },
@@ -798,8 +836,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -842,18 +880,18 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-118284",
+        "CVE-2026-122203",
+        "CVE-2026-130134",
+        "CVE-2026-122200",
+        "CVE-2026-122272",
+        "CVE-2026-125611",
         "CVE-2026-116709",
         "CVE-2026-145693",
-        "CVE-2026-139934",
-        "CVE-2026-122203",
-        "CVE-2026-125611",
-        "CVE-2026-122272",
-        "CVE-2026-122200",
-        "CVE-2026-144368",
+        "CVE-2026-118284",
         "CVE-2026-128272",
+        "CVE-2026-144368",
         "CVE-2026-144367",
-        "CVE-2026-130134",
+        "CVE-2026-139934",
         "CVE-2026-122209"
       ],
       "threat_categories": [
@@ -1274,8 +1312,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1300,6 +1338,44 @@
       ],
       "threat_categories": [
         "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "How to set up your new phone safely this Christmas",
+    "link": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+    "published": "Thu, 24 Dec 2026 11:49:33 GMT",
+    "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
+    "analysis": {
+      "issue": "A new phone is exciting, but the first hour with it decides how safe it will be",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Malwarebytes",
+    "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
+    "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
+    "published": "Thu, 24 Dec 2026 09:06:11 GMT",
+    "summary": "Malwarebytes Premium Security was the only product to earn Level 1 Certification in every MRG Effitas consumer security assessment this year.",
+    "analysis": {
+      "issue": "Over the course of 2026, independent security testing organization MRG Effitas put some of the world’s best-known consumer security products up against 1,800 real-world malware samples",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware",
+        "Malware",
+        "Phishing"
       ]
     }
   },
@@ -1448,43 +1524,6 @@
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "Booking.com data breach puts customers’ passports and IDs at risk",
-    "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
-    "published": "Fri, 18 Dec 2026 15:02:26 GMT",
-    "summary": "A breach at an identity verification provider used by Booking.com may have exposed customers’ identity documents and photos.",
-    "analysis": {
-      "issue": "In notifications sent to affected customers, Booking",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Malwarebytes",
-    "title": "US states sue AI giants to force stronger safety measures",
-    "link": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
-    "published": "Thu, 17 Dec 2026 15:38:00 GMT",
-    "summary": "Four US states want OpenAI, Anthropic, Google, Meta, and SpaceX to stop developing high-risk AI models until independent experts deem them safe.",
-    "analysis": {
-      "issue": "On December 16, four US states sued some of the biggest names in artificial intelligence",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
