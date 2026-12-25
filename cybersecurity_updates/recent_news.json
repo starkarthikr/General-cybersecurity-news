@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "published": "Fri, 25 Dec 2026 11:39:38 +0530",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+    "analysis": {
+      "issue": "Adoptium took its download API offline after a marketplace signing key leaked and a bot changed the Temurin 17 Linux download link",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+    "analysis": {
+      "issue": "A backdoor in Debian's anacron can run a 4 KB payload as root if its SHA-256 hash matches one hidden in an error message",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "published": "Thu, 24 Dec 2026 21:32:30 +0530",
@@ -138,42 +174,6 @@
       "cause": null,
       "timeline": null,
       "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-    "published": "Wed, 23 Dec 2026 22:20:51 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
-    "analysis": {
-      "issue": "Attackers steal WhatsApp Web sessions to hijack business accounts and send fake invoices to customers",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-    "published": "Wed, 23 Dec 2026 21:39:00 +0530",
-    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
-    "analysis": {
-      "issue": "A MongoDB Ops Manager flaw lets unauthenticated attackers reset the Global Owner's password when self-registration is enabled",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
       "cves": [],
       "threat_categories": [
         "General Security"
@@ -440,8 +440,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-42897",
+        "CVE-2026-145693",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -575,8 +575,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-156441",
-        "CVE-2026-156442"
+        "CVE-2026-156442",
+        "CVE-2026-156441"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -755,9 +755,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-107105",
         "CVE-2026-13403",
-        "CVE-2026-107101",
-        "CVE-2026-107105"
+        "CVE-2026-107101"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -880,19 +880,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-118284",
-        "CVE-2026-122209",
-        "CVE-2026-144368",
-        "CVE-2026-122203",
-        "CVE-2026-130134",
-        "CVE-2026-122272",
-        "CVE-2026-139934",
-        "CVE-2026-128272",
         "CVE-2026-116709",
+        "CVE-2026-122203",
+        "CVE-2026-128272",
+        "CVE-2026-144368",
+        "CVE-2026-139934",
+        "CVE-2026-118284",
+        "CVE-2026-144367",
+        "CVE-2026-130134",
         "CVE-2026-145693",
-        "CVE-2026-122200",
+        "CVE-2026-122209",
         "CVE-2026-125611",
-        "CVE-2026-144367"
+        "CVE-2026-122272",
+        "CVE-2026-122200"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1312,8 +1312,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",

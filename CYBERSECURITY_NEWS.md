@@ -1,10 +1,28 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-25 05:25:27 UTC
+**Last Updated:** 2026-12-25 06:45:39 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+### 1. [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 25 Dec 2026 11:39:38 +0530  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 2. [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 25 Dec 2026 11:16:28 +0530  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 3. [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 21:32:30 +0530  
@@ -13,7 +31,7 @@
 
 ---
 
-### 2. [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
+### 4. [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 19:39:37 +0530  
@@ -22,7 +40,7 @@
 
 ---
 
-### 3. [ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
+### 5. [ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 19:36:20 +0530  
@@ -31,7 +49,7 @@
 
 ---
 
-### 4. [Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
+### 6. [Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 14:54:19 +0530  
@@ -40,7 +58,7 @@
 
 ---
 
-### 5. [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+### 7. [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 14:54:16 +0530  
@@ -49,7 +67,7 @@
 
 ---
 
-### 6. [Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+### 8. [Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 12:02:03 +0530  
@@ -58,7 +76,7 @@
 
 ---
 
-### 7. [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+### 9. [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 11:18:28 +0530  
@@ -67,29 +85,11 @@
 
 ---
 
-### 8. [Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+### 10. [Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 01:06:16 +0530  
 **Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 9. [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 23 Dec 2026 22:20:51 +0530  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 10. [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 23 Dec 2026 21:39:00 +0530  
-**Severity:** Low  
 **Categories:** General Security  
 
 ---
@@ -218,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -283,7 +283,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-156441, CVE-2026-156442  
+**CVEs:** CVE-2026-156442, CVE-2026-156441  
 **Categories:** Vulnerability  
 
 ---
@@ -368,7 +368,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 06:47:22 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-13403, CVE-2026-107101, CVE-2026-107105  
+**CVEs:** CVE-2026-107105, CVE-2026-13403, CVE-2026-107101  
 **Categories:** Vulnerability  
 
 ---
@@ -426,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-118284, CVE-2026-122209, CVE-2026-144368, CVE-2026-122203, CVE-2026-130134, CVE-2026-122272, CVE-2026-139934, CVE-2026-128272, CVE-2026-116709, CVE-2026-145693, CVE-2026-122200, CVE-2026-125611, CVE-2026-144367  
+**CVEs:** CVE-2026-116709, CVE-2026-122203, CVE-2026-128272, CVE-2026-144368, CVE-2026-139934, CVE-2026-118284, CVE-2026-144367, CVE-2026-130134, CVE-2026-145693, CVE-2026-122209, CVE-2026-125611, CVE-2026-122272, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -636,7 +636,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
