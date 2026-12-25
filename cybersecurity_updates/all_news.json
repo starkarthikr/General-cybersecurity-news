@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.\n\n\"Earlier this morning we detected a deposit processing bug that was exploited",
+    "analysis": {
+      "issue": "Coinbase says attackers exploited a deposit processing bug to steal corporate cash, leaving customer funds and accounts unaffected",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
+    "analysis": {
+      "issue": "4 fixes a critical pre-auth RCE flaw, but the official Docker image tagged “latest” still ships vulnerable version 6",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
     "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
     "published": "Fri, 25 Dec 2026 15:31:01 +0530",
@@ -142,42 +178,6 @@
       "threat_categories": [
         "Malware",
         "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-    "published": "Thu, 24 Dec 2026 14:54:19 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-    "analysis": {
-      "issue": "JFrog found over 40 Hugging Face repositories with probes designed to reach internal services and collect sensitive environment data",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-    "published": "Thu, 24 Dec 2026 14:54:16 +0530",
-    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-    "analysis": {
-      "issue": "European agencies warn that attackers are exploiting three critical Trellix HX flaws, one of which could allow unauthenticated command execution",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -444,9 +444,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
+        "CVE-2026-139934",
         "CVE-2026-42897",
-        "CVE-2026-139934"
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -625,8 +625,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139968",
         "CVE-2026-125615",
+        "CVE-2026-139968",
         "CVE-2026-144980"
       ],
       "threat_categories": [
@@ -744,9 +744,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-129922",
         "CVE-2026-138442",
-        "CVE-2026-133518"
+        "CVE-2026-133518",
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -822,8 +822,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -843,8 +843,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -887,19 +887,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-144367",
-        "CVE-2026-122200",
         "CVE-2026-122209",
-        "CVE-2026-125611",
-        "CVE-2026-144368",
-        "CVE-2026-139934",
-        "CVE-2026-122203",
         "CVE-2026-122272",
         "CVE-2026-130134",
-        "CVE-2026-116709",
         "CVE-2026-145693",
-        "CVE-2026-118284",
-        "CVE-2026-128272"
+        "CVE-2026-144368",
+        "CVE-2026-139934",
+        "CVE-2026-116709",
+        "CVE-2026-125611",
+        "CVE-2026-122200",
+        "CVE-2026-122203",
+        "CVE-2026-128272",
+        "CVE-2026-144367",
+        "CVE-2026-118284"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1319,8 +1319,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",
