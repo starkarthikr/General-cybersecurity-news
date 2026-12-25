@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-25 18:33:41 UTC
+**Last Updated:** 2026-12-25 21:27:09 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+### 1. [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 25 Dec 2026 23:58:52 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 22:49:21 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
+### 3. [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 21:23:47 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+### 4. [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 15:31:01 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+### 5. [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 14:45:38 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+### 6. [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 12:23:34 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+### 7. [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 11:39:38 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+### 8. [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 11:16:28 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+### 9. [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 21:32:30 +0530  
@@ -76,21 +85,12 @@
 
 ---
 
-### 9. [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
+### 10. [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 24 Dec 2026 19:39:37 +0530  
 **Severity:** Low  
 **Categories:** APT  
-
----
-
-### 10. [ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 24 Dec 2026 19:36:20 +0530  
-**Severity:** Critical  
-**Categories:** Malware, Supply Chain  
 
 ---
 
@@ -219,7 +219,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-42897, CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -283,9 +283,6 @@
 
 **Source:** Security Week  
 **Published:** Fri, 25 Dec 2026 12:33:46 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-126983  
-**Categories:** Ransomware, Data Breach, Vulnerability, Malware, Phishing, DDoS  
 
 ---
 
@@ -294,7 +291,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-156442, CVE-2026-156441  
+**CVEs:** CVE-2026-156441, CVE-2026-156442  
 **Categories:** Vulnerability  
 
 ---
@@ -304,7 +301,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-125615, CVE-2026-139968, CVE-2026-144980  
+**CVEs:** CVE-2026-139968, CVE-2026-144980, CVE-2026-125615  
 **Categories:** Vulnerability  
 
 ---
@@ -332,7 +329,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 06:29:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-154269, CVE-2026-132165  
+**CVEs:** CVE-2026-132165, CVE-2026-154269  
 **Categories:** Vulnerability  
 
 ---
@@ -360,7 +357,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-138442, CVE-2026-133518, CVE-2026-129922  
+**CVEs:** CVE-2026-129922, CVE-2026-133518, CVE-2026-138442  
 **Categories:** Vulnerability  
 
 ---
@@ -397,7 +394,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -417,7 +414,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -427,7 +424,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122209, CVE-2026-122272, CVE-2026-130134, CVE-2026-145693, CVE-2026-144368, CVE-2026-139934, CVE-2026-116709, CVE-2026-125611, CVE-2026-122200, CVE-2026-122203, CVE-2026-128272, CVE-2026-144367, CVE-2026-118284  
+**CVEs:** CVE-2026-144367, CVE-2026-116709, CVE-2026-122200, CVE-2026-122203, CVE-2026-122209, CVE-2026-122272, CVE-2026-128272, CVE-2026-144368, CVE-2026-139934, CVE-2026-130134, CVE-2026-125611, CVE-2026-118284, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -738,7 +735,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**CVEs:** CVE-2026-127225, CVE-2026-127226  
 **Categories:** Vulnerability  
 
 ---
