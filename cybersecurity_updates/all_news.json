@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led",
+    "analysis": {
+      "issue": "Nexi says attackers stole card data linked to about 42,000 transactions and accessed CVV numbers in a small number of cases",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+    "analysis": {
+      "issue": "Supré says a WebRTC checkout skimmer may have stolen credit card details from more than 32,000 customers",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
     "published": "Sat, 26 Dec 2026 03:40:54 +0530",
@@ -145,38 +181,20 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-    "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+    "source": "Bleeping Computer",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+    "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
     "analysis": {
-      "issue": "A backdoor in Debian's anacron can run a 4 KB payload as root if its SHA-256 hash matches one hidden in an error message",
+      "issue": "Kali Linux released version 2026",
       "solution": null,
       "cause": null,
       "timeline": null,
       "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-    "published": "Thu, 24 Dec 2026 21:32:30 +0530",
-    "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-    "analysis": {
-      "issue": "PaperCut warns of AI-generated attacks on internet-facing NG/MF servers, with fixes expected December 28",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
+        "General Security"
       ]
     }
   },
@@ -352,25 +370,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-    "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-    "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-    "analysis": {
-      "issue": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "APT",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -443,9 +442,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
+        "CVE-2026-139934",
         "CVE-2026-42897",
-        "CVE-2026-139934"
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -624,9 +623,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-125615",
         "CVE-2026-139968",
-        "CVE-2026-144980"
+        "CVE-2026-144980",
+        "CVE-2026-125615"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -659,7 +658,18 @@
     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
     "published": "Thu, 24 Dec 2026 08:59:53 +0000",
-    "summary": "<p>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>\n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/\">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+    "summary": "<p>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>\n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/\">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
   },
   {
     "source": "Security Week",
@@ -674,8 +684,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-154269"
+        "CVE-2026-154269",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -705,7 +715,19 @@
     "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
     "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
     "published": "Wed, 23 Dec 2026 11:49:58 +0000",
-    "summary": "<p>Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.</p>\n<p>The post <a href=\"https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/\">Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+    "summary": "<p>Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.</p>\n<p>The post <a href=\"https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/\">Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Supply Chain"
+      ]
+    }
   },
   {
     "source": "Security Week",
@@ -720,9 +742,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-129922",
         "CVE-2026-138442",
-        "CVE-2026-133518"
+        "CVE-2026-133518",
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -819,8 +841,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -863,19 +885,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-122209",
-        "CVE-2026-116709",
-        "CVE-2026-130134",
-        "CVE-2026-139934",
-        "CVE-2026-122200",
-        "CVE-2026-122272",
-        "CVE-2026-118284",
         "CVE-2026-125611",
         "CVE-2026-144367",
-        "CVE-2026-122203",
         "CVE-2026-128272",
-        "CVE-2026-144368"
+        "CVE-2026-130134",
+        "CVE-2026-116709",
+        "CVE-2026-144368",
+        "CVE-2026-139934",
+        "CVE-2026-122203",
+        "CVE-2026-122272",
+        "CVE-2026-122209",
+        "CVE-2026-118284",
+        "CVE-2026-122200",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1295,8 +1317,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
