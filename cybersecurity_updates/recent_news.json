@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "published": "Sat, 26 Dec 2026 03:40:54 +0530",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+    "analysis": {
+      "issue": "Police identified 5,760 suspects and seized about $142 million in assets in an INTERPOL-led cyber fraud operation across 48 jurisdictions",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "published": "Fri, 25 Dec 2026 23:58:52 +0530",
@@ -159,24 +177,6 @@
       "cves": [],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-    "published": "Thu, 24 Dec 2026 19:39:37 +0530",
-    "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-    "analysis": {
-      "issue": "Guardio found PartyLine’s loader on over 300 payment pages in eight countries and captured card-stealing code on U",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "APT"
       ]
     }
   },
@@ -444,8 +444,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-42897",
-        "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -570,7 +570,25 @@
     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
     "published": "Fri, 25 Dec 2026 12:33:46 +0000",
-    "summary": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/\">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+    "summary": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/\">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-126983"
+      ],
+      "threat_categories": [
+        "Ransomware",
+        "Data Breach",
+        "Vulnerability",
+        "Malware",
+        "Phishing",
+        "DDoS"
+      ]
+    }
   },
   {
     "source": "Security Week",
@@ -607,8 +625,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-139968",
-        "CVE-2026-144980",
-        "CVE-2026-125615"
+        "CVE-2026-125615",
+        "CVE-2026-144980"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -667,8 +685,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-154269"
+        "CVE-2026-154269",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -725,9 +743,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-129922",
+        "CVE-2026-138442",
         "CVE-2026-133518",
-        "CVE-2026-138442"
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -824,8 +842,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -868,19 +886,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-144367",
-        "CVE-2026-116709",
-        "CVE-2026-122200",
-        "CVE-2026-122203",
         "CVE-2026-122209",
-        "CVE-2026-122272",
-        "CVE-2026-128272",
-        "CVE-2026-144368",
-        "CVE-2026-139934",
         "CVE-2026-130134",
+        "CVE-2026-128272",
+        "CVE-2026-116709",
+        "CVE-2026-139934",
+        "CVE-2026-122272",
+        "CVE-2026-122200",
+        "CVE-2026-144367",
+        "CVE-2026-145693",
+        "CVE-2026-122203",
+        "CVE-2026-144368",
         "CVE-2026-125611",
-        "CVE-2026-118284",
-        "CVE-2026-145693"
+        "CVE-2026-118284"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1300,8 +1318,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1507,8 +1525,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127225",
-        "CVE-2026-127226"
+        "CVE-2026-127226",
+        "CVE-2026-127225"
       ],
       "threat_categories": [
         "Vulnerability"
