@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-27 15:31:53 UTC
+**Last Updated:** 2026-12-27 17:55:39 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,7 +94,25 @@
 
 ---
 
-### 11. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+### 11. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 27 Dec 2026 11:40:59 -0500  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 12. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+
+**Source:** Bleeping Computer  
+**Published:** Sun, 27 Dec 2026 10:37:46 -0500  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 13. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 11:49:38 -0500  
@@ -103,7 +121,7 @@
 
 ---
 
-### 12. [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+### 14. [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 10:32:34 -0500  
@@ -112,7 +130,7 @@
 
 ---
 
-### 13. [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
+### 15. [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 09:31:40 -0500  
@@ -121,7 +139,7 @@
 
 ---
 
-### 14. [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
+### 16. [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
 
 **Source:** Bleeping Computer  
 **Published:** Fri, 25 Dec 2026 10:21:32 -0500  
@@ -131,7 +149,7 @@
 
 ---
 
-### 15. [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+### 17. [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 15:35:45 -0500  
@@ -140,7 +158,7 @@
 
 ---
 
-### 16. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+### 18. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 09:00:43 -0500  
@@ -149,7 +167,7 @@
 
 ---
 
-### 17. [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+### 19. [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 08:02:50 -0500  
@@ -158,32 +176,13 @@
 
 ---
 
-### 18. [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
+### 20. [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 24 Dec 2026 05:50:25 -0500  
 **Severity:** High  
 **CVEs:** CVE-2026-126983  
 **Categories:** Vulnerability  
-
----
-
-### 19. [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 24 Dec 2026 04:49:51 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-155101  
-**Categories:** Vulnerability  
-
----
-
-### 20. [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 23 Dec 2026 15:56:29 -0500  
-**Severity:** High  
-**Categories:** Data Breach, Supply Chain  
 
 ---
 
@@ -294,7 +293,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-156441, CVE-2026-156442  
+**CVEs:** CVE-2026-156442, CVE-2026-156441  
 **Categories:** Vulnerability  
 
 ---
@@ -304,7 +303,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139968, CVE-2026-144980, CVE-2026-125615  
+**CVEs:** CVE-2026-139968, CVE-2026-125615, CVE-2026-144980  
 **Categories:** Vulnerability  
 
 ---
@@ -332,7 +331,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 06:29:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-154269, CVE-2026-132165  
+**CVEs:** CVE-2026-132165, CVE-2026-154269  
 **Categories:** Vulnerability  
 
 ---
@@ -360,7 +359,7 @@
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-138442, CVE-2026-133518, CVE-2026-129922  
+**CVEs:** CVE-2026-133518, CVE-2026-129922, CVE-2026-138442  
 **Categories:** Vulnerability  
 
 ---
@@ -417,7 +416,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -427,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122203, CVE-2026-144367, CVE-2026-122200, CVE-2026-118284, CVE-2026-125611, CVE-2026-122272, CVE-2026-139934, CVE-2026-128272, CVE-2026-144368, CVE-2026-116709, CVE-2026-130134, CVE-2026-145693, CVE-2026-122209  
+**CVEs:** CVE-2026-130134, CVE-2026-144368, CVE-2026-125611, CVE-2026-122272, CVE-2026-139934, CVE-2026-144367, CVE-2026-118284, CVE-2026-122200, CVE-2026-116709, CVE-2026-145693, CVE-2026-128272, CVE-2026-122203, CVE-2026-122209  
 **Categories:** Vulnerability  
 
 ---
@@ -738,7 +737,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127225, CVE-2026-127226  
+**CVEs:** CVE-2026-127226, CVE-2026-127225  
 **Categories:** Vulnerability  
 
 ---
