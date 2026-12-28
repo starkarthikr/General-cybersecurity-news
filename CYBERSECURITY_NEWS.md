@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-28 19:19:52 UTC
+**Last Updated:** 2026-12-28 22:12:41 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -94,7 +94,25 @@
 
 ---
 
-### 11. [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+### 11. [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)
+
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 16:37:41 -0500  
+**Severity:** High  
+**Categories:** General Security  
+
+---
+
+### 12. [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
+
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 14:59:35 -0500  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 13. [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 10:45:22 -0500  
@@ -103,7 +121,7 @@
 
 ---
 
-### 12. [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
+### 14. [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 10:23:54 -0500  
@@ -112,7 +130,7 @@
 
 ---
 
-### 13. [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)
+### 15. [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 09:39:18 -0500  
@@ -121,7 +139,7 @@
 
 ---
 
-### 14. [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)
+### 16. [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 08:28:56 -0500  
@@ -130,7 +148,7 @@
 
 ---
 
-### 15. [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
+### 17. [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 07:23:41 -0500  
@@ -139,7 +157,7 @@
 
 ---
 
-### 16. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+### 18. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 27 Dec 2026 11:40:59 -0500  
@@ -148,7 +166,7 @@
 
 ---
 
-### 17. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+### 19. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 27 Dec 2026 10:37:46 -0500  
@@ -157,28 +175,10 @@
 
 ---
 
-### 18. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+### 20. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 11:49:38 -0500  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 19. [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 26 Dec 2026 10:32:34 -0500  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 20. [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 26 Dec 2026 09:31:40 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -216,7 +216,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -345,7 +345,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-156441, CVE-2026-156442  
+**CVEs:** CVE-2026-156442, CVE-2026-156441  
 **Categories:** Vulnerability  
 
 ---
@@ -355,7 +355,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139968, CVE-2026-144980, CVE-2026-125615  
+**CVEs:** CVE-2026-144980, CVE-2026-139968, CVE-2026-125615  
 **Categories:** Vulnerability  
 
 ---
@@ -402,7 +402,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -412,7 +412,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -422,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122272, CVE-2026-144367, CVE-2026-145693, CVE-2026-125611, CVE-2026-128272, CVE-2026-122200, CVE-2026-116709, CVE-2026-130134, CVE-2026-118284, CVE-2026-122209, CVE-2026-122203, CVE-2026-144368, CVE-2026-139934  
+**CVEs:** CVE-2026-122209, CVE-2026-144367, CVE-2026-122200, CVE-2026-118284, CVE-2026-128272, CVE-2026-139934, CVE-2026-125611, CVE-2026-144368, CVE-2026-122272, CVE-2026-116709, CVE-2026-145693, CVE-2026-122203, CVE-2026-130134  
 **Categories:** Vulnerability  
 
 ---
@@ -737,7 +737,16 @@
 
 ---
 
-### 81. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
+### 81. [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 28, 2026 00:00:00-0500  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 82. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 23, 2026 00:00:00-0500  
@@ -746,7 +755,7 @@
 
 ---
 
-### 82. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+### 83. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 18, 2026 00:00:00-0600  
@@ -755,7 +764,7 @@
 
 ---
 
-### 83. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+### 84. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 15, 2026 00:00:00-0600  
@@ -764,7 +773,7 @@
 
 ---
 
-### 84. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+### 85. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 14, 2026 00:00:00-0800  
@@ -774,7 +783,7 @@
 
 ---
 
-### 85. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+### 86. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -783,7 +792,7 @@
 
 ---
 
-### 86. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+### 87. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -792,7 +801,7 @@
 
 ---
 
-### 87. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+### 88. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -801,7 +810,7 @@
 
 ---
 
-### 88. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+### 89. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -810,7 +819,7 @@
 
 ---
 
-### 89. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+### 90. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -820,79 +829,70 @@
 
 ---
 
-### 90. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+### 91. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
-**Source:** Crowdstrike Blog  
-**Published:** Dec 08, 2026 00:00:00-0600  
-**Severity:** Low  
-**Categories:** General Security  
+**Source:** Cisa Alerts  
+**Published:** Mon, 28 Dec 26 12:00:00 +0000  
 
 ---
 
-### 91. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 92. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 23 Dec 26 12:00:00 +0000  
 
 ---
 
-### 92. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 93. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 22 Dec 26 12:00:00 +0000  
 
 ---
 
-### 93. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+### 94. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Fri, 18 Dec 26 12:00:00 +0000  
 
 ---
 
-### 94. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+### 95. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 95. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+### 96. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 96. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
+### 97. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
+### 98. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
+### 99. [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
-
-**Source:** Cisa Alerts  
-**Published:** Thu, 17 Dec 26 12:00:00 +0000  
-
----
-
-### 100. [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
+### 100. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
