@@ -1,10 +1,55 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-28 07:13:03 UTC
+**Last Updated:** 2026-12-28 19:19:52 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
+### 1. [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 22:30:39 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 21:57:40 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 21:39:24 +0530  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 4. [CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 21:34:50 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 5. [Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 21:17:05 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 6. [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 11:16:55 +0530  
@@ -13,7 +58,7 @@
 
 ---
 
-### 2. [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+### 7. [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 10:04:56 +0530  
@@ -22,7 +67,7 @@
 
 ---
 
-### 3. [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+### 8. [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 09:46:20 +0530  
@@ -31,7 +76,7 @@
 
 ---
 
-### 4. [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
+### 9. [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 09:19:24 +0530  
@@ -40,7 +85,7 @@
 
 ---
 
-### 5. [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
+### 10. [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 08:34:29 +0530  
@@ -49,52 +94,52 @@
 
 ---
 
-### 6. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+### 11. [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 
-**Source:** The Hacker News  
-**Published:** Sat, 26 Dec 2026 14:17:44 +0530  
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 10:45:22 -0500  
+**Severity:** Low  
+**Categories:** Supply Chain  
+
+---
+
+### 12. [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
+
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 10:23:54 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 7. [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+### 13. [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)
 
-**Source:** The Hacker News  
-**Published:** Sat, 26 Dec 2026 12:16:11 +0530  
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 09:39:18 -0500  
+**Severity:** Low  
+**Categories:** Malware  
+
+---
+
+### 14. [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)
+
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 08:28:56 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 8. [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+### 15. [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
 
-**Source:** The Hacker News  
-**Published:** Sat, 26 Dec 2026 03:40:54 +0530  
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 07:23:41 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 9. [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 23:58:52 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 22:49:21 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 11. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+### 16. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 27 Dec 2026 11:40:59 -0500  
@@ -103,7 +148,7 @@
 
 ---
 
-### 12. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+### 17. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 27 Dec 2026 10:37:46 -0500  
@@ -112,7 +157,7 @@
 
 ---
 
-### 13. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+### 18. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 11:49:38 -0500  
@@ -121,7 +166,7 @@
 
 ---
 
-### 14. [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+### 19. [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 10:32:34 -0500  
@@ -130,59 +175,12 @@
 
 ---
 
-### 15. [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
+### 20. [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
 
 **Source:** Bleeping Computer  
 **Published:** Sat, 26 Dec 2026 09:31:40 -0500  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 16. [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
-
-**Source:** Bleeping Computer  
-**Published:** Fri, 25 Dec 2026 10:21:32 -0500  
-**Severity:** Low  
-**CVEs:** CVE-2026-159651  
-**Categories:** Vulnerability, Malware  
-
----
-
-### 17. [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 24 Dec 2026 15:35:45 -0500  
-**Severity:** Low  
-**Categories:** Data Breach  
-
----
-
-### 18. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 24 Dec 2026 09:00:43 -0500  
-**Severity:** Low  
-**Categories:** Data Breach, Supply Chain  
-
----
-
-### 19. [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 24 Dec 2026 08:02:50 -0500  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 20. [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
-
-**Source:** Bleeping Computer  
-**Published:** Thu, 24 Dec 2026 05:50:25 -0500  
-**Severity:** High  
-**CVEs:** CVE-2026-126983  
-**Categories:** Vulnerability  
 
 ---
 
@@ -218,7 +216,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
+**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -278,7 +276,52 @@
 
 ---
 
-### 31. [Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
+### 31. [Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)
+
+**Source:** Security Week  
+**Published:** Mon, 28 Dec 2026 12:15:22 +0000  
+**Severity:** Low  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 32. [UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack](https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/)
+
+**Source:** Security Week  
+**Published:** Mon, 28 Dec 2026 09:57:23 +0000  
+**Severity:** Critical  
+**Categories:** Ransomware, Data Breach, Vulnerability, Malware  
+
+---
+
+### 33. [Blackboard Breach Triggers Global Learning Platform Outage](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
+
+**Source:** Security Week  
+**Published:** Mon, 28 Dec 2026 09:04:53 +0000  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 34. [Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns](https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/)
+
+**Source:** Security Week  
+**Published:** Mon, 28 Dec 2026 07:50:08 +0000  
+**Severity:** High  
+**Categories:** General Security  
+
+---
+
+### 35. [PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
+
+**Source:** Security Week  
+**Published:** Mon, 28 Dec 2026 07:27:09 +0000  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 36. [Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
 
 **Source:** Security Week  
 **Published:** Mon, 28 Dec 2026 05:41:08 +0000  
@@ -287,7 +330,7 @@
 
 ---
 
-### 32. [In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
+### 37. [In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
 
 **Source:** Security Week  
 **Published:** Fri, 25 Dec 2026 12:33:46 +0000  
@@ -297,7 +340,7 @@
 
 ---
 
-### 33. [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
+### 38. [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
@@ -307,69 +350,22 @@
 
 ---
 
-### 34. [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
+### 39. [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-125615, CVE-2026-139968, CVE-2026-144980  
+**CVEs:** CVE-2026-139968, CVE-2026-144980, CVE-2026-125615  
 **Categories:** Vulnerability  
 
 ---
 
-### 35. [ScyllaDB Cloud Breach Exposes Customer Data and Source Code](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+### 40. [ScyllaDB Cloud Breach Exposes Customer Data and Source Code](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:19:04 +0000  
 **Severity:** Critical  
 **Categories:** Data Breach, Vulnerability, Malware, Supply Chain  
-
----
-
-### 36. [Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal](https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/)
-
-**Source:** Security Week  
-**Published:** Thu, 24 Dec 2026 08:59:53 +0000  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 37. [Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner](https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/)
-
-**Source:** Security Week  
-**Published:** Thu, 24 Dec 2026 06:29:15 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-154269  
-**Categories:** Vulnerability  
-
----
-
-### 38. [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
-
-**Source:** Security Week  
-**Published:** Wed, 23 Dec 2026 13:49:52 +0000  
-**Severity:** High  
-**Categories:** Vulnerability  
-
----
-
-### 39. [Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)
-
-**Source:** Security Week  
-**Published:** Wed, 23 Dec 2026 11:49:58 +0000  
-**Severity:** Low  
-**Categories:** Data Breach, Supply Chain  
-
----
-
-### 40. [CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
-
-**Source:** Security Week  
-**Published:** Wed, 23 Dec 2026 09:22:29 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-133518, CVE-2026-138442, CVE-2026-129922  
-**Categories:** Vulnerability  
 
 ---
 
@@ -406,7 +402,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -426,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-128272, CVE-2026-122200, CVE-2026-139934, CVE-2026-125611, CVE-2026-118284, CVE-2026-122203, CVE-2026-116709, CVE-2026-144368, CVE-2026-145693, CVE-2026-122272, CVE-2026-122209, CVE-2026-144367, CVE-2026-130134  
+**CVEs:** CVE-2026-122272, CVE-2026-144367, CVE-2026-145693, CVE-2026-125611, CVE-2026-128272, CVE-2026-122200, CVE-2026-116709, CVE-2026-130134, CVE-2026-118284, CVE-2026-122209, CVE-2026-122203, CVE-2026-144368, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -651,7 +647,25 @@
 
 ---
 
-### 71. [How to set up your new phone safely this Christmas](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas)
+### 71. [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
+
+**Source:** Malwarebytes  
+**Published:** Mon, 28 Dec 2026 11:46:11 GMT  
+**Severity:** High  
+**Categories:** Malware, Phishing, APT, Supply Chain  
+
+---
+
+### 72. [A week in security (December 21 – December 27)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2)
+
+**Source:** Malwarebytes  
+**Published:** Mon, 28 Dec 2026 08:01:00 GMT  
+**Severity:** Low  
+**Categories:** Malware, Phishing  
+
+---
+
+### 73. [How to set up your new phone safely this Christmas](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 24 Dec 2026 11:49:33 GMT  
@@ -660,7 +674,7 @@
 
 ---
 
-### 72. [Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026)
+### 74. [Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 24 Dec 2026 09:06:11 GMT  
@@ -669,7 +683,7 @@
 
 ---
 
-### 73. [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
+### 75. [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 23 Dec 2026 12:05:48 GMT  
@@ -678,7 +692,7 @@
 
 ---
 
-### 74. [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud)
+### 76. [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 13:57:23 GMT  
@@ -687,7 +701,7 @@
 
 ---
 
-### 75. [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users)
+### 77. [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 13:24:18 GMT  
@@ -696,7 +710,7 @@
 
 ---
 
-### 76. [How we learned to ship Android updates every two weeks](https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks)
+### 78. [How we learned to ship Android updates every two weeks](https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 08:49:55 GMT  
@@ -705,7 +719,7 @@
 
 ---
 
-### 77. [Fake Muse apps stole Facebook accounts, even with 2FA switched on](https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on)
+### 79. [Fake Muse apps stole Facebook accounts, even with 2FA switched on](https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 21 Dec 2026 16:14:28 GMT  
@@ -714,31 +728,12 @@
 
 ---
 
-### 78. [Quest Diagnostics breach: 2.45 million patients notified](https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified)
+### 80. [Quest Diagnostics breach: 2.45 million patients notified](https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 21 Dec 2026 11:59:00 GMT  
 **Severity:** Low  
 **Categories:** Phishing  
-
----
-
-### 79. [A week in security (December 14 – December 20)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2)
-
-**Source:** Malwarebytes  
-**Published:** Mon, 21 Dec 2026 08:01:00 GMT  
-**Severity:** Low  
-**Categories:** Malware  
-
----
-
-### 80. [A not-so-secret key exposed every Govee smart device on the planet](https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet)
-
-**Source:** Malwarebytes  
-**Published:** Fri, 18 Dec 2026 17:10:47 GMT  
-**Severity:** Critical  
-**CVEs:** CVE-2026-127225, CVE-2026-127226  
-**Categories:** Vulnerability  
 
 ---
 
