@@ -1,6 +1,24 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "published": "Mon, 28 Dec 2026 11:16:55 +0530",
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+    "analysis": {
+      "issue": "On some nginx setups, an unpatched Cacti flaw lets attackers bypass login and create a permanent admin account",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
     "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
     "published": "Mon, 28 Dec 2026 10:04:56 +0530",
@@ -158,24 +176,6 @@
       "cves": [],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-    "published": "Fri, 25 Dec 2026 21:23:47 +0530",
-    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
-    "analysis": {
-      "issue": "4 fixes a critical pre-auth RCE flaw, but the official Docker image tagged “latest” still ships vulnerable version 6",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -439,8 +439,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-139934",
-        "CVE-2026-42897",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -562,6 +562,24 @@
   },
   {
     "source": "Security Week",
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "published": "Mon, 28 Dec 2026 05:41:08 +0000",
+    "summary": "<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p>\n<p>The post <a href=\"https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/\">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
     "published": "Fri, 25 Dec 2026 12:33:46 +0000",
@@ -598,8 +616,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-156442",
-        "CVE-2026-156441"
+        "CVE-2026-156441",
+        "CVE-2026-156442"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -620,8 +638,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-125615",
-        "CVE-2026-144980",
-        "CVE-2026-139968"
+        "CVE-2026-139968",
+        "CVE-2026-144980"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -680,8 +698,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-154269",
-        "CVE-2026-132165"
+        "CVE-2026-132165",
+        "CVE-2026-154269"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -739,29 +757,11 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-133518",
-        "CVE-2026-129922",
-        "CVE-2026-138442"
+        "CVE-2026-138442",
+        "CVE-2026-129922"
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-    "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-    "published": "Wed, 23 Dec 2026 09:15:10 +0000",
-    "summary": "<p>Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.</p>\n<p>The post <a href=\"https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/\">Voya Financial Discloses Data Breach Impacting Thousands</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
       ]
     }
   },
@@ -858,8 +858,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
+        "CVE-2026-145705",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Data Breach",
@@ -881,18 +881,18 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-144368",
-        "CVE-2026-125611",
-        "CVE-2026-139934",
-        "CVE-2026-122209",
-        "CVE-2026-116709",
-        "CVE-2026-122203",
-        "CVE-2026-122200",
-        "CVE-2026-144367",
-        "CVE-2026-122272",
-        "CVE-2026-145693",
-        "CVE-2026-118284",
         "CVE-2026-128272",
+        "CVE-2026-122200",
+        "CVE-2026-139934",
+        "CVE-2026-125611",
+        "CVE-2026-118284",
+        "CVE-2026-122203",
+        "CVE-2026-116709",
+        "CVE-2026-144368",
+        "CVE-2026-145693",
+        "CVE-2026-122272",
+        "CVE-2026-122209",
+        "CVE-2026-144367",
         "CVE-2026-130134"
       ],
       "threat_categories": [
@@ -1313,8 +1313,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
@@ -1520,8 +1520,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127226",
-        "CVE-2026-127225"
+        "CVE-2026-127225",
+        "CVE-2026-127226"
       ],
       "threat_categories": [
         "Vulnerability"

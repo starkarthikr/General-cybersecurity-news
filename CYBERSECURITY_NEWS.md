@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-28 05:40:56 UTC
+**Last Updated:** 2026-12-28 07:13:03 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+### 1. [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 11:16:55 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 10:04:56 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+### 3. [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 09:46:20 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
+### 4. [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 09:19:24 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
+### 5. [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 08:34:29 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+### 6. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 26 Dec 2026 14:17:44 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+### 7. [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 26 Dec 2026 12:16:11 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+### 8. [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 26 Dec 2026 03:40:54 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+### 9. [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 23:58:52 +0530  
@@ -76,21 +85,12 @@
 
 ---
 
-### 9. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+### 10. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 22:49:21 +0530  
 **Severity:** Low  
 **Categories:** Vulnerability  
-
----
-
-### 10. [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 21:23:47 +0530  
-**Severity:** Critical  
-**Categories:** General Security  
 
 ---
 
@@ -218,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -278,7 +278,16 @@
 
 ---
 
-### 31. [In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
+### 31. [Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
+
+**Source:** Security Week  
+**Published:** Mon, 28 Dec 2026 05:41:08 +0000  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 32. [In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
 
 **Source:** Security Week  
 **Published:** Fri, 25 Dec 2026 12:33:46 +0000  
@@ -288,27 +297,27 @@
 
 ---
 
-### 32. [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
+### 33. [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-156442, CVE-2026-156441  
+**CVEs:** CVE-2026-156441, CVE-2026-156442  
 **Categories:** Vulnerability  
 
 ---
 
-### 33. [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
+### 34. [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-125615, CVE-2026-144980, CVE-2026-139968  
+**CVEs:** CVE-2026-125615, CVE-2026-139968, CVE-2026-144980  
 **Categories:** Vulnerability  
 
 ---
 
-### 34. [ScyllaDB Cloud Breach Exposes Customer Data and Source Code](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+### 35. [ScyllaDB Cloud Breach Exposes Customer Data and Source Code](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:19:04 +0000  
@@ -317,7 +326,7 @@
 
 ---
 
-### 35. [Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal](https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/)
+### 36. [Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal](https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 08:59:53 +0000  
@@ -326,17 +335,17 @@
 
 ---
 
-### 36. [Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner](https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/)
+### 37. [Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner](https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/)
 
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 06:29:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-154269, CVE-2026-132165  
+**CVEs:** CVE-2026-132165, CVE-2026-154269  
 **Categories:** Vulnerability  
 
 ---
 
-### 37. [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
+### 38. [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
 
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 13:49:52 +0000  
@@ -345,7 +354,7 @@
 
 ---
 
-### 38. [Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)
+### 39. [Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)
 
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 11:49:58 +0000  
@@ -354,22 +363,13 @@
 
 ---
 
-### 39. [CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
+### 40. [CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
 
 **Source:** Security Week  
 **Published:** Wed, 23 Dec 2026 09:22:29 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-133518, CVE-2026-129922, CVE-2026-138442  
+**CVEs:** CVE-2026-133518, CVE-2026-138442, CVE-2026-129922  
 **Categories:** Vulnerability  
-
----
-
-### 40. [Voya Financial Discloses Data Breach Impacting Thousands](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/)
-
-**Source:** Security Week  
-**Published:** Wed, 23 Dec 2026 09:15:10 +0000  
-**Severity:** Low  
-**Categories:** Data Breach  
 
 ---
 
@@ -416,7 +416,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -426,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144368, CVE-2026-125611, CVE-2026-139934, CVE-2026-122209, CVE-2026-116709, CVE-2026-122203, CVE-2026-122200, CVE-2026-144367, CVE-2026-122272, CVE-2026-145693, CVE-2026-118284, CVE-2026-128272, CVE-2026-130134  
+**CVEs:** CVE-2026-128272, CVE-2026-122200, CVE-2026-139934, CVE-2026-125611, CVE-2026-118284, CVE-2026-122203, CVE-2026-116709, CVE-2026-144368, CVE-2026-145693, CVE-2026-122272, CVE-2026-122209, CVE-2026-144367, CVE-2026-130134  
 **Categories:** Vulnerability  
 
 ---
@@ -636,7 +636,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -737,7 +737,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127226, CVE-2026-127225  
+**CVEs:** CVE-2026-127225, CVE-2026-127226  
 **Categories:** Vulnerability  
 
 ---
