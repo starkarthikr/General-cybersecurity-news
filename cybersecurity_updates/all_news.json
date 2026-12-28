@@ -1,6 +1,78 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+    "analysis": {
+      "issue": "Mistral AI says an intruder accessed some Vibe sandboxes that may have held customer source code, uploaded files and session histories",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
+    "analysis": {
+      "issue": "Apache patched a critical ActiveMQ Classic flaw that could let unauthenticated attackers run code through reachable WebSocket connectors",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+    "analysis": {
+      "issue": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "published": "Mon, 28 Dec 2026 08:34:29 +0530",
+    "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+    "analysis": {
+      "issue": "Opening a crafted text file in terminal Vim on Unix-like systems could run commands as the user if modelines are enabled and the terminal responds",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
     "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
     "published": "Sat, 26 Dec 2026 14:17:44 +0530",
@@ -104,79 +176,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "published": "Fri, 25 Dec 2026 15:31:01 +0530",
-    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-    "analysis": {
-      "issue": "Lazarus Group used a rewritten BLINDINGCAN backdoor in Japan to deploy tools that can decrypt Chrome and Edge cookies and saved passwords",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Malware",
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-    "published": "Fri, 25 Dec 2026 14:45:38 +0530",
-    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-    "analysis": {
-      "issue": "A researcher demonstrated three wolfSSL mTLS bypasses in nginx, including one that let a rejected client through on its next request",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-    "published": "Fri, 25 Dec 2026 12:23:34 +0530",
-    "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
-    "analysis": {
-      "issue": "Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop without a tap",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-    "published": "Fri, 25 Dec 2026 11:39:38 +0530",
-    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-    "analysis": {
-      "issue": "Adoptium took its download API offline after a marketplace signing key leaked and a bot changed the Temurin 17 Linux download link",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach"
       ]
     }
   },
@@ -439,9 +438,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-139934",
         "CVE-2026-42897",
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -599,8 +598,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-156441",
-        "CVE-2026-156442"
+        "CVE-2026-156442",
+        "CVE-2026-156441"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -620,9 +619,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139968",
+        "CVE-2026-125615",
         "CVE-2026-144980",
-        "CVE-2026-125615"
+        "CVE-2026-139968"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -681,8 +680,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-132165",
-        "CVE-2026-154269"
+        "CVE-2026-154269",
+        "CVE-2026-132165"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -817,8 +816,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -838,8 +837,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -859,8 +858,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -882,19 +881,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934",
-        "CVE-2026-125611",
-        "CVE-2026-118284",
-        "CVE-2026-122200",
-        "CVE-2026-116709",
-        "CVE-2026-122209",
         "CVE-2026-144368",
+        "CVE-2026-125611",
+        "CVE-2026-139934",
+        "CVE-2026-122209",
+        "CVE-2026-116709",
         "CVE-2026-122203",
-        "CVE-2026-130134",
+        "CVE-2026-122200",
         "CVE-2026-144367",
         "CVE-2026-122272",
-        "CVE-2026-128272"
+        "CVE-2026-145693",
+        "CVE-2026-118284",
+        "CVE-2026-128272",
+        "CVE-2026-130134"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1521,8 +1520,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-127225",
-        "CVE-2026-127226"
+        "CVE-2026-127226",
+        "CVE-2026-127225"
       ],
       "threat_categories": [
         "Vulnerability"

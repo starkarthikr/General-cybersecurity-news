@@ -1,10 +1,46 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-27 20:53:21 UTC
+**Last Updated:** 2026-12-28 05:40:56 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+### 1. [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 10:04:56 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 2. [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 09:46:20 +0530  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 3. [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 09:19:24 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 4. [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
+
+**Source:** The Hacker News  
+**Published:** Mon, 28 Dec 2026 08:34:29 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 5. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 26 Dec 2026 14:17:44 +0530  
@@ -13,7 +49,7 @@
 
 ---
 
-### 2. [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+### 6. [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 26 Dec 2026 12:16:11 +0530  
@@ -22,7 +58,7 @@
 
 ---
 
-### 3. [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+### 7. [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 
 **Source:** The Hacker News  
 **Published:** Sat, 26 Dec 2026 03:40:54 +0530  
@@ -31,7 +67,7 @@
 
 ---
 
-### 4. [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+### 8. [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 23:58:52 +0530  
@@ -40,7 +76,7 @@
 
 ---
 
-### 5. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+### 9. [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 22:49:21 +0530  
@@ -49,48 +85,12 @@
 
 ---
 
-### 6. [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
+### 10. [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 25 Dec 2026 21:23:47 +0530  
 **Severity:** Critical  
 **Categories:** General Security  
-
----
-
-### 7. [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 15:31:01 +0530  
-**Severity:** Low  
-**Categories:** Malware, APT  
-
----
-
-### 8. [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 14:45:38 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 9. [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 12:23:34 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-
-**Source:** The Hacker News  
-**Published:** Fri, 25 Dec 2026 11:39:38 +0530  
-**Severity:** Low  
-**Categories:** Data Breach  
 
 ---
 
@@ -218,7 +218,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -293,7 +293,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:34:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-156441, CVE-2026-156442  
+**CVEs:** CVE-2026-156442, CVE-2026-156441  
 **Categories:** Vulnerability  
 
 ---
@@ -303,7 +303,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139968, CVE-2026-144980, CVE-2026-125615  
+**CVEs:** CVE-2026-125615, CVE-2026-144980, CVE-2026-139968  
 **Categories:** Vulnerability  
 
 ---
@@ -331,7 +331,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 06:29:15 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-132165, CVE-2026-154269  
+**CVEs:** CVE-2026-154269, CVE-2026-132165  
 **Categories:** Vulnerability  
 
 ---
@@ -396,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -406,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -416,7 +416,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145705, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-145705  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -426,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-125611, CVE-2026-118284, CVE-2026-122200, CVE-2026-116709, CVE-2026-122209, CVE-2026-144368, CVE-2026-122203, CVE-2026-130134, CVE-2026-144367, CVE-2026-122272, CVE-2026-128272  
+**CVEs:** CVE-2026-144368, CVE-2026-125611, CVE-2026-139934, CVE-2026-122209, CVE-2026-116709, CVE-2026-122203, CVE-2026-122200, CVE-2026-144367, CVE-2026-122272, CVE-2026-145693, CVE-2026-118284, CVE-2026-128272, CVE-2026-130134  
 **Categories:** Vulnerability  
 
 ---
@@ -737,7 +737,7 @@
 **Source:** Malwarebytes  
 **Published:** Fri, 18 Dec 2026 17:10:47 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-127225, CVE-2026-127226  
+**CVEs:** CVE-2026-127226, CVE-2026-127225  
 **Categories:** Vulnerability  
 
 ---
