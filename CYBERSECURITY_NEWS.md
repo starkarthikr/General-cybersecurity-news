@@ -1,10 +1,73 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-28 22:12:41 UTC
+**Last Updated:** 2026-12-29 06:40:37 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
+### 1. [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 09:48:04 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 09:37:44 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 09:18:40 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 4. [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 09:06:54 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 5. [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 08:48:00 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 6. [Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 08:47:05 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 7. [mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server](https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html)
+
+**Source:** The Hacker News  
+**Published:** Tue, 29 Dec 2026 08:31:25 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 8. [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 22:30:39 +0530  
@@ -13,7 +76,7 @@
 
 ---
 
-### 2. [React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+### 9. [React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 21:57:40 +0530  
@@ -22,7 +85,7 @@
 
 ---
 
-### 3. [Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
+### 10. [Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
 
 **Source:** The Hacker News  
 **Published:** Mon, 28 Dec 2026 21:39:24 +0530  
@@ -31,70 +94,16 @@
 
 ---
 
-### 4. [CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
+### 11. [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
 
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 21:34:50 +0530  
+**Source:** Bleeping Computer  
+**Published:** Mon, 28 Dec 2026 17:51:08 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 5. [Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 21:17:05 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 6. [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 11:16:55 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 7. [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 10:04:56 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 8. [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 09:46:20 +0530  
-**Severity:** Critical  
-**Categories:** General Security  
-
----
-
-### 9. [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 09:19:24 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 10. [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
-
-**Source:** The Hacker News  
-**Published:** Mon, 28 Dec 2026 08:34:29 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 11. [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)
+### 12. [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 16:37:41 -0500  
@@ -103,7 +112,7 @@
 
 ---
 
-### 12. [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
+### 13. [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 14:59:35 -0500  
@@ -112,7 +121,7 @@
 
 ---
 
-### 13. [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+### 14. [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 10:45:22 -0500  
@@ -121,7 +130,7 @@
 
 ---
 
-### 14. [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
+### 15. [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 10:23:54 -0500  
@@ -130,7 +139,7 @@
 
 ---
 
-### 15. [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)
+### 16. [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 09:39:18 -0500  
@@ -139,7 +148,7 @@
 
 ---
 
-### 16. [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)
+### 17. [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 08:28:56 -0500  
@@ -148,7 +157,7 @@
 
 ---
 
-### 17. [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
+### 18. [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 07:23:41 -0500  
@@ -157,7 +166,7 @@
 
 ---
 
-### 18. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+### 19. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 27 Dec 2026 11:40:59 -0500  
@@ -166,21 +175,12 @@
 
 ---
 
-### 19. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+### 20. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
 
 **Source:** Bleeping Computer  
 **Published:** Sun, 27 Dec 2026 10:37:46 -0500  
 **Severity:** Low  
 **Categories:** Data Breach  
-
----
-
-### 20. [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
-
-**Source:** Bleeping Computer  
-**Published:** Sat, 26 Dec 2026 11:49:38 -0500  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -216,7 +216,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
@@ -355,7 +355,7 @@
 **Source:** Security Week  
 **Published:** Thu, 24 Dec 2026 12:25:47 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-144980, CVE-2026-139968, CVE-2026-125615  
+**CVEs:** CVE-2026-125615, CVE-2026-144980, CVE-2026-139968  
 **Categories:** Vulnerability  
 
 ---
@@ -392,7 +392,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -422,7 +422,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122209, CVE-2026-144367, CVE-2026-122200, CVE-2026-118284, CVE-2026-128272, CVE-2026-139934, CVE-2026-125611, CVE-2026-144368, CVE-2026-122272, CVE-2026-116709, CVE-2026-145693, CVE-2026-122203, CVE-2026-130134  
+**CVEs:** CVE-2026-130134, CVE-2026-144368, CVE-2026-122209, CVE-2026-118284, CVE-2026-144367, CVE-2026-116709, CVE-2026-122200, CVE-2026-139934, CVE-2026-145693, CVE-2026-128272, CVE-2026-125611, CVE-2026-122272, CVE-2026-122203  
 **Categories:** Vulnerability  
 
 ---

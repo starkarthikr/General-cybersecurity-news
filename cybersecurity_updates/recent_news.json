@@ -1,6 +1,132 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "published": "Tue, 29 Dec 2026 09:48:04 +0530",
+    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+    "analysis": {
+      "issue": "Halo confirmed limited exploitation of a HaloPSA zero-day that can give attackers admin access to unpatched, self-hosted servers",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "published": "Tue, 29 Dec 2026 09:37:44 +0530",
+    "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.\n\nThe developers left the key in place on",
+    "analysis": {
+      "issue": "Lantern VPN still signs direct Android downloads with an exposed key that could let fake updates pass signature checks",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "published": "Tue, 29 Dec 2026 09:18:40 +0530",
+    "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.\n\nThe service stores secrets that",
+    "analysis": {
+      "issue": "Citrix urges all Endpoint Management cloud customers to rotate credentials after an attacker exploited an Apache Axis flaw to steal customer data",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "published": "Tue, 29 Dec 2026 09:06:54 +0530",
+    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+    "analysis": {
+      "issue": "PaperCut patched seven NG and MF flaws after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "published": "Tue, 29 Dec 2026 08:48:00 +0530",
+    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+    "analysis": {
+      "issue": "Vega says its Cyber Defense Factory turns goals set in Slack into tasks for AI bots while leaving key decisions to engineers",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "published": "Tue, 29 Dec 2026 08:47:05 +0530",
+    "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+    "analysis": {
+      "issue": "StepSecurity says attackers breached Ansible Galaxy and targeted users' GitHub OAuth tokens, but token theft remains unconfirmed",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "published": "Tue, 29 Dec 2026 08:31:25 +0530",
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.\n\nThe only release with",
+    "analysis": {
+      "issue": "mailcow says attackers are exploiting a SOGo flaw that can expose a Dovecot master credential and grant access to every mailbox on a server",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
     "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
     "published": "Mon, 28 Dec 2026 22:30:39 +0530",
@@ -54,121 +180,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-    "published": "Mon, 28 Dec 2026 21:34:50 +0530",
-    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+    "source": "Bleeping Computer",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "published": "Mon, 28 Dec 2026 17:51:08 -0500",
+    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
     "analysis": {
-      "issue": "CryRaster hides a 64 MB Windows installer in an SVG logo on npm, and running the decoded installer can deploy the CryBound RAT",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-    "published": "Mon, 28 Dec 2026 21:17:05 +0530",
-    "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-    "analysis": {
-      "issue": "Google is rolling out safeguards to prevent Gemini from being used to break cryptography but says some legitimate requests may be refused",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-    "published": "Mon, 28 Dec 2026 11:16:55 +0530",
-    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-    "analysis": {
-      "issue": "On some nginx setups, an unpatched Cacti flaw lets attackers bypass login and create a permanent admin account",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-    "published": "Mon, 28 Dec 2026 10:04:56 +0530",
-    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-    "analysis": {
-      "issue": "Mistral AI says an intruder accessed some Vibe sandboxes that may have held customer source code, uploaded files and session histories",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-    "published": "Mon, 28 Dec 2026 09:46:20 +0530",
-    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
-    "analysis": {
-      "issue": "Apache patched a critical ActiveMQ Classic flaw that could let unauthenticated attackers run code through reachable WebSocket connectors",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-    "published": "Mon, 28 Dec 2026 09:19:24 +0530",
-    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-    "analysis": {
-      "issue": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-    "published": "Mon, 28 Dec 2026 08:34:29 +0530",
-    "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-    "analysis": {
-      "issue": "Opening a crafted text file in terminal Vim on Unix-like systems could run commands as the user if modelines are enabled and the terminal responds",
+      "issue": "Japan's Digital Agency on Friday disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including the national ID numbers of about 9,000",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -342,24 +360,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-    "published": "Sat, 26 Dec 2026 11:49:38 -0500",
-    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-    "analysis": {
-      "issue": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -433,8 +433,8 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-139934",
-        "CVE-2026-42897",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -725,9 +725,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-125615",
         "CVE-2026-144980",
-        "CVE-2026-139968",
-        "CVE-2026-125615"
+        "CVE-2026-139968"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -806,8 +806,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -871,19 +871,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122209",
-        "CVE-2026-144367",
-        "CVE-2026-122200",
-        "CVE-2026-118284",
-        "CVE-2026-128272",
-        "CVE-2026-139934",
-        "CVE-2026-125611",
+        "CVE-2026-130134",
         "CVE-2026-144368",
-        "CVE-2026-122272",
+        "CVE-2026-122209",
+        "CVE-2026-118284",
+        "CVE-2026-144367",
         "CVE-2026-116709",
+        "CVE-2026-122200",
+        "CVE-2026-139934",
         "CVE-2026-145693",
-        "CVE-2026-122203",
-        "CVE-2026-130134"
+        "CVE-2026-128272",
+        "CVE-2026-125611",
+        "CVE-2026-122272",
+        "CVE-2026-122203"
       ],
       "threat_categories": [
         "Vulnerability"
