@@ -1,6 +1,60 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+    "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
+    "analysis": {
+      "issue": "Google says an attacker exploited an employee credential flaw to steal Gemini 4 Hydrogen and Carbon code from a cloud testing environment",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "published": "Tue, 29 Dec 2026 21:41:45 +0530",
+    "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+    "analysis": {
+      "issue": "Anthropic removes a Claude Desktop device fingerprinting module after disclosure and disables similar data collection on iOS and Android",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "published": "Tue, 29 Dec 2026 21:37:53 +0530",
+    "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+    "analysis": {
+      "issue": "netcup requires VM power cycles to apply a fix for a QEMU flaw that lets guest administrators execute code in the host QEMU process",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
     "published": "Tue, 29 Dec 2026 18:16:39 +0530",
@@ -126,56 +180,22 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-    "published": "Tue, 29 Dec 2026 09:18:40 +0530",
-    "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.\n\nThe service stores secrets that",
+    "source": "Bleeping Computer",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
     "analysis": {
-      "issue": "Citrix urges all Endpoint Management cloud customers to rotate credentials after an attacker exploited an Apache Axis flaw to steal customer data",
+      "issue": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Low",
-      "cves": [],
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-81735"
+      ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-    "published": "Tue, 29 Dec 2026 09:06:54 +0530",
-    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
-    "analysis": {
-      "issue": "PaperCut patched seven NG and MF flaws after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-    "published": "Tue, 29 Dec 2026 08:48:00 +0530",
-    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
-    "analysis": {
-      "issue": "Vega says its Cyber Defense Factory turns goals set in Slack into tasks for AI bots while leaving key decisions to engineers",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -346,24 +366,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "published": "Mon, 28 Dec 2026 14:59:35 -0500",
-    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-    "analysis": {
-      "issue": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -436,8 +438,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-145693",
+        "CVE-2026-42897",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -560,6 +562,24 @@
   },
   {
     "source": "Security Week",
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "published": "Tue, 29 Dec 2026 17:58:28 +0000",
+    "summary": "<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>\n<p>The post <a href=\"https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/\">Google Working to Identify Hacker Who Stole Gemini AI Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "analysis": {
+      "issue": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Security Week",
     "title": "CISO Conversations: James Blake, CISO of CISOs",
     "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
     "published": "Tue, 29 Dec 2026 13:02:30 +0000",
@@ -649,12 +669,12 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-160620",
-        "CVE-2026-150054",
-        "CVE-2026-160621",
         "CVE-2026-160616",
-        "CVE-2026-160618",
+        "CVE-2026-150054",
         "CVE-2026-160619",
+        "CVE-2026-160618",
+        "CVE-2026-160620",
+        "CVE-2026-160621",
         "CVE-2026-160617"
       ],
       "threat_categories": [
@@ -736,24 +756,6 @@
       "cves": [],
       "threat_categories": [
         "Data Breach"
-      ]
-    }
-  },
-  {
-    "source": "Security Week",
-    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-    "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-    "published": "Mon, 28 Dec 2026 07:50:08 +0000",
-    "summary": "<p>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p>\n<p>The post <a href=\"https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/\">Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "analysis": {
-      "issue": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -850,8 +852,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -873,19 +875,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122200",
-        "CVE-2026-122209",
-        "CVE-2026-116709",
-        "CVE-2026-144368",
-        "CVE-2026-144367",
-        "CVE-2026-125611",
         "CVE-2026-128272",
-        "CVE-2026-118284",
-        "CVE-2026-139934",
         "CVE-2026-122272",
+        "CVE-2026-122209",
+        "CVE-2026-125611",
+        "CVE-2026-116709",
         "CVE-2026-145693",
-        "CVE-2026-130134",
-        "CVE-2026-122203"
+        "CVE-2026-118284",
+        "CVE-2026-144368",
+        "CVE-2026-122200",
+        "CVE-2026-139934",
+        "CVE-2026-144367",
+        "CVE-2026-122203",
+        "CVE-2026-130134"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1136,6 +1138,202 @@
       "cves": [],
       "threat_categories": [
         "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Student Loan Breach Exposes 2.5M Records",
+    "link": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
+    "published": "Wed, 31 Aug 2022 12:57:48 +0000",
+    "summary": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
+    "analysis": {
+      "issue": "5 million people were affected, in a breach that could spell more trouble down the line",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Data Breach",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Watering Hole Attacks Push ScanBox Keylogger",
+    "link": "https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/",
+    "published": "Tue, 30 Aug 2022 16:00:43 +0000",
+    "summary": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
+    "analysis": {
+      "issue": "Share this article: Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Medium",
+      "cves": [],
+      "threat_categories": [
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
+    "link": "https://threatpost.com/0ktapus-victimize-130-firms/180487/",
+    "published": "Mon, 29 Aug 2022 14:56:19 +0000",
+    "summary": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
+    "analysis": {
+      "issue": "Share this article: Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Phishing"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Ransomware Attacks are on the Rise",
+    "link": "https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/",
+    "published": "Fri, 26 Aug 2022 16:44:27 +0000",
+    "summary": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
+    "analysis": {
+      "issue": "Share this article: Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Cybercriminals Are Selling Access to Chinese Surveillance Cameras",
+    "link": "https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/",
+    "published": "Thu, 25 Aug 2022 18:47:15 +0000",
+    "summary": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
+    "analysis": {
+      "issue": "Share this article: Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2021-36260"
+      ],
+      "threat_categories": [
+        "Data Breach",
+        "Vulnerability",
+        "APT"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Twitter Whistleblower Complaint: The TL;DR Version",
+    "link": "https://threatpost.com/twitter-whistleblower-tldr-version/180472/",
+    "published": "Wed, 24 Aug 2022 14:17:04 +0000",
+    "summary": "Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk.",
+    "analysis": {
+      "issue": "Share this article: Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Firewall Bug Under Active Attack Triggers CISA Warning",
+    "link": "https://threatpost.com/firewall-bug-under-active-attack-cisa-warning/180467/",
+    "published": "Tue, 23 Aug 2022 13:19:58 +0000",
+    "summary": "CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP.",
+    "analysis": {
+      "issue": "Share this article: CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "High",
+      "cves": [
+        "CVE-2022-0028"
+      ],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Fake Reservation Links Prey on Weary Travelers",
+    "link": "https://threatpost.com/reservation-links-prey-on-travelers/180462/",
+    "published": "Mon, 22 Aug 2022 13:59:06 +0000",
+    "summary": "Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels.",
+    "analysis": {
+      "issue": "Share this article: Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [
+        "CVE-2017-11882"
+      ],
+      "threat_categories": [
+        "Vulnerability",
+        "Malware"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "iPhone Users Urged to Update to Patch 2 Zero-Days",
+    "link": "https://threatpost.com/iphone-users-urged-to-update-to-patch-2-zero-days-under-attack/180448/",
+    "published": "Fri, 19 Aug 2022 15:25:56 +0000",
+    "summary": "Separate fixes to macOS and iOS patch respective flaws in the kernel and WebKit that can allow threat actors to take over devices and are under attack.",
+    "analysis": {
+      "issue": "Share this article: Separate fixes to macOS and iOS patch respective flaws in the kernel and WebKit that can allow threat actors to take over devices and are under attack",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2022-32894",
+        "CVE-2022-32893"
+      ],
+      "threat_categories": [
+        "Vulnerability",
+        "Supply Chain"
+      ]
+    }
+  },
+  {
+    "source": "Threat Post",
+    "title": "Google Patches Chrome’s Fifth Zero-Day of the Year",
+    "link": "https://threatpost.com/google-patches-chromes-fifth-zero-day-of-the-year/180432/",
+    "published": "Thu, 18 Aug 2022 14:31:38 +0000",
+    "summary": "An insufficient validation input flaw, one of 11 patched in an update this week, could allow for arbitrary code execution and is under active attack.",
+    "analysis": {
+      "issue": "Share this article: An insufficient validation input flaw, one of 11 patched in an update this week, could allow for arbitrary code execution and is under active attack",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Critical",
+      "cves": [
+        "CVE-2022-2856"
+      ],
+      "threat_categories": [
+        "Vulnerability"
       ]
     }
   },
@@ -1512,6 +1710,13 @@
   },
   {
     "source": "Cisa Alerts",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "published": "Tue, 29 Dec 26 12:00:00 +0000",
+    "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul type=\"disc\">\n<li>\n<div class=\"ListContainerWrapper SCXW17523325 BCX8\">\n<p><a class=\"Hyperlink SCXW17523325 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2020-15175\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2020-15175</u></a> Teclib GLPI Files or Directories Accessible to External Parties Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW17523325 BCX8\">\n<p><a class=\"Hyperlink SCXW17523325 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-52728\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-52728</u></a> pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW17523325 BCX8\">\n<p><a class=\"Hyperlink SCXW17523325 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-149358\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-149358</u></a> CAREL boss Supervisors Use of Weak Credentials Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW17523325 BCX8\">\n<p><a class=\"Hyperlink SCXW17523325 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-161211\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-161211</u></a> Validator Nu.Validator Improper Control of Generation of Code Vulnerability</p>\n</div>\n</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n<p><a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"SCXW227576086 BCX8\">\n<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>\n</div>"
+  },
+  {
+    "source": "Cisa Alerts",
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "published": "Mon, 28 Dec 26 12:00:00 +0000",
@@ -1572,12 +1777,5 @@
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
     "published": "Thu, 17 Dec 26 12:00:00 +0000",
     "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.</strong></p>\n<p>The following versions of Tenda Technology Co. HG15 are affected:</p>\n<ul>\n<li>Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 9.8</td>\n<td>Tenda Technology Co.</td>\n<td>Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>2 Vulnerabilities</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Use of Hard-coded Credentials, Hidden Functionality</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Communications, Information Technology</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>China</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"icsa-etb-toggle-wrapper\"><a class=\"icsa-etb-toggle-all\" href=\"https://www.cisa.gov/\">Expand All +</a></div>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-134905</div>\n<div class=\"c-expandable-textbox__body\">The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default super-user credential with an exposed Telnet service, to gain full administrative or root access to the device.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />Tenda did not respond to CISA's request for coordination. Users are encouraged to reach out to Tenda for support. Support contact information can be found at https://www.tendacn.com/support/office.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/798.html\">CWE-798 Use of Hard-coded Credentials</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>9.8</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\">CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>9.3</td>\n<td>CRITICAL</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N\">CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134905\">View CVE Details</a></p>\n</div>\n</div>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-146410</div>\n<div class=\"c-expandable-textbox__body\">The affected product contains an undocumented pre-authentication backdoor that allows an unauthenticated attacker on the local network to modify firewall rules and expose a root-owned telnet service. The telnet service still requires valid credentials for login. On devices retaining the factory-default super-user credential, it can be used to complete login and obtain a root shell.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>1 Affected Product</h4>\n<hr />\n<h5>Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302</h5>\n<div>\n<p>Product Status: known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>None available</strong><br />Tenda did not respond to CISA's request for coordination. Users are encouraged to reach out to Tenda for support. Support contact information can be found at https://www.tendacn.com/support/office.</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/912.html\">CWE-912 Hidden Functionality</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>7.1</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N\">CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N</a></td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>7.1</td>\n<td>HIGH</td>\n<td><a href=\"https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N\">CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146410\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Jithin Nambiar J reported these vulnerabilities to CISA</li>\n</ul>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>CISA also recommends users take the following measures to protect themselves from social engineering attacks:</p>\n<ul type=\"disc\">\n<li>Do not click web links or open attachments in unsolicited email messages.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing\">Recognizing and Avoiding Email Scams</a> for more information on avoiding email scams.</li>\n<li>Refer to <a href=\"https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks\">Avoiding Social Engineering and Phishing Attacks</a> for more information on social engineering attacks.</li>\n</ul>\n<p>No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.</p>\n<hr />\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-12-17</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-12-17</td>\n<td>1</td>\n<td>Initial Publication</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>"
-  },
-  {
-    "source": "Cisa Alerts",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "published": "Thu, 17 Dec 26 12:00:00 +0000",
-    "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133146\" target=\"_blank\">CVE-2026-133146</a> Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151754\" target=\"_blank\">CVE-2026-151754</a> Barracuda Email Security Gateway OS Command Injection Vulnerability&nbsp;</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154269\" target=\"_blank\">CVE-2026-154269</a> Drupal Core Missing Authorization Vulnerability &nbsp;</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s <a href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>"
   }
 ]
