@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-30 19:16:36 UTC
+**Last Updated:** 2026-12-30 22:19:38 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -230,7 +230,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934, CVE-2026-42897  
+**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -286,7 +286,7 @@
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 17:34:33 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2020-15175, CVE-2026-149358, CVE-2026-155261, CVE-2026-46422, CVE-2026-161211, CVE-2026-152654, CVE-2026-139968, CVE-2026-52728  
+**CVEs:** CVE-2026-149358, CVE-2026-52728, CVE-2026-139968, CVE-2020-15175, CVE-2026-46422, CVE-2026-161211, CVE-2026-155261, CVE-2026-152654  
 **Categories:** Vulnerability  
 
 ---
@@ -428,7 +428,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122200, CVE-2026-144368, CVE-2026-122272, CVE-2026-116709, CVE-2026-139934, CVE-2026-118284, CVE-2026-122203, CVE-2026-128272, CVE-2026-122209, CVE-2026-125611, CVE-2026-144367, CVE-2026-130134, CVE-2026-145693  
+**CVEs:** CVE-2026-122203, CVE-2026-144368, CVE-2026-130134, CVE-2026-118284, CVE-2026-139934, CVE-2026-122200, CVE-2026-144367, CVE-2026-145693, CVE-2026-128272, CVE-2026-122272, CVE-2026-125611, CVE-2026-116709, CVE-2026-122209  
 **Categories:** Vulnerability  
 
 ---
@@ -638,7 +638,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -743,7 +743,16 @@
 
 ---
 
-### 81. [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
+### 81. [Stop Agentic Offensive Frameworks with the Falcon Platform](https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/)
+
+**Source:** Crowdstrike Blog  
+**Published:** Dec 30, 2026 00:00:00-0800  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 82. [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 28, 2026 00:00:00-0500  
@@ -752,7 +761,7 @@
 
 ---
 
-### 82. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
+### 83. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 23, 2026 00:00:00-0500  
@@ -761,7 +770,7 @@
 
 ---
 
-### 83. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+### 84. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 18, 2026 00:00:00-0600  
@@ -770,7 +779,7 @@
 
 ---
 
-### 84. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+### 85. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 15, 2026 00:00:00-0600  
@@ -779,7 +788,7 @@
 
 ---
 
-### 85. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+### 86. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 14, 2026 00:00:00-0800  
@@ -789,7 +798,7 @@
 
 ---
 
-### 86. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+### 87. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -798,7 +807,7 @@
 
 ---
 
-### 87. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+### 88. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -807,7 +816,7 @@
 
 ---
 
-### 88. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+### 89. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -816,7 +825,7 @@
 
 ---
 
-### 89. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+### 90. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -825,80 +834,70 @@
 
 ---
 
-### 90. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+### 91. [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
 
-**Source:** Crowdstrike Blog  
-**Published:** Dec 09, 2026 00:00:00-0600  
-**Severity:** Low  
-**CVEs:** CVE-2026-142748  
-**Categories:** Vulnerability  
+**Source:** Cisa Alerts  
+**Published:** Wed, 30 Dec 26 12:00:00 +0000  
 
 ---
 
-### 91. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 92. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 29 Dec 26 12:00:00 +0000  
 
 ---
 
-### 92. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+### 93. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Mon, 28 Dec 26 12:00:00 +0000  
 
 ---
 
-### 93. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 94. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 23 Dec 26 12:00:00 +0000  
 
 ---
 
-### 94. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 95. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 22 Dec 26 12:00:00 +0000  
 
 ---
 
-### 95. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+### 96. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Fri, 18 Dec 26 12:00:00 +0000  
 
 ---
 
-### 96. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+### 97. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+### 98. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
+### 99. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
-
-**Source:** Cisa Alerts  
-**Published:** Thu, 17 Dec 26 12:00:00 +0000  
-
----
-
-### 100. [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
+### 100. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
