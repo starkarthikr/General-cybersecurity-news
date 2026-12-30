@@ -1,10 +1,28 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-29 19:47:45 UTC
+**Last Updated:** 2026-12-30 05:45:19 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
+### 1. [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+
+**Source:** The Hacker News  
+**Published:** Wed, 30 Dec 2026 10:48:45 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+
+**Source:** The Hacker News  
+**Published:** Wed, 30 Dec 2026 08:08:42 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 21:41:48 +0530  
@@ -13,7 +31,7 @@
 
 ---
 
-### 2. [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)
+### 4. [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 21:41:45 +0530  
@@ -22,7 +40,7 @@
 
 ---
 
-### 3. [QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html)
+### 5. [QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 21:37:53 +0530  
@@ -31,7 +49,7 @@
 
 ---
 
-### 4. [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+### 6. [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 18:16:39 +0530  
@@ -40,7 +58,7 @@
 
 ---
 
-### 5. [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+### 7. [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 18:01:15 +0530  
@@ -49,7 +67,7 @@
 
 ---
 
-### 6. [A Defensive Framework to Mitigate Agentic Attacks](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
+### 8. [A Defensive Framework to Mitigate Agentic Attacks](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 17:45:11 +0530  
@@ -58,7 +76,7 @@
 
 ---
 
-### 7. [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+### 9. [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 17:33:05 +0530  
@@ -67,7 +85,7 @@
 
 ---
 
-### 8. [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+### 10. [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
 
 **Source:** The Hacker News  
 **Published:** Tue, 29 Dec 2026 13:20:25 +0530  
@@ -76,25 +94,16 @@
 
 ---
 
-### 9. [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+### 11. [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
 
-**Source:** The Hacker News  
-**Published:** Tue, 29 Dec 2026 09:48:04 +0530  
+**Source:** Bleeping Computer  
+**Published:** Tue, 29 Dec 2026 15:36:45 -0500  
 **Severity:** Critical  
 **Categories:** Vulnerability  
 
 ---
 
-### 10. [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html)
-
-**Source:** The Hacker News  
-**Published:** Tue, 29 Dec 2026 09:37:44 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 11. [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
+### 12. [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 14:17:32 -0500  
@@ -104,7 +113,7 @@
 
 ---
 
-### 12. [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)
+### 13. [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 11:32:43 -0500  
@@ -113,7 +122,7 @@
 
 ---
 
-### 13. [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
+### 14. [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 10:00:16 -0500  
@@ -122,7 +131,7 @@
 
 ---
 
-### 14. [Hidden Claude Code data collector used on less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/)
+### 15. [Hidden Claude Code data collector used on less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 09:43:10 -0500  
@@ -131,7 +140,7 @@
 
 ---
 
-### 15. [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
+### 16. [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 07:28:42 -0500  
@@ -140,7 +149,7 @@
 
 ---
 
-### 16. [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/)
+### 17. [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 05:56:50 -0500  
@@ -149,7 +158,7 @@
 
 ---
 
-### 17. [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
+### 18. [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 04:16:32 -0500  
@@ -159,7 +168,7 @@
 
 ---
 
-### 18. [Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
+### 19. [Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Tue, 29 Dec 2026 03:14:58 -0500  
@@ -169,7 +178,7 @@
 
 ---
 
-### 19. [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
+### 20. [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Mon, 28 Dec 2026 17:51:08 -0500  
@@ -178,16 +187,16 @@
 
 ---
 
-### 20. [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)
+### 21. [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 
-**Source:** Bleeping Computer  
-**Published:** Mon, 28 Dec 2026 16:37:41 -0500  
-**Severity:** High  
-**Categories:** General Security  
+**Source:** Krebs On Security  
+**Published:** Tue, 29 Dec 2026 23:17:21 +0000  
+**Severity:** Critical  
+**Categories:** Vulnerability, Malware, DDoS  
 
 ---
 
-### 21. [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
+### 22. [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 
 **Source:** Krebs On Security  
 **Published:** Mon, 21 Dec 2026 23:05:56 +0000  
@@ -196,7 +205,7 @@
 
 ---
 
-### 22. [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+### 23. [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 16 Dec 2026 03:00:29 +0000  
@@ -205,7 +214,7 @@
 
 ---
 
-### 23. [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
+### 24. [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
 
 **Source:** Krebs On Security  
 **Published:** Fri, 11 Dec 2026 13:07:34 +0000  
@@ -214,17 +223,17 @@
 
 ---
 
-### 24. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+### 25. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-42897  
 **Categories:** Vulnerability  
 
 ---
 
-### 25. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+### 26. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 02 Dec 2026 15:17:48 +0000  
@@ -233,7 +242,7 @@
 
 ---
 
-### 26. [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
+### 27. [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
 
 **Source:** Krebs On Security  
 **Published:** Sat, 21 Nov 2026 00:36:39 +0000  
@@ -242,7 +251,7 @@
 
 ---
 
-### 27. [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
+### 28. [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 18 Nov 2026 02:52:04 +0000  
@@ -251,7 +260,7 @@
 
 ---
 
-### 28. [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
+### 29. [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
 
 **Source:** Krebs On Security  
 **Published:** Wed, 11 Nov 2026 18:06:01 +0000  
@@ -260,22 +269,13 @@
 
 ---
 
-### 29. [Microsoft Fixes Nearly 1,100 Security Vulnerabilities](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
+### 30. [Microsoft Fixes Nearly 1,100 Security Vulnerabilities](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
 
 **Source:** Krebs On Security  
 **Published:** Tue, 10 Nov 2026 21:55:03 +0000  
 **Severity:** Critical  
 **CVEs:** CVE-2026-124194  
 **Categories:** Vulnerability  
-
----
-
-### 30. [Want to Rent an Internet Address at the White House?](https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/)
-
-**Source:** Krebs On Security  
-**Published:** Thu, 05 Nov 2026 04:36:17 +0000  
-**Severity:** Low  
-**Categories:** General Security  
 
 ---
 
@@ -331,7 +331,7 @@
 **Source:** Security Week  
 **Published:** Tue, 29 Dec 2026 08:42:00 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-160616, CVE-2026-150054, CVE-2026-160619, CVE-2026-160618, CVE-2026-160620, CVE-2026-160621, CVE-2026-160617  
+**CVEs:** CVE-2026-160616, CVE-2026-160618, CVE-2026-160619, CVE-2026-160617, CVE-2026-160621, CVE-2026-150054, CVE-2026-160620  
 **Categories:** Vulnerability  
 
 ---
@@ -405,7 +405,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -415,7 +415,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -425,7 +425,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-128272, CVE-2026-122272, CVE-2026-122209, CVE-2026-125611, CVE-2026-116709, CVE-2026-145693, CVE-2026-118284, CVE-2026-144368, CVE-2026-122200, CVE-2026-139934, CVE-2026-144367, CVE-2026-122203, CVE-2026-130134  
+**CVEs:** CVE-2026-145693, CVE-2026-122209, CVE-2026-128272, CVE-2026-122203, CVE-2026-139934, CVE-2026-122200, CVE-2026-118284, CVE-2026-130134, CVE-2026-122272, CVE-2026-116709, CVE-2026-144368, CVE-2026-144367, CVE-2026-125611  
 **Categories:** Vulnerability  
 
 ---
@@ -635,7 +635,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---

@@ -1,6 +1,42 @@
 [
   {
     "source": "The Hacker News",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+    "analysis": {
+      "issue": "CISA added four actively exploited flaws to its KEV catalog, including the Nu HTML Checker flaw used to breach W3C",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
+    "analysis": {
+      "issue": "Apache says an intruder accessed internal systems, backups and credentials through a public Syncope demo that gave visitors admin access",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "published": "Tue, 29 Dec 2026 21:41:48 +0530",
@@ -144,13 +180,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-    "published": "Tue, 29 Dec 2026 09:48:04 +0530",
-    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+    "source": "Bleeping Computer",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "published": "Tue, 29 Dec 2026 15:36:45 -0500",
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
     "analysis": {
-      "issue": "Halo confirmed limited exploitation of a HaloPSA zero-day that can give attackers admin access to unpatched, self-hosted servers",
+      "issue": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -158,24 +194,6 @@
       "cves": [],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-    "published": "Tue, 29 Dec 2026 09:37:44 +0530",
-    "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.\n\nThe developers left the key in place on",
-    "analysis": {
-      "issue": "Lantern VPN still signs direct Android downloads with an exposed key that could let fake updates pass signature checks",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -348,20 +366,22 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Blackboard confirms security breach behind global LMS outage",
-    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-    "published": "Mon, 28 Dec 2026 16:37:41 -0500",
-    "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+    "source": "Krebs On Security",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+    "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
     "analysis": {
-      "issue": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments",
+      "issue": "KrebsOnSecurity celebrates its 17th anniversary today",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "High",
+      "severity": "Critical",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "Vulnerability",
+        "Malware",
+        "DDoS"
       ]
     }
   },
@@ -438,9 +458,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
+        "CVE-2026-139934",
         "CVE-2026-145693",
-        "CVE-2026-42897",
-        "CVE-2026-139934"
+        "CVE-2026-42897"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -539,24 +559,6 @@
       ],
       "threat_categories": [
         "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Krebs On Security",
-    "title": "Want to Rent an Internet Address at the White House?",
-    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-    "published": "Thu, 05 Nov 2026 04:36:17 +0000",
-    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-    "analysis": {
-      "issue": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
       ]
     }
   },
@@ -670,12 +672,12 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-160616",
-        "CVE-2026-150054",
-        "CVE-2026-160619",
         "CVE-2026-160618",
-        "CVE-2026-160620",
+        "CVE-2026-160619",
+        "CVE-2026-160617",
         "CVE-2026-160621",
-        "CVE-2026-160617"
+        "CVE-2026-150054",
+        "CVE-2026-160620"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -831,8 +833,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
-        "CVE-2026-139934"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -852,8 +854,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
+        "CVE-2026-145705",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Data Breach",
@@ -875,19 +877,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-128272",
-        "CVE-2026-122272",
-        "CVE-2026-122209",
-        "CVE-2026-125611",
-        "CVE-2026-116709",
         "CVE-2026-145693",
-        "CVE-2026-118284",
-        "CVE-2026-144368",
-        "CVE-2026-122200",
-        "CVE-2026-139934",
-        "CVE-2026-144367",
+        "CVE-2026-122209",
+        "CVE-2026-128272",
         "CVE-2026-122203",
-        "CVE-2026-130134"
+        "CVE-2026-139934",
+        "CVE-2026-122200",
+        "CVE-2026-118284",
+        "CVE-2026-130134",
+        "CVE-2026-122272",
+        "CVE-2026-116709",
+        "CVE-2026-144368",
+        "CVE-2026-144367",
+        "CVE-2026-125611"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1308,8 +1310,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",
