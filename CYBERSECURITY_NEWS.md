@@ -1,10 +1,55 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-31 07:04:30 UTC
+**Last Updated:** 2026-12-31 16:39:20 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
+### 1. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 31 Dec 2026 20:47:26 +0530  
+**Severity:** Critical  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 31 Dec 2026 17:24:01 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 31 Dec 2026 14:21:31 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 4. [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 31 Dec 2026 14:18:35 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 5. [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
+
+**Source:** The Hacker News  
+**Published:** Thu, 31 Dec 2026 14:04:19 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 6. [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 07:47:50 +0530  
@@ -13,7 +58,7 @@
 
 ---
 
-### 2. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
+### 7. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 06:48:44 +0530  
@@ -22,7 +67,7 @@
 
 ---
 
-### 3. [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
+### 8. [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 06:44:13 +0530  
@@ -31,7 +76,7 @@
 
 ---
 
-### 4. [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+### 9. [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 30 Dec 2026 20:48:58 +0530  
@@ -41,7 +86,7 @@
 
 ---
 
-### 5. [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
+### 10. [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 30 Dec 2026 20:37:26 +0530  
@@ -50,52 +95,44 @@
 
 ---
 
-### 6. [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
+### 11. [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 30 Dec 2026 17:12:48 +0530  
+**Source:** Bleeping Computer  
+**Published:** Thu, 31 Dec 2026 11:14:11 -0500  
 **Severity:** Low  
 **Categories:** General Security  
 
 ---
 
-### 7. [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
+### 12. [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 30 Dec 2026 13:27:59 +0530  
-**Severity:** Low  
-**Categories:** Malware  
+**Source:** Bleeping Computer  
+**Published:** Thu, 31 Dec 2026 10:49:47 -0500  
+**Severity:** Critical  
+**Categories:** Data Breach  
 
 ---
 
-### 8. [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+### 13. [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 30 Dec 2026 10:48:45 +0530  
+**Source:** Bleeping Computer  
+**Published:** Thu, 31 Dec 2026 09:45:30 -0500  
 **Severity:** Low  
+**Categories:** Data Breach, Phishing  
+
+---
+
+### 14. [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
+
+**Source:** Bleeping Computer  
+**Published:** Thu, 31 Dec 2026 03:15:23 -0500  
+**Severity:** High  
+**CVEs:** CVE-2026-160591  
 **Categories:** Vulnerability  
 
 ---
 
-### 9. [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 30 Dec 2026 08:08:42 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
-
-**Source:** The Hacker News  
-**Published:** Tue, 29 Dec 2026 21:41:48 +0530  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 11. [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
+### 15. [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 17:47:28 -0500  
@@ -104,7 +141,7 @@
 
 ---
 
-### 12. [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
+### 16. [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 11:31:42 -0500  
@@ -113,7 +150,7 @@
 
 ---
 
-### 13. [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
+### 17. [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 10:26:18 -0500  
@@ -122,7 +159,7 @@
 
 ---
 
-### 14. [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
+### 18. [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 08:58:29 -0500  
@@ -132,7 +169,7 @@
 
 ---
 
-### 15. [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
+### 19. [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 08:10:18 -0500  
@@ -141,50 +178,12 @@
 
 ---
 
-### 16. [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
+### 20. [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 07:51:52 -0500  
 **Severity:** High  
 **CVEs:** CVE-2026-136270  
-**Categories:** Vulnerability  
-
----
-
-### 17. [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 30 Dec 2026 04:16:32 -0500  
-**Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 18. [New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 30 Dec 2026 03:14:11 -0500  
-**Severity:** Low  
-**CVEs:** CVE-2026-157642  
-**Categories:** Vulnerability  
-
----
-
-### 19. [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 29 Dec 2026 15:36:45 -0500  
-**Severity:** Critical  
-**Categories:** Vulnerability  
-
----
-
-### 20. [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
-
-**Source:** Bleeping Computer  
-**Published:** Tue, 29 Dec 2026 14:17:32 -0500  
-**Severity:** Critical  
-**CVEs:** CVE-2026-81735  
 **Categories:** Vulnerability  
 
 ---
@@ -230,7 +229,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -281,17 +280,55 @@
 
 ---
 
-### 31. [CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)
+### 31. [In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)
 
 **Source:** Security Week  
-**Published:** Wed, 30 Dec 2026 17:34:33 +0000  
+**Published:** Thu, 31 Dec 2026 10:47:21 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-155261, CVE-2026-161211, CVE-2026-152654, CVE-2020-15175, CVE-2026-46422, CVE-2026-52728, CVE-2026-149358, CVE-2026-139968  
+**CVEs:** CVE-2026-159651  
+**Categories:** Data Breach, Vulnerability, Malware  
+
+---
+
+### 32. [Third VMware vCenter Flaw Flagged as Exploited in Two Months](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
+
+**Source:** Security Week  
+**Published:** Thu, 31 Dec 2026 10:30:44 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-149566, CVE-2026-123903, CVE-2026-123890  
 **Categories:** Vulnerability  
 
 ---
 
-### 32. [Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
+### 33. [Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/)
+
+**Source:** Security Week  
+**Published:** Thu, 31 Dec 2026 10:11:07 +0000  
+**Severity:** Low  
+**Categories:** Data Breach  
+
+---
+
+### 34. [US Government Names Crypto Algorithms at Risk From AI Discoveries](https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/)
+
+**Source:** Security Week  
+**Published:** Thu, 31 Dec 2026 08:33:19 +0000  
+**Severity:** High  
+**Categories:** General Security  
+
+---
+
+### 35. [CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)
+
+**Source:** Security Week  
+**Published:** Wed, 30 Dec 2026 17:34:33 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2026-46422, CVE-2020-15175, CVE-2026-155261, CVE-2026-161211, CVE-2026-152654, CVE-2026-139968, CVE-2026-149358, CVE-2026-52728  
+**Categories:** Vulnerability  
+
+---
+
+### 36. [Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
 
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 09:06:43 +0000  
@@ -300,7 +337,7 @@
 
 ---
 
-### 33. [Wyoming Becomes Fourth State to Declare Cyber Emergency in December](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/)
+### 37. [Wyoming Becomes Fourth State to Declare Cyber Emergency in December](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/)
 
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 09:03:21 +0000  
@@ -309,7 +346,7 @@
 
 ---
 
-### 34. [Critical ByteDance AI Agent Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
+### 38. [Critical ByteDance AI Agent Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
 
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 08:22:42 +0000  
@@ -319,7 +356,7 @@
 
 ---
 
-### 35. [ezTaxReturn Data Breach Impacts 2.6 Million People](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
+### 39. [ezTaxReturn Data Breach Impacts 2.6 Million People](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
 
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 07:23:20 +0000  
@@ -328,49 +365,11 @@
 
 ---
 
-### 36. [Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)
+### 40. [Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)
 
 **Source:** Security Week  
 **Published:** Tue, 29 Dec 2026 17:58:28 +0000  
 **Severity:** Low  
-**Categories:** Vulnerability  
-
----
-
-### 37. [CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)
-
-**Source:** Security Week  
-**Published:** Tue, 29 Dec 2026 13:02:30 +0000  
-**Severity:** High  
-**Categories:** Ransomware, APT  
-
----
-
-### 38. [Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)
-
-**Source:** Security Week  
-**Published:** Tue, 29 Dec 2026 13:00:19 +0000  
-**Severity:** Critical  
-**Categories:** Vulnerability  
-
----
-
-### 39. [Citrix Cloud Service Hacked via Known Apache Vulnerability](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/)
-
-**Source:** Security Week  
-**Published:** Tue, 29 Dec 2026 10:50:00 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-90436  
-**Categories:** Data Breach, Vulnerability  
-
----
-
-### 40. [HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
-
-**Source:** Security Week  
-**Published:** Tue, 29 Dec 2026 10:25:43 +0000  
-**Severity:** Critical  
-**CVEs:** CVE-2026-160777  
 **Categories:** Vulnerability  
 
 ---
@@ -398,7 +397,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -408,7 +407,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -428,7 +427,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122209, CVE-2026-145693, CVE-2026-144368, CVE-2026-144367, CVE-2026-122272, CVE-2026-139934, CVE-2026-128272, CVE-2026-125611, CVE-2026-118284, CVE-2026-116709, CVE-2026-130134, CVE-2026-122200, CVE-2026-122203  
+**CVEs:** CVE-2026-130134, CVE-2026-144368, CVE-2026-118284, CVE-2026-128272, CVE-2026-116709, CVE-2026-145693, CVE-2026-122203, CVE-2026-122272, CVE-2026-125611, CVE-2026-144367, CVE-2026-139934, CVE-2026-122209, CVE-2026-122200  
 **Categories:** Vulnerability  
 
 ---
@@ -638,7 +637,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
@@ -653,7 +652,16 @@
 
 ---
 
-### 71. [5 hard lessons in cybersecurity from 2026](https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026)
+### 71. [Encryption in 2027: How safe is your data?](https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data)
+
+**Source:** Malwarebytes  
+**Published:** Thu, 31 Dec 2026 09:50:20 GMT  
+**Severity:** Critical  
+**Categories:** General Security  
+
+---
+
+### 72. [5 hard lessons in cybersecurity from 2026](https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 30 Dec 2026 13:11:00 GMT  
@@ -662,7 +670,7 @@
 
 ---
 
-### 72. [If your phone is lost or stolen, do these 5 things first](https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first)
+### 73. [If your phone is lost or stolen, do these 5 things first](https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 29 Dec 2026 11:53:00 GMT  
@@ -671,7 +679,7 @@
 
 ---
 
-### 73. [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
+### 74. [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 28 Dec 2026 11:46:11 GMT  
@@ -680,7 +688,7 @@
 
 ---
 
-### 74. [A week in security (December 21 – December 27)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2)
+### 75. [A week in security (December 21 – December 27)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 28 Dec 2026 08:01:00 GMT  
@@ -689,7 +697,7 @@
 
 ---
 
-### 75. [How to set up your new phone safely this Christmas](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas)
+### 76. [How to set up your new phone safely this Christmas](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 24 Dec 2026 11:49:33 GMT  
@@ -698,7 +706,7 @@
 
 ---
 
-### 76. [Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026)
+### 77. [Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 24 Dec 2026 09:06:11 GMT  
@@ -707,7 +715,7 @@
 
 ---
 
-### 77. [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
+### 78. [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 23 Dec 2026 12:05:48 GMT  
@@ -716,7 +724,7 @@
 
 ---
 
-### 78. [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud)
+### 79. [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 13:57:23 GMT  
@@ -725,21 +733,12 @@
 
 ---
 
-### 79. [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users)
+### 80. [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 13:24:18 GMT  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 80. [How we learned to ship Android updates every two weeks](https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks)
-
-**Source:** Malwarebytes  
-**Published:** Tue, 22 Dec 2026 08:49:55 GMT  
-**Severity:** Low  
-**Categories:** Malware, APT  
 
 ---
 
