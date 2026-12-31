@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-31 05:47:14 UTC
+**Last Updated:** 2026-12-31 07:04:30 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -230,7 +230,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -286,7 +286,7 @@
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 17:34:33 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139968, CVE-2020-15175, CVE-2026-52728, CVE-2026-149358, CVE-2026-152654, CVE-2026-46422, CVE-2026-161211, CVE-2026-155261  
+**CVEs:** CVE-2026-155261, CVE-2026-161211, CVE-2026-152654, CVE-2020-15175, CVE-2026-46422, CVE-2026-52728, CVE-2026-149358, CVE-2026-139968  
 **Categories:** Vulnerability  
 
 ---
@@ -408,7 +408,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -428,7 +428,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-128272, CVE-2026-125611, CVE-2026-122200, CVE-2026-144367, CVE-2026-122272, CVE-2026-145693, CVE-2026-139934, CVE-2026-122209, CVE-2026-144368, CVE-2026-116709, CVE-2026-122203, CVE-2026-118284, CVE-2026-130134  
+**CVEs:** CVE-2026-122209, CVE-2026-145693, CVE-2026-144368, CVE-2026-144367, CVE-2026-122272, CVE-2026-139934, CVE-2026-128272, CVE-2026-125611, CVE-2026-118284, CVE-2026-116709, CVE-2026-130134, CVE-2026-122200, CVE-2026-122203  
 **Categories:** Vulnerability  
 
 ---
@@ -558,7 +558,102 @@
 
 ---
 
-### 61. [5 hard lessons in cybersecurity from 2026](https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026)
+### 61. [Student Loan Breach Exposes 2.5M Records](https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/)
+
+**Source:** Threat Post  
+**Published:** Wed, 31 Aug 2022 12:57:48 +0000  
+**Severity:** Low  
+**Categories:** Data Breach, Supply Chain  
+
+---
+
+### 62. [Watering Hole Attacks Push ScanBox Keylogger](https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/)
+
+**Source:** Threat Post  
+**Published:** Tue, 30 Aug 2022 16:00:43 +0000  
+**Severity:** Medium  
+**Categories:** APT  
+
+---
+
+### 63. [Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms](https://threatpost.com/0ktapus-victimize-130-firms/180487/)
+
+**Source:** Threat Post  
+**Published:** Mon, 29 Aug 2022 14:56:19 +0000  
+**Severity:** Low  
+**Categories:** Phishing  
+
+---
+
+### 64. [Ransomware Attacks are on the Rise](https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/)
+
+**Source:** Threat Post  
+**Published:** Fri, 26 Aug 2022 16:44:27 +0000  
+**Severity:** High  
+**Categories:** Ransomware  
+
+---
+
+### 65. [Cybercriminals Are Selling Access to Chinese Surveillance Cameras](https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/)
+
+**Source:** Threat Post  
+**Published:** Thu, 25 Aug 2022 18:47:15 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2021-36260  
+**Categories:** Data Breach, Vulnerability, APT  
+
+---
+
+### 66. [Twitter Whistleblower Complaint: The TL;DR Version](https://threatpost.com/twitter-whistleblower-tldr-version/180472/)
+
+**Source:** Threat Post  
+**Published:** Wed, 24 Aug 2022 14:17:04 +0000  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 67. [Firewall Bug Under Active Attack Triggers CISA Warning](https://threatpost.com/firewall-bug-under-active-attack-cisa-warning/180467/)
+
+**Source:** Threat Post  
+**Published:** Tue, 23 Aug 2022 13:19:58 +0000  
+**Severity:** High  
+**CVEs:** CVE-2022-0028  
+**Categories:** Vulnerability  
+
+---
+
+### 68. [Fake Reservation Links Prey on Weary Travelers](https://threatpost.com/reservation-links-prey-on-travelers/180462/)
+
+**Source:** Threat Post  
+**Published:** Mon, 22 Aug 2022 13:59:06 +0000  
+**Severity:** Low  
+**CVEs:** CVE-2017-11882  
+**Categories:** Vulnerability, Malware  
+
+---
+
+### 69. [iPhone Users Urged to Update to Patch 2 Zero-Days](https://threatpost.com/iphone-users-urged-to-update-to-patch-2-zero-days-under-attack/180448/)
+
+**Source:** Threat Post  
+**Published:** Fri, 19 Aug 2022 15:25:56 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**Categories:** Vulnerability, Supply Chain  
+
+---
+
+### 70. [Google Patches Chrome’s Fifth Zero-Day of the Year](https://threatpost.com/google-patches-chromes-fifth-zero-day-of-the-year/180432/)
+
+**Source:** Threat Post  
+**Published:** Thu, 18 Aug 2022 14:31:38 +0000  
+**Severity:** Critical  
+**CVEs:** CVE-2022-2856  
+**Categories:** Vulnerability  
+
+---
+
+### 71. [5 hard lessons in cybersecurity from 2026](https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 30 Dec 2026 13:11:00 GMT  
@@ -567,7 +662,7 @@
 
 ---
 
-### 62. [If your phone is lost or stolen, do these 5 things first](https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first)
+### 72. [If your phone is lost or stolen, do these 5 things first](https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 29 Dec 2026 11:53:00 GMT  
@@ -576,7 +671,7 @@
 
 ---
 
-### 63. [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
+### 73. [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 28 Dec 2026 11:46:11 GMT  
@@ -585,7 +680,7 @@
 
 ---
 
-### 64. [A week in security (December 21 – December 27)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2)
+### 74. [A week in security (December 21 – December 27)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2)
 
 **Source:** Malwarebytes  
 **Published:** Mon, 28 Dec 2026 08:01:00 GMT  
@@ -594,7 +689,7 @@
 
 ---
 
-### 65. [How to set up your new phone safely this Christmas](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas)
+### 75. [How to set up your new phone safely this Christmas](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 24 Dec 2026 11:49:33 GMT  
@@ -603,7 +698,7 @@
 
 ---
 
-### 66. [Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026)
+### 76. [Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026)
 
 **Source:** Malwarebytes  
 **Published:** Thu, 24 Dec 2026 09:06:11 GMT  
@@ -612,7 +707,7 @@
 
 ---
 
-### 67. [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
+### 77. [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
 
 **Source:** Malwarebytes  
 **Published:** Wed, 23 Dec 2026 12:05:48 GMT  
@@ -621,7 +716,7 @@
 
 ---
 
-### 68. [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud)
+### 78. [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 13:57:23 GMT  
@@ -630,7 +725,7 @@
 
 ---
 
-### 69. [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users)
+### 79. [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 13:24:18 GMT  
@@ -639,7 +734,7 @@
 
 ---
 
-### 70. [How we learned to ship Android updates every two weeks](https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks)
+### 80. [How we learned to ship Android updates every two weeks](https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks)
 
 **Source:** Malwarebytes  
 **Published:** Tue, 22 Dec 2026 08:49:55 GMT  
@@ -648,7 +743,7 @@
 
 ---
 
-### 71. [Defend Against Agentic Offensive Frameworks with the Falcon Platform](https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/)
+### 81. [Defend Against Agentic Offensive Frameworks with the Falcon Platform](https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 30, 2026 00:00:00-0800  
@@ -657,7 +752,7 @@
 
 ---
 
-### 72. [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
+### 82. [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 28, 2026 00:00:00-0500  
@@ -666,7 +761,7 @@
 
 ---
 
-### 73. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
+### 83. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 23, 2026 00:00:00-0500  
@@ -675,7 +770,7 @@
 
 ---
 
-### 74. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+### 84. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 18, 2026 00:00:00-0600  
@@ -684,7 +779,7 @@
 
 ---
 
-### 75. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+### 85. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 15, 2026 00:00:00-0600  
@@ -693,7 +788,7 @@
 
 ---
 
-### 76. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+### 86. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 14, 2026 00:00:00-0800  
@@ -703,7 +798,7 @@
 
 ---
 
-### 77. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+### 87. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -712,7 +807,7 @@
 
 ---
 
-### 78. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+### 88. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 10, 2026 00:00:00-0600  
@@ -721,7 +816,7 @@
 
 ---
 
-### 79. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+### 89. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -730,7 +825,7 @@
 
 ---
 
-### 80. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+### 90. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **Source:** Crowdstrike Blog  
 **Published:** Dec 09, 2026 00:00:00-0600  
@@ -739,70 +834,70 @@
 
 ---
 
-### 81. [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
+### 91. [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 30 Dec 26 12:00:00 +0000  
 
 ---
 
-### 82. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 92. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 29 Dec 26 12:00:00 +0000  
 
 ---
 
-### 83. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+### 93. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Mon, 28 Dec 26 12:00:00 +0000  
 
 ---
 
-### 84. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 94. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 23 Dec 26 12:00:00 +0000  
 
 ---
 
-### 85. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 95. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 22 Dec 26 12:00:00 +0000  
 
 ---
 
-### 86. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+### 96. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Fri, 18 Dec 26 12:00:00 +0000  
 
 ---
 
-### 87. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+### 97. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 88. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+### 98. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 89. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
+### 99. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 90. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
+### 100. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
