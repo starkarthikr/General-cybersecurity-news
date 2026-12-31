@@ -1,6 +1,6 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-31 16:39:20 UTC
+**Last Updated:** 2026-12-31 19:41:36 UTC
 
 ## Breaking News (Last 3 Days)
 
@@ -229,7 +229,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -323,7 +323,7 @@
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 17:34:33 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-46422, CVE-2020-15175, CVE-2026-155261, CVE-2026-161211, CVE-2026-152654, CVE-2026-139968, CVE-2026-149358, CVE-2026-52728  
+**CVEs:** CVE-2020-15175, CVE-2026-139968, CVE-2026-46422, CVE-2026-161211, CVE-2026-149358, CVE-2026-52728, CVE-2026-152654, CVE-2026-155261  
 **Categories:** Vulnerability  
 
 ---
@@ -397,7 +397,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-105519, CVE-2026-142748  
+**CVEs:** CVE-2026-142748, CVE-2026-105519  
 **Categories:** Vulnerability  
 
 ---
@@ -407,7 +407,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-139934, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -427,7 +427,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-130134, CVE-2026-144368, CVE-2026-118284, CVE-2026-128272, CVE-2026-116709, CVE-2026-145693, CVE-2026-122203, CVE-2026-122272, CVE-2026-125611, CVE-2026-144367, CVE-2026-139934, CVE-2026-122209, CVE-2026-122200  
+**CVEs:** CVE-2026-122209, CVE-2026-122272, CVE-2026-139934, CVE-2026-144367, CVE-2026-116709, CVE-2026-118284, CVE-2026-130134, CVE-2026-122203, CVE-2026-122200, CVE-2026-125611, CVE-2026-128272, CVE-2026-144368, CVE-2026-145693  
 **Categories:** Vulnerability  
 
 ---
@@ -833,70 +833,70 @@
 
 ---
 
-### 91. [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
+### 91. [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
+
+**Source:** Cisa Alerts  
+**Published:** Thu, 31 Dec 26 12:00:00 +0000  
+
+---
+
+### 92. [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 30 Dec 26 12:00:00 +0000  
 
 ---
 
-### 92. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 93. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 29 Dec 26 12:00:00 +0000  
 
 ---
 
-### 93. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+### 94. [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Mon, 28 Dec 26 12:00:00 +0000  
 
 ---
 
-### 94. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 95. [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Wed, 23 Dec 26 12:00:00 +0000  
 
 ---
 
-### 95. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+### 96. [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Tue, 22 Dec 26 12:00:00 +0000  
 
 ---
 
-### 96. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+### 97. [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 **Source:** Cisa Alerts  
 **Published:** Fri, 18 Dec 26 12:00:00 +0000  
 
 ---
 
-### 97. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+### 98. [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 98. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+### 99. [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
 
 ---
 
-### 99. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
-
-**Source:** Cisa Alerts  
-**Published:** Thu, 17 Dec 26 12:00:00 +0000  
-
----
-
-### 100. [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
+### 100. [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
 
 **Source:** Cisa Alerts  
 **Published:** Thu, 17 Dec 26 12:00:00 +0000  
