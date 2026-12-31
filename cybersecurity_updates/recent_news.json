@@ -1,6 +1,60 @@
 [
   {
     "source": "The Hacker News",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+    "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.\n\nDeprecation means the agency now advises moving off the two",
+    "analysis": {
+      "issue": "NIST will disallow new P-256 and Ed25519 signatures and P-256 key establishment after 2027, eight years earlier than planned",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+    "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+    "analysis": {
+      "issue": "Zoho says attackers hijacked two employee accounts and used one to copy data from its customer records system",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+    "analysis": {
+      "issue": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis found no evidence the operator knew of the flaw",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
     "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
     "published": "Wed, 30 Dec 2026 20:48:58 +0530",
@@ -128,49 +182,13 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-    "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-    "published": "Tue, 29 Dec 2026 21:41:45 +0530",
-    "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+    "source": "Bleeping Computer",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "published": "Wed, 30 Dec 2026 17:47:28 -0500",
+    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
     "analysis": {
-      "issue": "Anthropic removes a Claude Desktop device fingerprinting module after disclosure and disables similar data collection on iOS and Android",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-    "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-    "published": "Tue, 29 Dec 2026 21:37:53 +0530",
-    "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-    "analysis": {
-      "issue": "netcup requires VM power cycles to apply a fix for a QEMU flaw that lets guest administrators execute code in the host QEMU process",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-    "published": "Tue, 29 Dec 2026 18:16:39 +0530",
-    "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-    "analysis": {
-      "issue": "Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication",
+      "issue": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins",
       "solution": null,
       "cause": null,
       "timeline": null,
@@ -353,24 +371,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "Wyoming declares state of emergency after flood of cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-    "published": "Tue, 29 Dec 2026 11:32:43 -0500",
-    "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-    "analysis": {
-      "issue": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -463,8 +463,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145693",
         "CVE-2026-42897",
+        "CVE-2026-145693",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -580,14 +580,14 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-149358",
-        "CVE-2026-52728",
         "CVE-2026-139968",
         "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-152654",
         "CVE-2026-46422",
         "CVE-2026-161211",
-        "CVE-2026-155261",
-        "CVE-2026-152654"
+        "CVE-2026-155261"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -817,8 +817,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-105519"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -859,8 +859,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-145705",
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "threat_categories": [
         "Data Breach",
@@ -882,19 +882,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122203",
-        "CVE-2026-144368",
-        "CVE-2026-130134",
-        "CVE-2026-118284",
-        "CVE-2026-139934",
+        "CVE-2026-128272",
+        "CVE-2026-125611",
         "CVE-2026-122200",
         "CVE-2026-144367",
-        "CVE-2026-145693",
-        "CVE-2026-128272",
         "CVE-2026-122272",
-        "CVE-2026-125611",
+        "CVE-2026-145693",
+        "CVE-2026-139934",
+        "CVE-2026-122209",
+        "CVE-2026-144368",
         "CVE-2026-116709",
-        "CVE-2026-122209"
+        "CVE-2026-122203",
+        "CVE-2026-118284",
+        "CVE-2026-130134"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1149,202 +1149,6 @@
     }
   },
   {
-    "source": "Threat Post",
-    "title": "Student Loan Breach Exposes 2.5M Records",
-    "link": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
-    "published": "Wed, 31 Aug 2022 12:57:48 +0000",
-    "summary": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
-    "analysis": {
-      "issue": "5 million people were affected, in a breach that could spell more trouble down the line",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Data Breach",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Watering Hole Attacks Push ScanBox Keylogger",
-    "link": "https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/",
-    "published": "Tue, 30 Aug 2022 16:00:43 +0000",
-    "summary": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
-    "analysis": {
-      "issue": "Share this article: Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Medium",
-      "cves": [],
-      "threat_categories": [
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
-    "link": "https://threatpost.com/0ktapus-victimize-130-firms/180487/",
-    "published": "Mon, 29 Aug 2022 14:56:19 +0000",
-    "summary": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
-    "analysis": {
-      "issue": "Share this article: Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "Phishing"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Ransomware Attacks are on the Rise",
-    "link": "https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/",
-    "published": "Fri, 26 Aug 2022 16:44:27 +0000",
-    "summary": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
-    "analysis": {
-      "issue": "Share this article: Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [],
-      "threat_categories": [
-        "Ransomware"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Cybercriminals Are Selling Access to Chinese Surveillance Cameras",
-    "link": "https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/",
-    "published": "Thu, 25 Aug 2022 18:47:15 +0000",
-    "summary": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
-    "analysis": {
-      "issue": "Share this article: Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2021-36260"
-      ],
-      "threat_categories": [
-        "Data Breach",
-        "Vulnerability",
-        "APT"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Twitter Whistleblower Complaint: The TL;DR Version",
-    "link": "https://threatpost.com/twitter-whistleblower-tldr-version/180472/",
-    "published": "Wed, 24 Aug 2022 14:17:04 +0000",
-    "summary": "Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk.",
-    "analysis": {
-      "issue": "Share this article: Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Firewall Bug Under Active Attack Triggers CISA Warning",
-    "link": "https://threatpost.com/firewall-bug-under-active-attack-cisa-warning/180467/",
-    "published": "Tue, 23 Aug 2022 13:19:58 +0000",
-    "summary": "CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP.",
-    "analysis": {
-      "issue": "Share this article: CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [
-        "CVE-2022-0028"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Fake Reservation Links Prey on Weary Travelers",
-    "link": "https://threatpost.com/reservation-links-prey-on-travelers/180462/",
-    "published": "Mon, 22 Aug 2022 13:59:06 +0000",
-    "summary": "Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels.",
-    "analysis": {
-      "issue": "Share this article: Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2017-11882"
-      ],
-      "threat_categories": [
-        "Vulnerability",
-        "Malware"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "iPhone Users Urged to Update to Patch 2 Zero-Days",
-    "link": "https://threatpost.com/iphone-users-urged-to-update-to-patch-2-zero-days-under-attack/180448/",
-    "published": "Fri, 19 Aug 2022 15:25:56 +0000",
-    "summary": "Separate fixes to macOS and iOS patch respective flaws in the kernel and WebKit that can allow threat actors to take over devices and are under attack.",
-    "analysis": {
-      "issue": "Share this article: Separate fixes to macOS and iOS patch respective flaws in the kernel and WebKit that can allow threat actors to take over devices and are under attack",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
-      ],
-      "threat_categories": [
-        "Vulnerability",
-        "Supply Chain"
-      ]
-    }
-  },
-  {
-    "source": "Threat Post",
-    "title": "Google Patches Chrome’s Fifth Zero-Day of the Year",
-    "link": "https://threatpost.com/google-patches-chromes-fifth-zero-day-of-the-year/180432/",
-    "published": "Thu, 18 Aug 2022 14:31:38 +0000",
-    "summary": "An insufficient validation input flaw, one of 11 patched in an update this week, could allow for arbitrary code execution and is under active attack.",
-    "analysis": {
-      "issue": "Share this article: An insufficient validation input flaw, one of 11 patched in an update this week, could allow for arbitrary code execution and is under active attack",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Critical",
-      "cves": [
-        "CVE-2022-2856"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Malwarebytes",
     "title": "5 hard lessons in cybersecurity from 2026",
     "link": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
@@ -1533,7 +1337,7 @@
   },
   {
     "source": "Crowdstrike Blog",
-    "title": "Stop Agentic Offensive Frameworks with the Falcon Platform",
+    "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
     "link": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
     "published": "Dec 30, 2026 00:00:00-0800",
     "summary": "",
