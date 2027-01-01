@@ -1,6 +1,25 @@
 [
   {
     "source": "The Hacker News",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "published": "Fri, 01 Jan 2027 07:33:26 +0530",
+    "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.\n\nAI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+    "analysis": {
+      "issue": "This week’s ThreatsDay covers the FBI data breach, record OpenSSH bug fixes, AI-linked ransomware, a $36M crypto heist, and emerging threats",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Ransomware",
+        "Data Breach"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
     "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
     "published": "Thu, 31 Dec 2026 20:47:26 +0530",
@@ -164,20 +183,20 @@
     }
   },
   {
-    "source": "The Hacker News",
-    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-    "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-    "published": "Wed, 30 Dec 2026 20:37:26 +0530",
-    "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+    "source": "Bleeping Computer",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "published": "Thu, 31 Dec 2026 15:56:54 -0500",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
     "analysis": {
-      "issue": "UniFi OS updates fix 10 flaws, including three critical bugs that could expose sensitive data or allow authentication bypass",
+      "issue": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence",
       "solution": null,
       "cause": null,
       "timeline": null,
-      "severity": "Critical",
+      "severity": "Low",
       "cves": [],
       "threat_categories": [
-        "General Security"
+        "Supply Chain"
       ]
     }
   },
@@ -350,26 +369,6 @@
     }
   },
   {
-    "source": "Bleeping Computer",
-    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-    "published": "Wed, 30 Dec 2026 07:51:52 -0500",
-    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-    "analysis": {
-      "issue": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "High",
-      "cves": [
-        "CVE-2026-136270"
-      ],
-      "threat_categories": [
-        "Vulnerability"
-      ]
-    }
-  },
-  {
     "source": "Krebs On Security",
     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -462,9 +461,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
         "CVE-2026-42897",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -659,14 +658,14 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2020-15175",
-        "CVE-2026-139968",
-        "CVE-2026-46422",
         "CVE-2026-161211",
-        "CVE-2026-149358",
+        "CVE-2026-139968",
+        "CVE-2026-155261",
         "CVE-2026-52728",
+        "CVE-2026-149358",
         "CVE-2026-152654",
-        "CVE-2026-155261"
+        "CVE-2020-15175",
+        "CVE-2026-46422"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -839,8 +838,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-145693"
+        "CVE-2026-145693",
+        "CVE-2026-139934"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -883,19 +882,19 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-122209",
         "CVE-2026-122272",
-        "CVE-2026-139934",
-        "CVE-2026-144367",
-        "CVE-2026-116709",
-        "CVE-2026-118284",
         "CVE-2026-130134",
-        "CVE-2026-122203",
-        "CVE-2026-122200",
         "CVE-2026-125611",
-        "CVE-2026-128272",
+        "CVE-2026-118284",
+        "CVE-2026-145693",
+        "CVE-2026-144367",
+        "CVE-2026-139934",
+        "CVE-2026-122200",
+        "CVE-2026-122209",
         "CVE-2026-144368",
-        "CVE-2026-145693"
+        "CVE-2026-116709",
+        "CVE-2026-128272",
+        "CVE-2026-122203"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1316,8 +1315,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32893",
-        "CVE-2022-32894"
+        "CVE-2022-32894",
+        "CVE-2022-32893"
       ],
       "threat_categories": [
         "Vulnerability",

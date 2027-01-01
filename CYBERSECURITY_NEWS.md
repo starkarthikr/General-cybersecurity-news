@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2026-12-31 19:41:36 UTC
+**Last Updated:** 2027-01-01 06:07:38 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+### 1. [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 01 Jan 2027 07:33:26 +0530  
+**Severity:** Low  
+**Categories:** Ransomware, Data Breach  
+
+---
+
+### 2. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 20:47:26 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
+### 3. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 17:24:01 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+### 4. [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 14:21:31 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+### 5. [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 14:18:35 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
+### 6. [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 14:04:19 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
+### 7. [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 07:47:50 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
+### 8. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 06:48:44 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
+### 9. [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 06:44:13 +0530  
@@ -76,7 +85,7 @@
 
 ---
 
-### 9. [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+### 10. [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
 
 **Source:** The Hacker News  
 **Published:** Wed, 30 Dec 2026 20:48:58 +0530  
@@ -86,16 +95,16 @@
 
 ---
 
-### 10. [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
+### 11. [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)
 
-**Source:** The Hacker News  
-**Published:** Wed, 30 Dec 2026 20:37:26 +0530  
-**Severity:** Critical  
-**Categories:** General Security  
+**Source:** Bleeping Computer  
+**Published:** Thu, 31 Dec 2026 15:56:54 -0500  
+**Severity:** Low  
+**Categories:** Supply Chain  
 
 ---
 
-### 11. [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+### 12. [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 31 Dec 2026 11:14:11 -0500  
@@ -104,7 +113,7 @@
 
 ---
 
-### 12. [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+### 13. [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 31 Dec 2026 10:49:47 -0500  
@@ -113,7 +122,7 @@
 
 ---
 
-### 13. [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+### 14. [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 31 Dec 2026 09:45:30 -0500  
@@ -122,7 +131,7 @@
 
 ---
 
-### 14. [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
+### 15. [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
 
 **Source:** Bleeping Computer  
 **Published:** Thu, 31 Dec 2026 03:15:23 -0500  
@@ -132,7 +141,7 @@
 
 ---
 
-### 15. [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
+### 16. [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 17:47:28 -0500  
@@ -141,7 +150,7 @@
 
 ---
 
-### 16. [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
+### 17. [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 11:31:42 -0500  
@@ -150,7 +159,7 @@
 
 ---
 
-### 17. [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
+### 18. [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 10:26:18 -0500  
@@ -159,7 +168,7 @@
 
 ---
 
-### 18. [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
+### 19. [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 08:58:29 -0500  
@@ -169,22 +178,12 @@
 
 ---
 
-### 19. [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
+### 20. [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
 
 **Source:** Bleeping Computer  
 **Published:** Wed, 30 Dec 2026 08:10:18 -0500  
 **Severity:** High  
 **Categories:** Vulnerability, Phishing  
-
----
-
-### 20. [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
-
-**Source:** Bleeping Computer  
-**Published:** Wed, 30 Dec 2026 07:51:52 -0500  
-**Severity:** High  
-**CVEs:** CVE-2026-136270  
-**Categories:** Vulnerability  
 
 ---
 
@@ -229,7 +228,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-42897, CVE-2026-145693  
+**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -323,7 +322,7 @@
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 17:34:33 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2020-15175, CVE-2026-139968, CVE-2026-46422, CVE-2026-161211, CVE-2026-149358, CVE-2026-52728, CVE-2026-152654, CVE-2026-155261  
+**CVEs:** CVE-2026-161211, CVE-2026-139968, CVE-2026-155261, CVE-2026-52728, CVE-2026-149358, CVE-2026-152654, CVE-2020-15175, CVE-2026-46422  
 **Categories:** Vulnerability  
 
 ---
@@ -407,7 +406,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 19:00:00 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693  
+**CVEs:** CVE-2026-145693, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -427,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122209, CVE-2026-122272, CVE-2026-139934, CVE-2026-144367, CVE-2026-116709, CVE-2026-118284, CVE-2026-130134, CVE-2026-122203, CVE-2026-122200, CVE-2026-125611, CVE-2026-128272, CVE-2026-144368, CVE-2026-145693  
+**CVEs:** CVE-2026-122272, CVE-2026-130134, CVE-2026-125611, CVE-2026-118284, CVE-2026-145693, CVE-2026-144367, CVE-2026-139934, CVE-2026-122200, CVE-2026-122209, CVE-2026-144368, CVE-2026-116709, CVE-2026-128272, CVE-2026-122203  
 **Categories:** Vulnerability  
 
 ---
@@ -637,7 +636,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
