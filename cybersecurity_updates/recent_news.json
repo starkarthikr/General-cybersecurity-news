@@ -1,6 +1,60 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "published": "Fri, 01 Jan 2027 12:32:29 +0530",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+    "analysis": {
+      "issue": "Foxit says attackers exploited an Admin Console flaw to access customer integration credentials, and its hotfix does not revoke them",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "published": "Fri, 01 Jan 2027 12:24:38 +0530",
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+    "analysis": {
+      "issue": "Zapier says an attacker queried Zap configurations in Looker, potentially exposing credentials entered directly into Zap steps",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "General Security"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "published": "Fri, 01 Jan 2027 11:17:13 +0530",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.\n\nThe agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.\n\n\"",
+    "analysis": {
+      "issue": "CISA confirmed active exploitation of a HaloPSA flaw that lets unauthenticated attackers reset administrator passwords and delete tickets",
+      "solution": null,
+      "cause": null,
+      "timeline": null,
+      "severity": "Low",
+      "cves": [],
+      "threat_categories": [
+        "Vulnerability"
+      ]
+    }
+  },
+  {
+    "source": "The Hacker News",
     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
     "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
     "published": "Fri, 01 Jan 2027 07:33:26 +0530",
@@ -123,62 +177,6 @@
       "cves": [],
       "threat_categories": [
         "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-    "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-    "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-    "analysis": {
-      "issue": "Zoho says attackers hijacked two employee accounts and used one to copy data from its customer records system",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-    "published": "Thu, 31 Dec 2026 06:44:13 +0530",
-    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-    "analysis": {
-      "issue": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis found no evidence the operator knew of the flaw",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [],
-      "threat_categories": [
-        "General Security"
-      ]
-    }
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-    "published": "Wed, 30 Dec 2026 20:48:58 +0530",
-    "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-    "analysis": {
-      "issue": "An attacker exploited CVE-2026-19490 to obtain valid session cookies from 94 Citrix NetScaler endpoints in eight seconds, SOCRadar said",
-      "solution": null,
-      "cause": null,
-      "timeline": null,
-      "severity": "Low",
-      "cves": [
-        "CVE-2026-19490"
-      ],
-      "threat_categories": [
-        "Vulnerability"
       ]
     }
   },
@@ -461,8 +459,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-42897",
         "CVE-2026-145693",
+        "CVE-2026-42897",
         "CVE-2026-139934"
       ],
       "threat_categories": [
@@ -600,9 +598,9 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-149566",
+        "CVE-2026-123890",
         "CVE-2026-123903",
-        "CVE-2026-123890"
+        "CVE-2026-149566"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -658,14 +656,14 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-161211",
-        "CVE-2026-139968",
-        "CVE-2026-155261",
-        "CVE-2026-52728",
         "CVE-2026-149358",
-        "CVE-2026-152654",
+        "CVE-2026-46422",
+        "CVE-2026-155261",
+        "CVE-2026-161211",
+        "CVE-2026-52728",
+        "CVE-2026-139968",
         "CVE-2020-15175",
-        "CVE-2026-46422"
+        "CVE-2026-152654"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -817,8 +815,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
+        "CVE-2026-105519",
+        "CVE-2026-142748"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -883,18 +881,18 @@
       "severity": "Critical",
       "cves": [
         "CVE-2026-122272",
-        "CVE-2026-130134",
-        "CVE-2026-125611",
+        "CVE-2026-122203",
         "CVE-2026-118284",
         "CVE-2026-145693",
         "CVE-2026-144367",
-        "CVE-2026-139934",
-        "CVE-2026-122200",
-        "CVE-2026-122209",
-        "CVE-2026-144368",
         "CVE-2026-116709",
+        "CVE-2026-139934",
         "CVE-2026-128272",
-        "CVE-2026-122203"
+        "CVE-2026-144368",
+        "CVE-2026-130134",
+        "CVE-2026-125611",
+        "CVE-2026-122200",
+        "CVE-2026-122209"
       ],
       "threat_categories": [
         "Vulnerability"
@@ -1315,8 +1313,8 @@
       "timeline": null,
       "severity": "Critical",
       "cves": [
-        "CVE-2022-32894",
-        "CVE-2022-32893"
+        "CVE-2022-32893",
+        "CVE-2022-32894"
       ],
       "threat_categories": [
         "Vulnerability",

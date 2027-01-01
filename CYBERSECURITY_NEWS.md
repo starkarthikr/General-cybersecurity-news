@@ -1,10 +1,37 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2027-01-01 06:07:38 UTC
+**Last Updated:** 2027-01-01 07:28:33 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+### 1. [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 01 Jan 2027 12:32:29 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 01 Jan 2027 12:24:38 +0530  
+**Severity:** Low  
+**Categories:** General Security  
+
+---
+
+### 3. [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
+
+**Source:** The Hacker News  
+**Published:** Fri, 01 Jan 2027 11:17:13 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 4. [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 07:33:26 +0530  
@@ -13,7 +40,7 @@
 
 ---
 
-### 2. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+### 5. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 20:47:26 +0530  
@@ -22,7 +49,7 @@
 
 ---
 
-### 3. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
+### 6. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 17:24:01 +0530  
@@ -31,7 +58,7 @@
 
 ---
 
-### 4. [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+### 7. [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 14:21:31 +0530  
@@ -40,7 +67,7 @@
 
 ---
 
-### 5. [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+### 8. [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 14:18:35 +0530  
@@ -49,7 +76,7 @@
 
 ---
 
-### 6. [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
+### 9. [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 14:04:19 +0530  
@@ -58,40 +85,12 @@
 
 ---
 
-### 7. [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
+### 10. [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 07:47:50 +0530  
 **Severity:** Low  
 **Categories:** General Security  
-
----
-
-### 8. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 31 Dec 2026 06:48:44 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 9. [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 31 Dec 2026 06:44:13 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
-
-**Source:** The Hacker News  
-**Published:** Wed, 30 Dec 2026 20:48:58 +0530  
-**Severity:** Low  
-**CVEs:** CVE-2026-19490  
-**Categories:** Vulnerability  
 
 ---
 
@@ -228,7 +227,7 @@
 **Source:** Krebs On Security  
 **Published:** Wed, 09 Dec 2026 00:42:14 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-42897, CVE-2026-145693, CVE-2026-139934  
+**CVEs:** CVE-2026-145693, CVE-2026-42897, CVE-2026-139934  
 **Categories:** Vulnerability  
 
 ---
@@ -294,7 +293,7 @@
 **Source:** Security Week  
 **Published:** Thu, 31 Dec 2026 10:30:44 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-149566, CVE-2026-123903, CVE-2026-123890  
+**CVEs:** CVE-2026-123890, CVE-2026-123903, CVE-2026-149566  
 **Categories:** Vulnerability  
 
 ---
@@ -322,7 +321,7 @@
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 17:34:33 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-161211, CVE-2026-139968, CVE-2026-155261, CVE-2026-52728, CVE-2026-149358, CVE-2026-152654, CVE-2020-15175, CVE-2026-46422  
+**CVEs:** CVE-2026-149358, CVE-2026-46422, CVE-2026-155261, CVE-2026-161211, CVE-2026-52728, CVE-2026-139968, CVE-2020-15175, CVE-2026-152654  
 **Categories:** Vulnerability  
 
 ---
@@ -396,7 +395,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -426,7 +425,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-122272, CVE-2026-130134, CVE-2026-125611, CVE-2026-118284, CVE-2026-145693, CVE-2026-144367, CVE-2026-139934, CVE-2026-122200, CVE-2026-122209, CVE-2026-144368, CVE-2026-116709, CVE-2026-128272, CVE-2026-122203  
+**CVEs:** CVE-2026-122272, CVE-2026-122203, CVE-2026-118284, CVE-2026-145693, CVE-2026-144367, CVE-2026-116709, CVE-2026-139934, CVE-2026-128272, CVE-2026-144368, CVE-2026-130134, CVE-2026-125611, CVE-2026-122200, CVE-2026-122209  
 **Categories:** Vulnerability  
 
 ---
@@ -636,7 +635,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32894, CVE-2022-32893  
+**CVEs:** CVE-2022-32893, CVE-2022-32894  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
