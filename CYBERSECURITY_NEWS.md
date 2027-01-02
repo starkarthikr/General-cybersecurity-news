@@ -1,10 +1,19 @@
 # Cybersecurity Latest News
 
-**Last Updated:** 2027-01-01 19:39:21 UTC
+**Last Updated:** 2027-01-02 05:37:35 UTC
 
 ## Breaking News (Last 3 Days)
 
-### 1. [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
+### 1. [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
+
+**Source:** The Hacker News  
+**Published:** Sat, 02 Jan 2027 07:22:58 +0530  
+**Severity:** Low  
+**Categories:** Vulnerability  
+
+---
+
+### 2. [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 17:00:00 +0530  
@@ -13,7 +22,7 @@
 
 ---
 
-### 2. [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+### 3. [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 16:50:28 +0530  
@@ -22,7 +31,7 @@
 
 ---
 
-### 3. [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
+### 4. [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 16:02:44 +0530  
@@ -31,7 +40,7 @@
 
 ---
 
-### 4. [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+### 5. [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 12:32:29 +0530  
@@ -40,7 +49,7 @@
 
 ---
 
-### 5. [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+### 6. [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 12:24:38 +0530  
@@ -49,7 +58,7 @@
 
 ---
 
-### 6. [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
+### 7. [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 11:17:13 +0530  
@@ -58,7 +67,7 @@
 
 ---
 
-### 7. [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+### 8. [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 
 **Source:** The Hacker News  
 **Published:** Fri, 01 Jan 2027 07:33:26 +0530  
@@ -67,7 +76,7 @@
 
 ---
 
-### 8. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+### 9. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 20:47:26 +0530  
@@ -76,19 +85,10 @@
 
 ---
 
-### 9. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
+### 10. [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 
 **Source:** The Hacker News  
 **Published:** Thu, 31 Dec 2026 17:24:01 +0530  
-**Severity:** Low  
-**Categories:** General Security  
-
----
-
-### 10. [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
-
-**Source:** The Hacker News  
-**Published:** Thu, 31 Dec 2026 14:21:31 +0530  
 **Severity:** Low  
 **Categories:** General Security  
 
@@ -294,7 +294,7 @@
 **Source:** Security Week  
 **Published:** Thu, 31 Dec 2026 10:30:44 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2026-123903, CVE-2026-149566, CVE-2026-123890  
+**CVEs:** CVE-2026-123903, CVE-2026-123890, CVE-2026-149566  
 **Categories:** Vulnerability  
 
 ---
@@ -322,7 +322,7 @@
 **Source:** Security Week  
 **Published:** Wed, 30 Dec 2026 17:34:33 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2020-15175, CVE-2026-52728, CVE-2026-139968, CVE-2026-149358, CVE-2026-161211, CVE-2026-152654, CVE-2026-46422, CVE-2026-155261  
+**CVEs:** CVE-2026-46422, CVE-2026-149358, CVE-2020-15175, CVE-2026-52728, CVE-2026-152654, CVE-2026-161211, CVE-2026-139968, CVE-2026-155261  
 **Categories:** Vulnerability  
 
 ---
@@ -396,7 +396,7 @@
 **Source:** Talos Blog  
 **Published:** Fri, 11 Dec 2026 01:30:30 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-105519  
+**CVEs:** CVE-2026-105519, CVE-2026-142748  
 **Categories:** Vulnerability  
 
 ---
@@ -416,7 +416,7 @@
 **Source:** Talos Blog  
 **Published:** Thu, 10 Dec 2026 00:22:19 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-142748, CVE-2026-145705  
+**CVEs:** CVE-2026-145705, CVE-2026-142748  
 **Categories:** Data Breach, Vulnerability, Supply Chain  
 
 ---
@@ -426,7 +426,7 @@
 **Source:** Talos Blog  
 **Published:** Tue, 08 Dec 2026 21:47:53 GMT  
 **Severity:** Critical  
-**CVEs:** CVE-2026-139934, CVE-2026-145693, CVE-2026-122272, CVE-2026-128272, CVE-2026-144367, CVE-2026-130134, CVE-2026-122203, CVE-2026-122200, CVE-2026-116709, CVE-2026-122209, CVE-2026-144368, CVE-2026-125611, CVE-2026-118284  
+**CVEs:** CVE-2026-139934, CVE-2026-122272, CVE-2026-116709, CVE-2026-122203, CVE-2026-122200, CVE-2026-122209, CVE-2026-130134, CVE-2026-145693, CVE-2026-144368, CVE-2026-118284, CVE-2026-128272, CVE-2026-125611, CVE-2026-144367  
 **Categories:** Vulnerability  
 
 ---
@@ -636,7 +636,7 @@
 **Source:** Threat Post  
 **Published:** Fri, 19 Aug 2022 15:25:56 +0000  
 **Severity:** Critical  
-**CVEs:** CVE-2022-32893, CVE-2022-32894  
+**CVEs:** CVE-2022-32894, CVE-2022-32893  
 **Categories:** Vulnerability, Supply Chain  
 
 ---
